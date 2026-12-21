@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Baby-CheMeleon: Designing compact representations for data-efficient molecular property prediction with tabular foundation models"
+message: "If you use Baby-CheMeleon or Baby-Omni in your research, please cite this work."
+type: software
+authors:
+  - family-names: Nagae
+    given-names: Tsubasa
+    orcid: "https://orcid.org/0009-0003-2202-8741"
+    affiliation: "Yokohama City University; Artificial Intelligence Research Center (AIRC), AIST"
+    email: "nagae.t@aist.go.jp"
+  - family-names: Tomii
+    given-names: Kentaro
+    orcid: "https://orcid.org/0000-0002-4567-4768"
+    affiliation: "Yokohama City University; Artificial Intelligence Research Center (AIRC), AIST"
+repository-code: "https://github.com/N283T/baby-chemeleon"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - molecular representation learning
+  - tabular foundation models
+  - ADMET prediction
+  - knowledge distillation
+  - Matryoshka representation learning
