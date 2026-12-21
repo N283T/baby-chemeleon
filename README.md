@@ -5,6 +5,7 @@
 <h3 align="center">Designing compact representations for data-efficient molecular property prediction with tabular foundation models</h3>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25489435"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25489435.svg" alt="DOI: 10.5281/zenodo.25489435" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F766E.svg" alt="License: MIT" /></a>
   <a href="https://github.com/N283T/baby-chemeleon/releases"><img src="https://img.shields.io/badge/Weights-v1.0.0%20(CC--BY--4.0)-1D4ED8.svg" alt="Weights: v1.0.0" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-334155.svg" alt="Python 3.11+" />
@@ -105,7 +106,7 @@ baby-chemeleon encode molecules.csv --smiles-col smiles --model baby-omni --dim 
 
 ## Pretrained Model Zoo (`v1.0.0`)
 
-All checkpoints are hosted on [GitHub Releases (`v1.0.0`)](https://github.com/N283T/baby-chemeleon/releases/tag/v1.0.0) with SHA256 verification and automatically cached in `~/.cache/baby-chemeleon/v1.0.0` (override with `BABY_CHEMELEON_CACHE_DIR`).
+All checkpoints are hosted on [GitHub Releases (`v1.0.0`)](https://github.com/N283T/baby-chemeleon/releases/tag/v1.0.0) and permanently archived on [Zenodo (`10.5281/zenodo.25489435`)](https://doi.org/10.5281/zenodo.25489435) (including all three training seeds of `Baby-Omni` and the 200k PubChem distillation SMILES) with SHA256 verification and automatic caching in `~/.cache/baby-chemeleon/v1.0.0` (override with `BABY_CHEMELEON_CACHE_DIR`).
 
 | Model Name | Role | Params | Dims (MRL) | Size | Notes |
 |---|---|---:|---|---:|---|
@@ -152,6 +153,7 @@ Full experiment scripts and reproduction mappings are documented in [`scripts/re
   title  = {Designing compact representations for data-efficient molecular property prediction with tabular foundation models},
   author = {Nagae, Tsubasa and Tomii, Kentaro},
   year   = {2026},
+  doi    = {10.5281/zenodo.25489435},
   url    = {https://github.com/N283T/baby-chemeleon}
 }
 ```
