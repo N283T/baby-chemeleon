@@ -15,7 +15,7 @@ import matplotlib.patches as mpatches
 import matplotlib.pyplot as plt
 import numpy as np
 
-OUT_DIR = Path("docs/paper/figures")
+OUT_DIR = Path("outputs/figures")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 INK = "#0F172A"
@@ -71,9 +71,9 @@ def _save(fig: plt.Figure, stem: str) -> None:
 # FIG 2: 5-TFM Collinearity Discovery + RoFE Control + Molecular N x rho
 # =============================================================================
 def make_fig2() -> None:
-    s1 = json.loads(Path("runs/exp_rev_s1_collinearity_gen/results.json").read_text())
-    rofe = json.loads(Path("runs/exp_followup_rofe/results.json").read_text())
-    sdm_res = json.loads(Path("runs/exp_followup_sdm_tfms/results.json").read_text())
+    s1 = json.loads(Path("results/exp_rev_s1_collinearity_gen/results.json").read_text())
+    rofe = json.loads(Path("results/exp_followup_rofe/results.json").read_text())
+    sdm_res = json.loads(Path("results/exp_followup_sdm_tfms/results.json").read_text())
 
     fig = plt.figure(figsize=(10.2, 5.45))
 
@@ -163,7 +163,7 @@ def make_fig2() -> None:
     x_r = np.arange(len(rhos_5))
     # TabPFN-3.5 & TabICLv2 full curve from eval_r1_collinearity or s1 axis5 LogD; use ExpansionRx 5-point curves
     # For TabPFN-3.5 and TabICLv2, read exact ExpansionRx rho sweep from eval_r1_collinearity/results.json if present
-    c_old = json.loads(Path("runs/eval_r1_collinearity/results.json").read_text())
+    c_old = json.loads(Path("results/eval_r1_collinearity/results.json").read_text())
     def _get_old_curve(pred_k: str) -> list[float]:
         # Extract from c_old["collinearity_sweep"] or fallback to s1
         sw = c_old.get("collinearity_sweep", {}).get(pred_k, {})
@@ -239,10 +239,10 @@ def make_fig2() -> None:
 # FIG 3: Chemistry-First Design Principles (bRo5 Macrocycles + Correlates + MRL)
 # =============================================================================
 def make_fig3() -> None:
-    a3 = json.loads(Path("runs/exp_rev_a3_geometry/results.json").read_text())
-    rofe = json.loads(Path("runs/exp_followup_rofe/results.json").read_text())
-    s1_stat = json.loads(Path("runs/eval_chemeleon_parity/step1_statistical_summary.json").read_text())
-    s2_stat = json.loads(Path("runs/eval_chemeleon_parity/full_2x2_statistical_summary.json").read_text())
+    a3 = json.loads(Path("results/exp_rev_a3_geometry/results.json").read_text())
+    rofe = json.loads(Path("results/exp_followup_rofe/results.json").read_text())
+    s1_stat = json.loads(Path("results/eval_chemeleon_parity/step1_statistical_summary.json").read_text())
+    s2_stat = json.loads(Path("results/eval_chemeleon_parity/full_2x2_statistical_summary.json").read_text())
 
     fig = plt.figure(figsize=(10.2, 3.85))
 
@@ -341,10 +341,10 @@ def make_fig3() -> None:
 # FIG 4: External Validation & 4-TFM Architecture-Agnostic Generality
 # =============================================================================
 def make_fig4() -> None:
-    s2a1 = json.loads(Path("runs/exp_rev_s2_a1_external_mrl/results.json").read_text())
-    sdm_res = json.loads(Path("runs/exp_followup_sdm_tfms/results.json").read_text())
-    s2_stat = json.loads(Path("runs/eval_chemeleon_parity/full_2x2_statistical_summary.json").read_text())
-    sym = json.loads(Path("runs/exp_step3_ecfp4_hybrid_75tasks/symmetric_comparison_summary.json").read_text())
+    s2a1 = json.loads(Path("results/exp_rev_s2_a1_external_mrl/results.json").read_text())
+    sdm_res = json.loads(Path("results/exp_followup_sdm_tfms/results.json").read_text())
+    s2_stat = json.loads(Path("results/eval_chemeleon_parity/full_2x2_statistical_summary.json").read_text())
+    sym = json.loads(Path("results/exp_step3_ecfp4_hybrid_75tasks/symmetric_comparison_summary.json").read_text())
 
     fig = plt.figure(figsize=(10.8, 4.45))
 
@@ -467,9 +467,9 @@ def make_fig4() -> None:
 # FIG 5: Pure Physical Chemistry Focus (3-Axis Probes + Width-Scaled Aqueous 3D)
 # =============================================================================
 def make_fig5() -> None:
-    p3 = json.loads(Path("runs/exp_step4_physics_audit/results.json").read_text())
-    u2 = json.loads(Path("runs/exp_step4_3d_shape_intervention/results_unimolv2.json").read_text())
-    a2 = json.loads(Path("runs/exp_rev_a2_capacity_crowding/results.json").read_text())
+    p3 = json.loads(Path("results/exp_step4_physics_audit/results.json").read_text())
+    u2 = json.loads(Path("results/exp_step4_3d_shape_intervention/results_unimolv2.json").read_text())
+    a2 = json.loads(Path("results/exp_rev_a2_capacity_crowding/results.json").read_text())
 
     fig = plt.figure(figsize=(10.0, 4.15))
 

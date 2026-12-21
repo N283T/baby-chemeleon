@@ -1,0 +1,302 @@
+{
+  "omni_v3_512d_plus_ecfp4_rdkit vs chemeleon_2048_plus_ecfp4_rdkit": {
+    "ALL_75": {
+      "W": 23,
+      "D": 51,
+      "L": 1,
+      "med_pct": 2.47,
+      "mean_pct": 3.63
+    },
+    "polaris28": {
+      "W": 10,
+      "D": 18,
+      "L": 0,
+      "med_pct": 3.87,
+      "mean_pct": 4.67
+    },
+    "moleculeace": {
+      "W": 1,
+      "D": 29,
+      "L": 0,
+      "med_pct": 0.72,
+      "mean_pct": 1.18
+    },
+    "openadmet": {
+      "W": 12,
+      "D": 4,
+      "L": 1,
+      "med_pct": 4.26,
+      "mean_pct": 6.24
+    }
+  },
+  "omni_v3_128d_plus_ecfp4_rdkit vs chemeleon_2048_plus_ecfp4_rdkit": {
+    "ALL_75": {
+      "W": 28,
+      "D": 46,
+      "L": 1,
+      "med_pct": 2.11,
+      "mean_pct": 3.06
+    },
+    "polaris28": {
+      "W": 12,
+      "D": 16,
+      "L": 0,
+      "med_pct": 3.5,
+      "mean_pct": 4.09
+    },
+    "moleculeace": {
+      "W": 5,
+      "D": 25,
+      "L": 0,
+      "med_pct": 1.34,
+      "mean_pct": 1.47
+    },
+    "openadmet": {
+      "W": 11,
+      "D": 5,
+      "L": 1,
+      "med_pct": 4.27,
+      "mean_pct": 4.17
+    }
+  },
+  "omni_v3_512d_plus_ecfp4_rdkit vs rdkit2d_plus_ecfp4svd64": {
+    "ALL_75": {
+      "W": 24,
+      "D": 50,
+      "L": 1,
+      "med_pct": 2.31,
+      "mean_pct": 3.29
+    },
+    "polaris28": {
+      "W": 8,
+      "D": 20,
+      "L": 0,
+      "med_pct": 2.46,
+      "mean_pct": 3.56
+    },
+    "moleculeace": {
+      "W": 4,
+      "D": 26,
+      "L": 0,
+      "med_pct": 2.05,
+      "mean_pct": 1.51
+    },
+    "openadmet": {
+      "W": 12,
+      "D": 4,
+      "L": 1,
+      "med_pct": 4.86,
+      "mean_pct": 5.96
+    }
+  },
+  "omni_v3_128d_plus_ecfp4_rdkit vs rdkit2d_plus_ecfp4svd64": {
+    "ALL_75": {
+      "W": 33,
+      "D": 40,
+      "L": 2,
+      "med_pct": 2.16,
+      "mean_pct": 2.8
+    },
+    "polaris28": {
+      "W": 10,
+      "D": 18,
+      "L": 0,
+      "med_pct": 1.99,
+      "mean_pct": 2.99
+    },
+    "moleculeace": {
+      "W": 9,
+      "D": 20,
+      "L": 1,
+      "med_pct": 1.93,
+      "mean_pct": 1.82
+    },
+    "openadmet": {
+      "W": 14,
+      "D": 2,
+      "L": 1,
+      "med_pct": 2.97,
+      "mean_pct": 4.22
+    }
+  },
+  "chemeleon_2048_plus_ecfp4_rdkit vs rdkit2d_plus_ecfp4svd64": {
+    "ALL_75": {
+      "W": 10,
+      "D": 56,
+      "L": 9,
+      "med_pct": 0.42,
+      "mean_pct": -0.27
+    },
+    "polaris28": {
+      "W": 1,
+      "D": 24,
+      "L": 3,
+      "med_pct": -0.8,
+      "mean_pct": -1.02
+    },
+    "moleculeace": {
+      "W": 1,
+      "D": 27,
+      "L": 2,
+      "med_pct": 1.11,
+      "mean_pct": 0.32
+    },
+    "openadmet": {
+      "W": 8,
+      "D": 5,
+      "L": 4,
+      "med_pct": 0.76,
+      "mean_pct": -0.07
+    }
+  },
+  "omni_v3_512d_plus_ecfp4_rdkit vs omni_v3_512d_solo": {
+    "ALL_75": {
+      "W": 14,
+      "D": 55,
+      "L": 6,
+      "med_pct": 0.67,
+      "mean_pct": 0.66
+    },
+    "polaris28": {
+      "W": 4,
+      "D": 23,
+      "L": 1,
+      "med_pct": 0.79,
+      "mean_pct": 0.67
+    },
+    "moleculeace": {
+      "W": 4,
+      "D": 25,
+      "L": 1,
+      "med_pct": 0.37,
+      "mean_pct": 0.56
+    },
+    "openadmet": {
+      "W": 6,
+      "D": 7,
+      "L": 4,
+      "med_pct": 0.67,
+      "mean_pct": 0.79
+    }
+  },
+  "omni_v3_128d_plus_ecfp4_rdkit vs omni_v3_128d_solo": {
+    "ALL_75": {
+      "W": 15,
+      "D": 55,
+      "L": 5,
+      "med_pct": 0.96,
+      "mean_pct": 1.31
+    },
+    "polaris28": {
+      "W": 3,
+      "D": 24,
+      "L": 1,
+      "med_pct": 0.77,
+      "mean_pct": 0.82
+    },
+    "moleculeace": {
+      "W": 3,
+      "D": 27,
+      "L": 0,
+      "med_pct": 1.18,
+      "mean_pct": 1.08
+    },
+    "openadmet": {
+      "W": 9,
+      "D": 4,
+      "L": 4,
+      "med_pct": 0.93,
+      "mean_pct": 2.52
+    }
+  },
+  "chemeleon_2048_plus_ecfp4_rdkit vs chemeleon_2048_solo": {
+    "ALL_75": {
+      "W": 23,
+      "D": 50,
+      "L": 2,
+      "med_pct": 1.27,
+      "mean_pct": 1.98
+    },
+    "polaris28": {
+      "W": 8,
+      "D": 20,
+      "L": 0,
+      "med_pct": 1.54,
+      "mean_pct": 2.35
+    },
+    "moleculeace": {
+      "W": 4,
+      "D": 26,
+      "L": 0,
+      "med_pct": 0.77,
+      "mean_pct": 1.02
+    },
+    "openadmet": {
+      "W": 11,
+      "D": 4,
+      "L": 2,
+      "med_pct": 3.19,
+      "mean_pct": 3.04
+    }
+  },
+  "omni_v3_512d_solo vs chemeleon_2048_solo": {
+    "ALL_75": {
+      "W": 26,
+      "D": 49,
+      "L": 0,
+      "med_pct": 2.76,
+      "mean_pct": 4.96
+    },
+    "polaris28": {
+      "W": 12,
+      "D": 16,
+      "L": 0,
+      "med_pct": 5.67,
+      "mean_pct": 6.45
+    },
+    "moleculeace": {
+      "W": 2,
+      "D": 28,
+      "L": 0,
+      "med_pct": 1.79,
+      "mean_pct": 1.62
+    },
+    "openadmet": {
+      "W": 12,
+      "D": 5,
+      "L": 0,
+      "med_pct": 7.22,
+      "mean_pct": 8.41
+    }
+  },
+  "omni_v3_128d_solo vs chemeleon_2048_solo": {
+    "ALL_75": {
+      "W": 24,
+      "D": 48,
+      "L": 3,
+      "med_pct": 2.37,
+      "mean_pct": 3.67
+    },
+    "polaris28": {
+      "W": 13,
+      "D": 15,
+      "L": 0,
+      "med_pct": 5.57,
+      "mean_pct": 5.66
+    },
+    "moleculeace": {
+      "W": 1,
+      "D": 29,
+      "L": 0,
+      "med_pct": 1.73,
+      "mean_pct": 1.39
+    },
+    "openadmet": {
+      "W": 10,
+      "D": 4,
+      "L": 3,
+      "med_pct": 4.77,
+      "mean_pct": 4.4
+    }
+  }
+}

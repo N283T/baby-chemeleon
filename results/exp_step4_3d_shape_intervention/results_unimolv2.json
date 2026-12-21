@@ -1,0 +1,661 @@
+{
+  "standalone": {
+    "S0_UniMolV1_512d_Standalone": {
+      "dim": 512,
+      "rankme_full": 276.4,
+      "blind_3d_shape_8conf_mean": {
+        "mean_r2": 0.6579,
+        "per_desc": {
+          "NPR1": 0.7166,
+          "NPR2": 0.7252,
+          "Asphericity": 0.7562,
+          "Eccentricity": 0.541,
+          "PBF": 0.371,
+          "RadiusOfGyration": 0.9301,
+          "SpherocityIndex": 0.5203,
+          "ISF": 0.7027
+        }
+      },
+      "blind_3d_shape_8conf_flex_std": {
+        "mean_r2": 0.2925,
+        "per_desc": {
+          "NPR1": 0.2504,
+          "NPR2": 0.2291,
+          "Asphericity": 0.2903,
+          "Eccentricity": 0.241,
+          "PBF": 0.1596,
+          "RadiusOfGyration": 0.4284,
+          "SpherocityIndex": 0.2665,
+          "ISF": 0.4751
+        }
+      },
+      "pm6_64_unseen": {
+        "mean_r2": 0.6997,
+        "median_r2": 0.7265,
+        "n_ge_080": 21
+      },
+      "openadmet_17": {
+        "openadmet-expansionrx": {
+          "mean_main": 0.8461,
+          "mean_spearman": 0.5093,
+          "per_ep": {
+            "exp_logd": {
+              "main": 0.8423,
+              "spearman": 0.5628
+            },
+            "exp_ksol": {
+              "main": 0.8083,
+              "spearman": 0.3884
+            },
+            "exp_hlm": {
+              "main": 0.9598,
+              "spearman": 0.5047
+            },
+            "exp_mlm": {
+              "main": 0.9465,
+              "spearman": 0.3492
+            },
+            "exp_caco2_papp": {
+              "main": 0.9892,
+              "spearman": 0.4299
+            },
+            "exp_caco2_efflux": {
+              "main": 0.8927,
+              "spearman": 0.4686
+            },
+            "exp_mppb": {
+              "main": 0.8352,
+              "spearman": 0.5505
+            },
+            "exp_mbpb": {
+              "main": 0.6416,
+              "spearman": 0.7226
+            },
+            "exp_mgmb": {
+              "main": 0.699,
+              "spearman": 0.6072
+            }
+          }
+        },
+        "openadmet-pxr": {
+          "mean_main": 0.5844,
+          "mean_spearman": 0.2843,
+          "per_ep": {
+            "pxr_pec50": {
+              "main": 0.6505,
+              "spearman": 0.5397
+            },
+            "pxr_emax": {
+              "main": 0.5182,
+              "spearman": 0.029
+            }
+          }
+        },
+        "openadmet-cyp-inh": {
+          "mean_main": 1.1469,
+          "mean_spearman": 0.4497,
+          "per_ep": {
+            "cyp1a2_inh": {
+              "main": 1.0612,
+              "spearman": 0.62
+            },
+            "cyp2c9_inh": {
+              "main": 0.7962,
+              "spearman": 0.5371
+            },
+            "cyp2d6_inh": {
+              "main": 1.7556,
+              "spearman": 0.18
+            },
+            "cyp3a4_inh": {
+              "main": 0.9747,
+              "spearman": 0.4616
+            }
+          }
+        },
+        "openadmet-cyp-tdi": {
+          "mean_main": 0.2327,
+          "mean_spearman": null,
+          "per_ep": {
+            "cyp2d6_tdi": {
+              "main": 0.0554,
+              "spearman": null
+            },
+            "cyp3a4_tdi": {
+              "main": 0.4099,
+              "spearman": null
+            }
+          }
+        }
+      }
+    },
+    "S1_UniMolV2_84m_Standalone": {
+      "dim": 768,
+      "rankme_full": 56.3,
+      "blind_3d_shape_8conf_mean": {
+        "mean_r2": 0.7513,
+        "per_desc": {
+          "NPR1": 0.8147,
+          "NPR2": 0.8087,
+          "Asphericity": 0.8481,
+          "Eccentricity": 0.662,
+          "PBF": 0.4185,
+          "RadiusOfGyration": 0.9692,
+          "SpherocityIndex": 0.6438,
+          "ISF": 0.8453
+        }
+      },
+      "blind_3d_shape_8conf_flex_std": {
+        "mean_r2": 0.3782,
+        "per_desc": {
+          "NPR1": 0.3417,
+          "NPR2": 0.2958,
+          "Asphericity": 0.3823,
+          "Eccentricity": 0.3351,
+          "PBF": 0.2238,
+          "RadiusOfGyration": 0.517,
+          "SpherocityIndex": 0.3396,
+          "ISF": 0.5907
+        }
+      },
+      "pm6_64_unseen": {
+        "mean_r2": 0.8365,
+        "median_r2": 0.8666,
+        "n_ge_080": 42
+      },
+      "openadmet_17": {
+        "openadmet-expansionrx": {
+          "mean_main": 0.8079,
+          "mean_spearman": 0.5471,
+          "per_ep": {
+            "exp_logd": {
+              "main": 0.7228,
+              "spearman": 0.6397
+            },
+            "exp_ksol": {
+              "main": 0.7854,
+              "spearman": 0.4885
+            },
+            "exp_hlm": {
+              "main": 0.8952,
+              "spearman": 0.5299
+            },
+            "exp_mlm": {
+              "main": 0.8997,
+              "spearman": 0.4073
+            },
+            "exp_caco2_papp": {
+              "main": 0.8809,
+              "spearman": 0.4483
+            },
+            "exp_caco2_efflux": {
+              "main": 0.834,
+              "spearman": 0.5113
+            },
+            "exp_mppb": {
+              "main": 0.9424,
+              "spearman": 0.5007
+            },
+            "exp_mbpb": {
+              "main": 0.6702,
+              "spearman": 0.7481
+            },
+            "exp_mgmb": {
+              "main": 0.6403,
+              "spearman": 0.6503
+            }
+          }
+        },
+        "openadmet-pxr": {
+          "mean_main": 0.5337,
+          "mean_spearman": 0.4218,
+          "per_ep": {
+            "pxr_pec50": {
+              "main": 0.5667,
+              "spearman": 0.6854
+            },
+            "pxr_emax": {
+              "main": 0.5006,
+              "spearman": 0.1581
+            }
+          }
+        },
+        "openadmet-cyp-inh": {
+          "mean_main": 1.0608,
+          "mean_spearman": 0.5421,
+          "per_ep": {
+            "cyp1a2_inh": {
+              "main": 1.0059,
+              "spearman": 0.6704
+            },
+            "cyp2c9_inh": {
+              "main": 0.7001,
+              "spearman": 0.6618
+            },
+            "cyp2d6_inh": {
+              "main": 1.7162,
+              "spearman": 0.1904
+            },
+            "cyp3a4_inh": {
+              "main": 0.8211,
+              "spearman": 0.6458
+            }
+          }
+        },
+        "openadmet-cyp-tdi": {
+          "mean_main": 0.3349,
+          "mean_spearman": null,
+          "per_ep": {
+            "cyp2d6_tdi": {
+              "main": 0.096,
+              "spearman": null
+            },
+            "cyp3a4_tdi": {
+              "main": 0.5739,
+              "spearman": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "arms": {
+    "M5_4T_plus_UniMolV2": {
+      "train_s": 105.9,
+      "rankme_512": 176.5,
+      "rankme_64": 47.0,
+      "blind_3d_shape_8conf_mean": {
+        "mean_r2": 0.7482,
+        "mean_r2_128d": 0.7042,
+        "per_desc": {
+          "NPR1": 0.7959,
+          "NPR2": 0.7949,
+          "Asphericity": 0.8318,
+          "Eccentricity": 0.6266,
+          "PBF": 0.4568,
+          "RadiusOfGyration": 0.9633,
+          "SpherocityIndex": 0.6833,
+          "ISF": 0.8329
+        }
+      },
+      "blind_3d_shape_8conf_flex_std": {
+        "mean_r2": 0.4024,
+        "per_desc": {
+          "NPR1": 0.3632,
+          "NPR2": 0.3128,
+          "Asphericity": 0.4253,
+          "Eccentricity": 0.3244,
+          "PBF": 0.2498,
+          "RadiusOfGyration": 0.571,
+          "SpherocityIndex": 0.3491,
+          "ISF": 0.6232
+        }
+      },
+      "pm6_64_unseen": {
+        "mean_r2": 0.8872,
+        "median_r2": 0.9162,
+        "n_ge_080": 55
+      },
+      "symmetry_2d_r2": 0.7047,
+      "openadmet_17": {
+        "openadmet-expansionrx": {
+          "mean_main": 0.6745,
+          "mean_spearman": 0.6732,
+          "per_ep": {
+            "exp_logd": {
+              "main": 0.5179,
+              "spearman": 0.821
+            },
+            "exp_ksol": {
+              "main": 0.6733,
+              "spearman": 0.579
+            },
+            "exp_hlm": {
+              "main": 0.7622,
+              "spearman": 0.6148
+            },
+            "exp_mlm": {
+              "main": 0.8032,
+              "spearman": 0.581
+            },
+            "exp_caco2_papp": {
+              "main": 0.7738,
+              "spearman": 0.6175
+            },
+            "exp_caco2_efflux": {
+              "main": 0.7443,
+              "spearman": 0.6993
+            },
+            "exp_mppb": {
+              "main": 0.78,
+              "spearman": 0.6036
+            },
+            "exp_mbpb": {
+              "main": 0.5362,
+              "spearman": 0.7965
+            },
+            "exp_mgmb": {
+              "main": 0.48,
+              "spearman": 0.7456
+            }
+          }
+        },
+        "openadmet-pxr": {
+          "mean_main": 0.4656,
+          "mean_spearman": 0.4767,
+          "per_ep": {
+            "pxr_pec50": {
+              "main": 0.4762,
+              "spearman": 0.7811
+            },
+            "pxr_emax": {
+              "main": 0.4551,
+              "spearman": 0.1723
+            }
+          }
+        },
+        "openadmet-cyp-inh": {
+          "mean_main": 0.9533,
+          "mean_spearman": 0.6452,
+          "per_ep": {
+            "cyp1a2_inh": {
+              "main": 0.9368,
+              "spearman": 0.736
+            },
+            "cyp2c9_inh": {
+              "main": 0.6103,
+              "spearman": 0.741
+            },
+            "cyp2d6_inh": {
+              "main": 1.635,
+              "spearman": 0.3349
+            },
+            "cyp3a4_inh": {
+              "main": 0.6309,
+              "spearman": 0.7688
+            }
+          }
+        },
+        "openadmet-cyp-tdi": {
+          "mean_main": 0.3921,
+          "mean_spearman": null,
+          "per_ep": {
+            "cyp2d6_tdi": {
+              "main": 0.1226,
+              "spearman": null
+            },
+            "cyp3a4_tdi": {
+              "main": 0.6615,
+              "spearman": null
+            }
+          }
+        }
+      }
+    },
+    "M6_UniMolV2_Only": {
+      "train_s": 40.2,
+      "rankme_512": 182.9,
+      "rankme_64": 37.1,
+      "blind_3d_shape_8conf_mean": {
+        "mean_r2": 0.7261,
+        "mean_r2_128d": 0.6477,
+        "per_desc": {
+          "NPR1": 0.7644,
+          "NPR2": 0.7605,
+          "Asphericity": 0.8034,
+          "Eccentricity": 0.5953,
+          "PBF": 0.4589,
+          "RadiusOfGyration": 0.9574,
+          "SpherocityIndex": 0.6566,
+          "ISF": 0.8125
+        }
+      },
+      "blind_3d_shape_8conf_flex_std": {
+        "mean_r2": 0.3882,
+        "per_desc": {
+          "NPR1": 0.3419,
+          "NPR2": 0.2868,
+          "Asphericity": 0.4237,
+          "Eccentricity": 0.2851,
+          "PBF": 0.2425,
+          "RadiusOfGyration": 0.5668,
+          "SpherocityIndex": 0.3413,
+          "ISF": 0.6178
+        }
+      },
+      "pm6_64_unseen": {
+        "mean_r2": 0.8407,
+        "median_r2": 0.865,
+        "n_ge_080": 42
+      },
+      "symmetry_2d_r2": 0.6472,
+      "openadmet_17": {
+        "openadmet-expansionrx": {
+          "mean_main": 0.7137,
+          "mean_spearman": 0.6508,
+          "per_ep": {
+            "exp_logd": {
+              "main": 0.6062,
+              "spearman": 0.7591
+            },
+            "exp_ksol": {
+              "main": 0.7431,
+              "spearman": 0.526
+            },
+            "exp_hlm": {
+              "main": 0.7819,
+              "spearman": 0.6224
+            },
+            "exp_mlm": {
+              "main": 0.8257,
+              "spearman": 0.5392
+            },
+            "exp_caco2_papp": {
+              "main": 0.8517,
+              "spearman": 0.5521
+            },
+            "exp_caco2_efflux": {
+              "main": 0.8112,
+              "spearman": 0.6147
+            },
+            "exp_mppb": {
+              "main": 0.7489,
+              "spearman": 0.6603
+            },
+            "exp_mbpb": {
+              "main": 0.5239,
+              "spearman": 0.8251
+            },
+            "exp_mgmb": {
+              "main": 0.5309,
+              "spearman": 0.758
+            }
+          }
+        },
+        "openadmet-pxr": {
+          "mean_main": 0.4873,
+          "mean_spearman": 0.4697,
+          "per_ep": {
+            "pxr_pec50": {
+              "main": 0.5273,
+              "spearman": 0.7408
+            },
+            "pxr_emax": {
+              "main": 0.4473,
+              "spearman": 0.1986
+            }
+          }
+        },
+        "openadmet-cyp-inh": {
+          "mean_main": 1.0271,
+          "mean_spearman": 0.5795,
+          "per_ep": {
+            "cyp1a2_inh": {
+              "main": 1.0075,
+              "spearman": 0.6719
+            },
+            "cyp2c9_inh": {
+              "main": 0.6791,
+              "spearman": 0.6694
+            },
+            "cyp2d6_inh": {
+              "main": 1.6927,
+              "spearman": 0.2804
+            },
+            "cyp3a4_inh": {
+              "main": 0.7293,
+              "spearman": 0.6963
+            }
+          }
+        },
+        "openadmet-cyp-tdi": {
+          "mean_main": 0.3901,
+          "mean_spearman": null,
+          "per_ep": {
+            "cyp2d6_tdi": {
+              "main": 0.138,
+              "spearman": null
+            },
+            "cyp3a4_tdi": {
+              "main": 0.6423,
+              "spearman": null
+            }
+          }
+        }
+      }
+    },
+    "M7_4T_plus_UniMolV2_plus_Shape16": {
+      "train_s": 101.0,
+      "rankme_512": 172.3,
+      "rankme_64": 45.7,
+      "blind_3d_shape_8conf_mean": {
+        "mean_r2": 0.7699,
+        "mean_r2_128d": 0.7245,
+        "per_desc": {
+          "NPR1": 0.8206,
+          "NPR2": 0.8287,
+          "Asphericity": 0.8509,
+          "Eccentricity": 0.6645,
+          "PBF": 0.464,
+          "RadiusOfGyration": 0.9666,
+          "SpherocityIndex": 0.7133,
+          "ISF": 0.8506
+        }
+      },
+      "blind_3d_shape_8conf_flex_std": {
+        "mean_r2": 0.4254,
+        "per_desc": {
+          "NPR1": 0.3907,
+          "NPR2": 0.3479,
+          "Asphericity": 0.4495,
+          "Eccentricity": 0.3575,
+          "PBF": 0.2591,
+          "RadiusOfGyration": 0.5756,
+          "SpherocityIndex": 0.378,
+          "ISF": 0.645
+        }
+      },
+      "pm6_64_unseen": {
+        "mean_r2": 0.8843,
+        "median_r2": 0.9089,
+        "n_ge_080": 54
+      },
+      "symmetry_2d_r2": 0.6958,
+      "openadmet_17": {
+        "openadmet-expansionrx": {
+          "mean_main": 0.6681,
+          "mean_spearman": 0.6681,
+          "per_ep": {
+            "exp_logd": {
+              "main": 0.5537,
+              "spearman": 0.7965
+            },
+            "exp_ksol": {
+              "main": 0.6639,
+              "spearman": 0.5712
+            },
+            "exp_hlm": {
+              "main": 0.8198,
+              "spearman": 0.5531
+            },
+            "exp_mlm": {
+              "main": 0.8424,
+              "spearman": 0.5191
+            },
+            "exp_caco2_papp": {
+              "main": 0.7606,
+              "spearman": 0.6341
+            },
+            "exp_caco2_efflux": {
+              "main": 0.7327,
+              "spearman": 0.6917
+            },
+            "exp_mppb": {
+              "main": 0.6594,
+              "spearman": 0.71
+            },
+            "exp_mbpb": {
+              "main": 0.4951,
+              "spearman": 0.8107
+            },
+            "exp_mgmb": {
+              "main": 0.4852,
+              "spearman": 0.7266
+            }
+          }
+        },
+        "openadmet-pxr": {
+          "mean_main": 0.4606,
+          "mean_spearman": 0.4969,
+          "per_ep": {
+            "pxr_pec50": {
+              "main": 0.4781,
+              "spearman": 0.7787
+            },
+            "pxr_emax": {
+              "main": 0.4431,
+              "spearman": 0.2151
+            }
+          }
+        },
+        "openadmet-cyp-inh": {
+          "mean_main": 0.9493,
+          "mean_spearman": 0.6504,
+          "per_ep": {
+            "cyp1a2_inh": {
+              "main": 0.9375,
+              "spearman": 0.7482
+            },
+            "cyp2c9_inh": {
+              "main": 0.6019,
+              "spearman": 0.7464
+            },
+            "cyp2d6_inh": {
+              "main": 1.6323,
+              "spearman": 0.3461
+            },
+            "cyp3a4_inh": {
+              "main": 0.6256,
+              "spearman": 0.761
+            }
+          }
+        },
+        "openadmet-cyp-tdi": {
+          "mean_main": 0.3752,
+          "mean_spearman": null,
+          "per_ep": {
+            "cyp2d6_tdi": {
+              "main": 0.119,
+              "spearman": null
+            },
+            "cyp3a4_tdi": {
+              "main": 0.6314,
+              "spearman": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "total_wall_s": 926.8
+}

@@ -134,9 +134,16 @@ All checkpoints are hosted on [GitHub Releases (`v1.0.0`)](https://github.com/N2
 
 ---
 
-## Reproducing Paper Results
+## Reproducing Paper Figures & Results
 
-Curated reproduction scripts for all main-text experiments and figures are provided in [`scripts/reproduce/`](scripts/reproduce/README.md).
+Verified numerical result JSONs for all 86 benchmark tasks, 5-TFM collinearity sweeps, RoFE controls, cross-encoder geometry audits, 3-axis physical probes, SAE decompositions, and ChEMBL3D width-scaling experiments are bundled in `results/` (~610 KB). Regenerate all quantitative manuscript and ESI figures on CPU in seconds:
+
+```bash
+python scripts/reproduce/make_figures.py      # -> outputs/figures/fig2..fig5_*.{pdf,png}
+python scripts/reproduce/make_esi_figures.py  # -> outputs/figures/figS1..figS3_*.{pdf,png}
+```
+
+Full experiment scripts and reproduction mappings are documented in [`scripts/reproduce/README.md`](scripts/reproduce/README.md).
 
 ## Citation
 

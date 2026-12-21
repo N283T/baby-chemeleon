@@ -24,7 +24,7 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
 
-OUT_DIR = Path("docs/paper/figures")
+OUT_DIR = Path("outputs/figures")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 INK = "#0F172A"
@@ -82,8 +82,8 @@ def save_fig(fig: plt.Figure, stem: str) -> None:
 # FIG S1: Non-Chemical N x rho Heatmap, 4-Encoder Generalization & RoFE Control
 # =============================================================================
 def make_fig_s1() -> None:
-    s1 = json.loads(Path("runs/exp_rev_s1_collinearity_gen/results.json").read_text())
-    rofe = json.loads(Path("runs/exp_followup_rofe/results.json").read_text())
+    s1 = json.loads(Path("results/exp_rev_s1_collinearity_gen/results.json").read_text())
+    rofe = json.loads(Path("results/exp_followup_rofe/results.json").read_text())
 
     fig = plt.figure(figsize=(10.8, 3.65))
 
@@ -272,7 +272,7 @@ def make_fig_s2() -> None:
 # FIG S3: Top-K SAE Attribution (980 Latents) & Held-Out Compound Error Anatomy
 # =============================================================================
 def make_fig_s3() -> None:
-    sae = json.loads(Path("runs/eval_r1_interpret_3d/results.json").read_text())["d1_sae_v3"]
+    sae = json.loads(Path("results/eval_r1_interpret_3d/results.json").read_text())["d1_sae_v3"]
 
     fig = plt.figure(figsize=(10.8, 3.65))
 

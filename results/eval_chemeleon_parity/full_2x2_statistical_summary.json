@@ -1,0 +1,1537 @@
+{
+  "ft_wdl": {
+    "Polaris/TDC (28)": {
+      "baby-512": [
+        0,
+        28,
+        0
+      ],
+      "baby-1024": [
+        0,
+        28,
+        0
+      ],
+      "distill-p1-mrl512": [
+        0,
+        16,
+        12
+      ],
+      "distill-monroe-mrl512": [
+        1,
+        25,
+        2
+      ],
+      "distill-omni-mrl512": [
+        2,
+        23,
+        3
+      ],
+      "distill-1t-chemeleon-jkpna512": [
+        0,
+        27,
+        1
+      ],
+      "distill-1t-monroe-jkpna512": [
+        6,
+        22,
+        0
+      ],
+      "distill-omni-v3-jkpna512": [
+        4,
+        24,
+        0
+      ]
+    },
+    "MoleculeACE (30)": {
+      "baby-512": [
+        0,
+        28,
+        2
+      ],
+      "baby-1024": [
+        0,
+        30,
+        0
+      ],
+      "distill-p1-mrl512": [
+        0,
+        7,
+        23
+      ],
+      "distill-monroe-mrl512": [
+        0,
+        23,
+        7
+      ],
+      "distill-omni-mrl512": [
+        0,
+        23,
+        7
+      ],
+      "distill-1t-chemeleon-jkpna512": [
+        0,
+        27,
+        3
+      ],
+      "distill-1t-monroe-jkpna512": [
+        0,
+        28,
+        2
+      ],
+      "distill-omni-v3-jkpna512": [
+        0,
+        28,
+        2
+      ]
+    },
+    "CheMeleon-58": {
+      "baby-512": [
+        0,
+        56,
+        2
+      ],
+      "baby-1024": [
+        0,
+        58,
+        0
+      ],
+      "distill-p1-mrl512": [
+        0,
+        23,
+        35
+      ],
+      "distill-monroe-mrl512": [
+        1,
+        48,
+        9
+      ],
+      "distill-omni-mrl512": [
+        2,
+        46,
+        10
+      ],
+      "distill-1t-chemeleon-jkpna512": [
+        0,
+        54,
+        4
+      ],
+      "distill-1t-monroe-jkpna512": [
+        6,
+        50,
+        2
+      ],
+      "distill-omni-v3-jkpna512": [
+        4,
+        52,
+        2
+      ]
+    },
+    "OpenADMET (17)": {
+      "baby-512": [
+        0,
+        17,
+        0
+      ],
+      "baby-1024": [
+        0,
+        17,
+        0
+      ],
+      "distill-p1-mrl512": [
+        0,
+        10,
+        7
+      ],
+      "distill-monroe-mrl512": [
+        2,
+        14,
+        1
+      ],
+      "distill-omni-mrl512": [
+        1,
+        14,
+        2
+      ],
+      "distill-1t-chemeleon-jkpna512": [
+        0,
+        15,
+        2
+      ],
+      "distill-1t-monroe-jkpna512": [
+        3,
+        14,
+        0
+      ],
+      "distill-omni-v3-jkpna512": [
+        2,
+        15,
+        0
+      ]
+    },
+    "ALL (75)": {
+      "baby-512": [
+        0,
+        73,
+        2
+      ],
+      "baby-1024": [
+        0,
+        75,
+        0
+      ],
+      "distill-p1-mrl512": [
+        0,
+        33,
+        42
+      ],
+      "distill-monroe-mrl512": [
+        3,
+        62,
+        10
+      ],
+      "distill-omni-mrl512": [
+        3,
+        60,
+        12
+      ],
+      "distill-1t-chemeleon-jkpna512": [
+        0,
+        69,
+        6
+      ],
+      "distill-1t-monroe-jkpna512": [
+        9,
+        64,
+        2
+      ],
+      "distill-omni-v3-jkpna512": [
+        6,
+        67,
+        2
+      ]
+    }
+  },
+  "ft_top": {
+    "Polaris/TDC (28)": {
+      "chemeleon": 22,
+      "baby-512": 18,
+      "baby-1024": 20,
+      "distill-p1-mrl512": 9,
+      "distill-monroe-mrl512": 17,
+      "distill-omni-mrl512": 18,
+      "distill-1t-chemeleon-jkpna512": 18,
+      "distill-1t-monroe-jkpna512": 28,
+      "distill-omni-v3-jkpna512": 28
+    },
+    "MoleculeACE (30)": {
+      "chemeleon": 30,
+      "baby-512": 26,
+      "baby-1024": 28,
+      "distill-p1-mrl512": 2,
+      "distill-monroe-mrl512": 20,
+      "distill-omni-mrl512": 22,
+      "distill-1t-chemeleon-jkpna512": 24,
+      "distill-1t-monroe-jkpna512": 27,
+      "distill-omni-v3-jkpna512": 28
+    },
+    "CheMeleon-58": {
+      "chemeleon": 52,
+      "baby-512": 44,
+      "baby-1024": 48,
+      "distill-p1-mrl512": 11,
+      "distill-monroe-mrl512": 37,
+      "distill-omni-mrl512": 40,
+      "distill-1t-chemeleon-jkpna512": 42,
+      "distill-1t-monroe-jkpna512": 55,
+      "distill-omni-v3-jkpna512": 56
+    },
+    "OpenADMET (17)": {
+      "chemeleon": 14,
+      "baby-512": 13,
+      "baby-1024": 13,
+      "distill-p1-mrl512": 6,
+      "distill-monroe-mrl512": 11,
+      "distill-omni-mrl512": 11,
+      "distill-1t-chemeleon-jkpna512": 12,
+      "distill-1t-monroe-jkpna512": 17,
+      "distill-omni-v3-jkpna512": 16
+    },
+    "ALL (75)": {
+      "chemeleon": 66,
+      "baby-512": 57,
+      "baby-1024": 61,
+      "distill-p1-mrl512": 17,
+      "distill-monroe-mrl512": 48,
+      "distill-omni-mrl512": 51,
+      "distill-1t-chemeleon-jkpna512": 54,
+      "distill-1t-monroe-jkpna512": 72,
+      "distill-omni-v3-jkpna512": 72
+    }
+  },
+  "ft_cnt": {
+    "Polaris/TDC (28)": 28,
+    "MoleculeACE (30)": 30,
+    "CheMeleon-58": 58,
+    "OpenADMET (17)": 17,
+    "ALL (75)": 75
+  },
+  "ft_rel_med": {
+    "Polaris/TDC (28)": {
+      "baby-512": -0.18847492920494918,
+      "baby-1024": 0.03161959886558974,
+      "distill-p1-mrl512": -6.970682455800352,
+      "distill-monroe-mrl512": -0.47841343205955644,
+      "distill-omni-mrl512": 0.2958998283159657,
+      "distill-1t-chemeleon-jkpna512": -0.7968114885564148,
+      "distill-1t-monroe-jkpna512": 3.5223005406208587,
+      "distill-omni-v3-jkpna512": 3.9923944132957008
+    },
+    "MoleculeACE (30)": {
+      "baby-512": -2.361729976424839,
+      "baby-1024": -0.6172312852757801,
+      "distill-p1-mrl512": -9.694485490572067,
+      "distill-monroe-mrl512": -4.98664239941238,
+      "distill-omni-mrl512": -5.15298501482347,
+      "distill-1t-chemeleon-jkpna512": -3.120494528048255,
+      "distill-1t-monroe-jkpna512": -2.108104544794154,
+      "distill-omni-v3-jkpna512": -0.2845128133546838
+    },
+    "CheMeleon-58": {
+      "baby-512": -1.572110303767185,
+      "baby-1024": -0.06523369611469146,
+      "distill-p1-mrl512": -9.090262152666021,
+      "distill-monroe-mrl512": -3.413911201794644,
+      "distill-omni-mrl512": -2.729429684334791,
+      "distill-1t-chemeleon-jkpna512": -2.2901749766919695,
+      "distill-1t-monroe-jkpna512": 1.246222065578128,
+      "distill-omni-v3-jkpna512": 1.299724554229478
+    },
+    "OpenADMET (17)": {
+      "baby-512": -1.8263640270436243,
+      "baby-1024": -0.49390186238995215,
+      "distill-p1-mrl512": -9.909835492196557,
+      "distill-monroe-mrl512": -1.9024920984587346,
+      "distill-omni-mrl512": -2.7876282652866493,
+      "distill-1t-chemeleon-jkpna512": -1.053462268441323,
+      "distill-1t-monroe-jkpna512": 2.8547595757244353,
+      "distill-omni-v3-jkpna512": 2.143899672461935
+    },
+    "ALL (75)": {
+      "baby-512": -1.5853591360546804,
+      "baby-1024": -0.07177259070475157,
+      "distill-p1-mrl512": -9.325448538134482,
+      "distill-monroe-mrl512": -3.1927710843373536,
+      "distill-omni-mrl512": -2.754878731153234,
+      "distill-1t-chemeleon-jkpna512": -1.7690843901548958,
+      "distill-1t-monroe-jkpna512": 1.5698141756111432,
+      "distill-omni-v3-jkpna512": 1.6202042926399072
+    }
+  },
+  "ft_rel_mean": {
+    "Polaris/TDC (28)": {
+      "baby-512": -0.028156499671393855,
+      "baby-1024": -0.5468605512011114,
+      "distill-p1-mrl512": -9.39489208893916,
+      "distill-monroe-mrl512": -2.114201268300699,
+      "distill-omni-mrl512": -1.4195207442147713,
+      "distill-1t-chemeleon-jkpna512": -1.8226402469875806,
+      "distill-1t-monroe-jkpna512": 3.637559028829075,
+      "distill-omni-v3-jkpna512": 3.8380846133667617
+    },
+    "MoleculeACE (30)": {
+      "baby-512": -2.5130454628119776,
+      "baby-1024": -0.6187354265418498,
+      "distill-p1-mrl512": -11.596763926972796,
+      "distill-monroe-mrl512": -5.435861151161271,
+      "distill-omni-mrl512": -4.642513751716702,
+      "distill-1t-chemeleon-jkpna512": -3.415343948486956,
+      "distill-1t-monroe-jkpna512": -2.341008295982048,
+      "distill-omni-v3-jkpna512": -0.47275407827670984
+    },
+    "CheMeleon-58": {
+      "baby-512": -1.3134438943992819,
+      "baby-1024": -0.5840372108601141,
+      "distill-p1-mrl512": -10.533791315508283,
+      "distill-monroe-mrl512": -3.8323012077113394,
+      "distill-omni-mrl512": -3.086586092922667,
+      "distill-1t-chemeleon-jkpna512": -2.646452506383809,
+      "distill-1t-monroe-jkpna512": 0.5451966194440117,
+      "distill-omni-v3-jkpna512": 1.6083404625166908
+    },
+    "OpenADMET (17)": {
+      "baby-512": -2.1933310678799187,
+      "baby-1024": -0.20757680869993614,
+      "distill-p1-mrl512": -11.422631486027418,
+      "distill-monroe-mrl512": -1.3916851651973716,
+      "distill-omni-mrl512": -3.471074384421413,
+      "distill-1t-chemeleon-jkpna512": -2.6045211637492045,
+      "distill-1t-monroe-jkpna512": 4.230459483694558,
+      "distill-omni-v3-jkpna512": 2.3790919323096134
+    },
+    "ALL (75)": {
+      "baby-512": -1.512884987054893,
+      "baby-1024": -0.49870618637047376,
+      "distill-p1-mrl512": -10.735261754159287,
+      "distill-monroe-mrl512": -3.2790949047415063,
+      "distill-omni-mrl512": -3.173736772329049,
+      "distill-1t-chemeleon-jkpna512": -2.6369480687199656,
+      "distill-1t-monroe-jkpna512": 1.3805228686741355,
+      "distill-omni-v3-jkpna512": 1.7830441290030865
+    }
+  },
+  "ft_jkpna_vs_mean": {
+    "Polaris/TDC (28)": [
+      7,
+      21,
+      0
+    ],
+    "MoleculeACE (30)": [
+      3,
+      27,
+      0
+    ],
+    "CheMeleon-58": [
+      10,
+      48,
+      0
+    ],
+    "OpenADMET (17)": [
+      3,
+      14,
+      0
+    ],
+    "ALL (75)": [
+      13,
+      62,
+      0
+    ]
+  },
+  "tab_wdl": {
+    "Polaris/TDC (28)": {
+      "rdkit2d": [
+        6,
+        19,
+        3
+      ],
+      "baby-512": [
+        3,
+        24,
+        1
+      ],
+      "baby-256": [
+        0,
+        27,
+        1
+      ],
+      "baby-64": [
+        0,
+        19,
+        9
+      ],
+      "distill-p1-mrl512[:64]": [
+        0,
+        22,
+        6
+      ],
+      "distill-p1-mrl512[:128]": [
+        0,
+        24,
+        4
+      ],
+      "distill-p1-mrl512[:256]": [
+        0,
+        20,
+        8
+      ],
+      "distill-p1-mrl512[:512]": [
+        1,
+        18,
+        9
+      ],
+      "distill-monroe-mrl512[:64]": [
+        8,
+        20,
+        0
+      ],
+      "distill-monroe-mrl512[:128]": [
+        7,
+        21,
+        0
+      ],
+      "distill-monroe-mrl512[:256]": [
+        7,
+        20,
+        1
+      ],
+      "distill-monroe-mrl512[:512]": [
+        8,
+        19,
+        1
+      ],
+      "distill-omni-mrl512[:64]": [
+        9,
+        18,
+        1
+      ],
+      "distill-omni-mrl512[:128]": [
+        12,
+        16,
+        0
+      ],
+      "distill-omni-mrl512[:256]": [
+        11,
+        17,
+        0
+      ],
+      "distill-omni-mrl512[:512]": [
+        13,
+        15,
+        0
+      ],
+      "distill-1t-chemeleon-jkpna512[:64]": [
+        1,
+        27,
+        0
+      ],
+      "distill-1t-chemeleon-jkpna512[:128]": [
+        3,
+        23,
+        2
+      ],
+      "distill-1t-chemeleon-jkpna512[:256]": [
+        1,
+        25,
+        2
+      ],
+      "distill-1t-chemeleon-jkpna512[:512]": [
+        1,
+        23,
+        4
+      ],
+      "distill-1t-monroe-jkpna512[:64]": [
+        10,
+        18,
+        0
+      ],
+      "distill-1t-monroe-jkpna512[:128]": [
+        10,
+        18,
+        0
+      ],
+      "distill-1t-monroe-jkpna512[:256]": [
+        9,
+        19,
+        0
+      ],
+      "distill-1t-monroe-jkpna512[:512]": [
+        9,
+        19,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:64]": [
+        12,
+        16,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:128]": [
+        11,
+        17,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:256]": [
+        10,
+        18,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:512]": [
+        10,
+        18,
+        0
+      ]
+    },
+    "MoleculeACE (30)": {
+      "rdkit2d": [
+        0,
+        22,
+        8
+      ],
+      "baby-512": [
+        0,
+        27,
+        3
+      ],
+      "baby-256": [
+        0,
+        26,
+        4
+      ],
+      "baby-64": [
+        0,
+        23,
+        7
+      ],
+      "distill-p1-mrl512[:64]": [
+        0,
+        25,
+        5
+      ],
+      "distill-p1-mrl512[:128]": [
+        0,
+        27,
+        3
+      ],
+      "distill-p1-mrl512[:256]": [
+        0,
+        25,
+        5
+      ],
+      "distill-p1-mrl512[:512]": [
+        0,
+        26,
+        4
+      ],
+      "distill-monroe-mrl512[:64]": [
+        1,
+        29,
+        0
+      ],
+      "distill-monroe-mrl512[:128]": [
+        1,
+        29,
+        0
+      ],
+      "distill-monroe-mrl512[:256]": [
+        0,
+        30,
+        0
+      ],
+      "distill-monroe-mrl512[:512]": [
+        1,
+        29,
+        0
+      ],
+      "distill-omni-mrl512[:64]": [
+        0,
+        29,
+        1
+      ],
+      "distill-omni-mrl512[:128]": [
+        2,
+        28,
+        0
+      ],
+      "distill-omni-mrl512[:256]": [
+        3,
+        27,
+        0
+      ],
+      "distill-omni-mrl512[:512]": [
+        2,
+        28,
+        0
+      ],
+      "distill-1t-chemeleon-jkpna512[:64]": [
+        0,
+        24,
+        6
+      ],
+      "distill-1t-chemeleon-jkpna512[:128]": [
+        0,
+        27,
+        3
+      ],
+      "distill-1t-chemeleon-jkpna512[:256]": [
+        0,
+        28,
+        2
+      ],
+      "distill-1t-chemeleon-jkpna512[:512]": [
+        1,
+        27,
+        2
+      ],
+      "distill-1t-monroe-jkpna512[:64]": [
+        1,
+        29,
+        0
+      ],
+      "distill-1t-monroe-jkpna512[:128]": [
+        1,
+        29,
+        0
+      ],
+      "distill-1t-monroe-jkpna512[:256]": [
+        1,
+        28,
+        1
+      ],
+      "distill-1t-monroe-jkpna512[:512]": [
+        1,
+        29,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:64]": [
+        0,
+        30,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:128]": [
+        0,
+        30,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:256]": [
+        2,
+        28,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:512]": [
+        3,
+        27,
+        0
+      ]
+    },
+    "CheMeleon-58": {
+      "rdkit2d": [
+        6,
+        41,
+        11
+      ],
+      "baby-512": [
+        3,
+        51,
+        4
+      ],
+      "baby-256": [
+        0,
+        53,
+        5
+      ],
+      "baby-64": [
+        0,
+        42,
+        16
+      ],
+      "distill-p1-mrl512[:64]": [
+        0,
+        47,
+        11
+      ],
+      "distill-p1-mrl512[:128]": [
+        0,
+        51,
+        7
+      ],
+      "distill-p1-mrl512[:256]": [
+        0,
+        45,
+        13
+      ],
+      "distill-p1-mrl512[:512]": [
+        1,
+        44,
+        13
+      ],
+      "distill-monroe-mrl512[:64]": [
+        9,
+        49,
+        0
+      ],
+      "distill-monroe-mrl512[:128]": [
+        8,
+        50,
+        0
+      ],
+      "distill-monroe-mrl512[:256]": [
+        7,
+        50,
+        1
+      ],
+      "distill-monroe-mrl512[:512]": [
+        9,
+        48,
+        1
+      ],
+      "distill-omni-mrl512[:64]": [
+        9,
+        47,
+        2
+      ],
+      "distill-omni-mrl512[:128]": [
+        14,
+        44,
+        0
+      ],
+      "distill-omni-mrl512[:256]": [
+        14,
+        44,
+        0
+      ],
+      "distill-omni-mrl512[:512]": [
+        15,
+        43,
+        0
+      ],
+      "distill-1t-chemeleon-jkpna512[:64]": [
+        1,
+        51,
+        6
+      ],
+      "distill-1t-chemeleon-jkpna512[:128]": [
+        3,
+        50,
+        5
+      ],
+      "distill-1t-chemeleon-jkpna512[:256]": [
+        1,
+        53,
+        4
+      ],
+      "distill-1t-chemeleon-jkpna512[:512]": [
+        2,
+        50,
+        6
+      ],
+      "distill-1t-monroe-jkpna512[:64]": [
+        11,
+        47,
+        0
+      ],
+      "distill-1t-monroe-jkpna512[:128]": [
+        11,
+        47,
+        0
+      ],
+      "distill-1t-monroe-jkpna512[:256]": [
+        10,
+        47,
+        1
+      ],
+      "distill-1t-monroe-jkpna512[:512]": [
+        10,
+        48,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:64]": [
+        12,
+        46,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:128]": [
+        11,
+        47,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:256]": [
+        12,
+        46,
+        0
+      ],
+      "distill-omni-v3-jkpna512[:512]": [
+        13,
+        45,
+        0
+      ]
+    },
+    "OpenADMET (17)": {
+      "rdkit2d": [
+        4,
+        7,
+        6
+      ],
+      "baby-512": [
+        3,
+        10,
+        4
+      ],
+      "baby-256": [
+        4,
+        5,
+        8
+      ],
+      "baby-64": [
+        3,
+        4,
+        10
+      ],
+      "distill-p1-mrl512[:64]": [
+        4,
+        4,
+        9
+      ],
+      "distill-p1-mrl512[:128]": [
+        3,
+        6,
+        8
+      ],
+      "distill-p1-mrl512[:256]": [
+        2,
+        8,
+        7
+      ],
+      "distill-p1-mrl512[:512]": [
+        2,
+        6,
+        9
+      ],
+      "distill-monroe-mrl512[:64]": [
+        7,
+        6,
+        4
+      ],
+      "distill-monroe-mrl512[:128]": [
+        11,
+        3,
+        3
+      ],
+      "distill-monroe-mrl512[:256]": [
+        10,
+        4,
+        3
+      ],
+      "distill-monroe-mrl512[:512]": [
+        9,
+        7,
+        1
+      ],
+      "distill-omni-mrl512[:64]": [
+        9,
+        5,
+        3
+      ],
+      "distill-omni-mrl512[:128]": [
+        9,
+        4,
+        4
+      ],
+      "distill-omni-mrl512[:256]": [
+        9,
+        5,
+        3
+      ],
+      "distill-omni-mrl512[:512]": [
+        9,
+        4,
+        4
+      ],
+      "distill-1t-chemeleon-jkpna512[:64]": [
+        4,
+        6,
+        7
+      ],
+      "distill-1t-chemeleon-jkpna512[:128]": [
+        4,
+        6,
+        7
+      ],
+      "distill-1t-chemeleon-jkpna512[:256]": [
+        6,
+        5,
+        6
+      ],
+      "distill-1t-chemeleon-jkpna512[:512]": [
+        4,
+        7,
+        6
+      ],
+      "distill-1t-monroe-jkpna512[:64]": [
+        9,
+        5,
+        3
+      ],
+      "distill-1t-monroe-jkpna512[:128]": [
+        10,
+        6,
+        1
+      ],
+      "distill-1t-monroe-jkpna512[:256]": [
+        10,
+        6,
+        1
+      ],
+      "distill-1t-monroe-jkpna512[:512]": [
+        9,
+        5,
+        3
+      ],
+      "distill-omni-v3-jkpna512[:64]": [
+        9,
+        5,
+        3
+      ],
+      "distill-omni-v3-jkpna512[:128]": [
+        10,
+        5,
+        2
+      ],
+      "distill-omni-v3-jkpna512[:256]": [
+        11,
+        5,
+        1
+      ],
+      "distill-omni-v3-jkpna512[:512]": [
+        12,
+        5,
+        0
+      ]
+    },
+    "ALL (75)": {
+      "rdkit2d": [
+        10,
+        48,
+        17
+      ],
+      "baby-512": [
+        6,
+        61,
+        8
+      ],
+      "baby-256": [
+        4,
+        58,
+        13
+      ],
+      "baby-64": [
+        3,
+        46,
+        26
+      ],
+      "distill-p1-mrl512[:64]": [
+        4,
+        51,
+        20
+      ],
+      "distill-p1-mrl512[:128]": [
+        3,
+        57,
+        15
+      ],
+      "distill-p1-mrl512[:256]": [
+        2,
+        53,
+        20
+      ],
+      "distill-p1-mrl512[:512]": [
+        3,
+        50,
+        22
+      ],
+      "distill-monroe-mrl512[:64]": [
+        16,
+        55,
+        4
+      ],
+      "distill-monroe-mrl512[:128]": [
+        19,
+        53,
+        3
+      ],
+      "distill-monroe-mrl512[:256]": [
+        17,
+        54,
+        4
+      ],
+      "distill-monroe-mrl512[:512]": [
+        18,
+        55,
+        2
+      ],
+      "distill-omni-mrl512[:64]": [
+        18,
+        52,
+        5
+      ],
+      "distill-omni-mrl512[:128]": [
+        23,
+        48,
+        4
+      ],
+      "distill-omni-mrl512[:256]": [
+        23,
+        49,
+        3
+      ],
+      "distill-omni-mrl512[:512]": [
+        24,
+        47,
+        4
+      ],
+      "distill-1t-chemeleon-jkpna512[:64]": [
+        5,
+        57,
+        13
+      ],
+      "distill-1t-chemeleon-jkpna512[:128]": [
+        7,
+        56,
+        12
+      ],
+      "distill-1t-chemeleon-jkpna512[:256]": [
+        7,
+        58,
+        10
+      ],
+      "distill-1t-chemeleon-jkpna512[:512]": [
+        6,
+        57,
+        12
+      ],
+      "distill-1t-monroe-jkpna512[:64]": [
+        20,
+        52,
+        3
+      ],
+      "distill-1t-monroe-jkpna512[:128]": [
+        21,
+        53,
+        1
+      ],
+      "distill-1t-monroe-jkpna512[:256]": [
+        20,
+        53,
+        2
+      ],
+      "distill-1t-monroe-jkpna512[:512]": [
+        19,
+        53,
+        3
+      ],
+      "distill-omni-v3-jkpna512[:64]": [
+        21,
+        51,
+        3
+      ],
+      "distill-omni-v3-jkpna512[:128]": [
+        21,
+        52,
+        2
+      ],
+      "distill-omni-v3-jkpna512[:256]": [
+        23,
+        51,
+        1
+      ],
+      "distill-omni-v3-jkpna512[:512]": [
+        25,
+        50,
+        0
+      ]
+    }
+  },
+  "tab_rel_med": {
+    "Polaris/TDC (28)": {
+      "rdkit2d": 0.8891168698341725,
+      "baby-512": 0.19834063912900307,
+      "baby-256": -0.05151724329031144,
+      "baby-64": -3.2566944227191277,
+      "distill-p1-mrl512[:64]": -1.6667260465774338,
+      "distill-p1-mrl512[:128]": -0.5699598463223778,
+      "distill-p1-mrl512[:256]": -1.3000457722078171,
+      "distill-p1-mrl512[:512]": -2.0157410166648244,
+      "distill-monroe-mrl512[:64]": 4.637799874324626,
+      "distill-monroe-mrl512[:128]": 3.265031663586525,
+      "distill-monroe-mrl512[:256]": 3.9759352910940913,
+      "distill-monroe-mrl512[:512]": 3.8947841694968766,
+      "distill-omni-mrl512[:64]": 4.853348743445298,
+      "distill-omni-mrl512[:128]": 5.15621124244041,
+      "distill-omni-mrl512[:256]": 5.088506332695125,
+      "distill-omni-mrl512[:512]": 5.866267770924983,
+      "distill-1t-chemeleon-jkpna512[:64]": -0.6414652810718424,
+      "distill-1t-chemeleon-jkpna512[:128]": 0.8811469662234657,
+      "distill-1t-chemeleon-jkpna512[:256]": -0.2588797830790265,
+      "distill-1t-chemeleon-jkpna512[:512]": -0.5880915965506625,
+      "distill-1t-monroe-jkpna512[:64]": 3.382102128717376,
+      "distill-1t-monroe-jkpna512[:128]": 3.5999392977017326,
+      "distill-1t-monroe-jkpna512[:256]": 2.456529432795186,
+      "distill-1t-monroe-jkpna512[:512]": 2.6882918509569924,
+      "distill-omni-v3-jkpna512[:64]": 4.116748582823778,
+      "distill-omni-v3-jkpna512[:128]": 5.947336690329307,
+      "distill-omni-v3-jkpna512[:256]": 5.514386623461703,
+      "distill-omni-v3-jkpna512[:512]": 4.483251425155559
+    },
+    "MoleculeACE (30)": {
+      "rdkit2d": -1.9470918260931693,
+      "baby-512": -0.7373038523279272,
+      "baby-256": -1.1841595590487235,
+      "baby-64": -2.242550024932113,
+      "distill-p1-mrl512[:64]": -2.279608390983431,
+      "distill-p1-mrl512[:128]": -1.5961407892608546,
+      "distill-p1-mrl512[:256]": -1.2485347796782627,
+      "distill-p1-mrl512[:512]": -1.5276894923390398,
+      "distill-monroe-mrl512[:64]": 0.533123501387538,
+      "distill-monroe-mrl512[:128]": 0.8672526163378689,
+      "distill-monroe-mrl512[:256]": 1.2698052278363452,
+      "distill-monroe-mrl512[:512]": 1.4478191803206255,
+      "distill-omni-mrl512[:64]": 0.6799742529605648,
+      "distill-omni-mrl512[:128]": 1.0788265321742654,
+      "distill-omni-mrl512[:256]": 1.4248453156806824,
+      "distill-omni-mrl512[:512]": 2.1728255476277036,
+      "distill-1t-chemeleon-jkpna512[:64]": -2.076386317160119,
+      "distill-1t-chemeleon-jkpna512[:128]": -0.9549561146512662,
+      "distill-1t-chemeleon-jkpna512[:256]": -0.7071798658887396,
+      "distill-1t-chemeleon-jkpna512[:512]": -0.9747456353281593,
+      "distill-1t-monroe-jkpna512[:64]": -0.5143626769211699,
+      "distill-1t-monroe-jkpna512[:128]": 0.07075537766546916,
+      "distill-1t-monroe-jkpna512[:256]": -0.7182362637511426,
+      "distill-1t-monroe-jkpna512[:512]": -0.027314031642674208,
+      "distill-omni-v3-jkpna512[:64]": 0.5857402415703807,
+      "distill-omni-v3-jkpna512[:128]": 1.2674003035436172,
+      "distill-omni-v3-jkpna512[:256]": 1.0554474322513148,
+      "distill-omni-v3-jkpna512[:512]": 1.2748721915910637
+    },
+    "CheMeleon-58": {
+      "rdkit2d": -0.43703882412314726,
+      "baby-512": -0.42763336268889846,
+      "baby-256": -0.6640744869832818,
+      "baby-64": -2.7244624417477254,
+      "distill-p1-mrl512[:64]": -2.0915249207666746,
+      "distill-p1-mrl512[:128]": -1.408929674237524,
+      "distill-p1-mrl512[:256]": -1.276611677746394,
+      "distill-p1-mrl512[:512]": -1.7262012417014232,
+      "distill-monroe-mrl512[:64]": 2.0304810733810785,
+      "distill-monroe-mrl512[:128]": 2.1701039995561024,
+      "distill-monroe-mrl512[:256]": 1.9385614839570375,
+      "distill-monroe-mrl512[:512]": 2.3258814115596875,
+      "distill-omni-mrl512[:64]": 1.4495543451821549,
+      "distill-omni-mrl512[:128]": 1.9253430815583616,
+      "distill-omni-mrl512[:256]": 2.6237386647993066,
+      "distill-omni-mrl512[:512]": 2.97545077123313,
+      "distill-1t-chemeleon-jkpna512[:64]": -1.259085606174567,
+      "distill-1t-chemeleon-jkpna512[:128]": -0.4209789314731699,
+      "distill-1t-chemeleon-jkpna512[:256]": -0.633467236447312,
+      "distill-1t-chemeleon-jkpna512[:512]": -0.8530044960116749,
+      "distill-1t-monroe-jkpna512[:64]": 1.1327274940214718,
+      "distill-1t-monroe-jkpna512[:128]": 1.3864921724631665,
+      "distill-1t-monroe-jkpna512[:256]": 1.1764542534628684,
+      "distill-1t-monroe-jkpna512[:512]": 0.7101978653165637,
+      "distill-omni-v3-jkpna512[:64]": 1.774167526642993,
+      "distill-omni-v3-jkpna512[:128]": 1.9354193645275783,
+      "distill-omni-v3-jkpna512[:256]": 2.0557335208990786,
+      "distill-omni-v3-jkpna512[:512]": 2.219088022031926
+    },
+    "OpenADMET (17)": {
+      "rdkit2d": -0.9141263540504796,
+      "baby-512": -0.9522620169341403,
+      "baby-256": -1.7035838670971,
+      "baby-64": -3.8508078962122174,
+      "distill-p1-mrl512[:64]": -2.4047320376248913,
+      "distill-p1-mrl512[:128]": -1.6885447557578779,
+      "distill-p1-mrl512[:256]": -2.3964894529569523,
+      "distill-p1-mrl512[:512]": -2.526100933923813,
+      "distill-monroe-mrl512[:64]": 2.3545922932444974,
+      "distill-monroe-mrl512[:128]": 6.761885351401528,
+      "distill-monroe-mrl512[:256]": 5.857676970623209,
+      "distill-monroe-mrl512[:512]": 3.4105270029725547,
+      "distill-omni-mrl512[:64]": 6.000543004237097,
+      "distill-omni-mrl512[:128]": 5.915999550280723,
+      "distill-omni-mrl512[:256]": 6.374639492642775,
+      "distill-omni-mrl512[:512]": 6.4943156513550875,
+      "distill-1t-chemeleon-jkpna512[:64]": -3.7248471808726045,
+      "distill-1t-chemeleon-jkpna512[:128]": -2.0610272866705994,
+      "distill-1t-chemeleon-jkpna512[:256]": -0.22646561566847528,
+      "distill-1t-chemeleon-jkpna512[:512]": 0.1764388195338395,
+      "distill-1t-monroe-jkpna512[:64]": 2.300844863085323,
+      "distill-1t-monroe-jkpna512[:128]": 6.260057045769107,
+      "distill-1t-monroe-jkpna512[:256]": 6.842004546436986,
+      "distill-1t-monroe-jkpna512[:512]": 8.918467835236447,
+      "distill-omni-v3-jkpna512[:64]": 3.190525802416786,
+      "distill-omni-v3-jkpna512[:128]": 6.505045148056573,
+      "distill-omni-v3-jkpna512[:256]": 8.117259501589812,
+      "distill-omni-v3-jkpna512[:512]": 9.496518886708994
+    },
+    "ALL (75)": {
+      "rdkit2d": -0.5537809523595649,
+      "baby-512": -0.4795936348141196,
+      "baby-256": -0.6812487044247599,
+      "baby-64": -2.8110974886251925,
+      "distill-p1-mrl512[:64]": -2.131308776759307,
+      "distill-p1-mrl512[:128]": -1.4880653592927309,
+      "distill-p1-mrl512[:256]": -1.3659129611817649,
+      "distill-p1-mrl512[:512]": -1.8206338503034558,
+      "distill-monroe-mrl512[:64]": 2.0356669375186964,
+      "distill-monroe-mrl512[:128]": 2.6206906950776223,
+      "distill-monroe-mrl512[:256]": 2.833523229413063,
+      "distill-monroe-mrl512[:512]": 2.3751817741153656,
+      "distill-omni-mrl512[:64]": 1.6954874659394468,
+      "distill-omni-mrl512[:128]": 2.5640911761929153,
+      "distill-omni-mrl512[:256]": 2.714699507308676,
+      "distill-omni-mrl512[:512]": 3.1959547612972203,
+      "distill-1t-chemeleon-jkpna512[:64]": -1.6781345661625764,
+      "distill-1t-chemeleon-jkpna512[:128]": -0.5199800555594876,
+      "distill-1t-chemeleon-jkpna512[:256]": -0.6085612339440968,
+      "distill-1t-chemeleon-jkpna512[:512]": -0.6068779501011519,
+      "distill-1t-monroe-jkpna512[:64]": 1.139682313555103,
+      "distill-1t-monroe-jkpna512[:128]": 1.7049513972636523,
+      "distill-1t-monroe-jkpna512[:256]": 1.5643721099759305,
+      "distill-1t-monroe-jkpna512[:512]": 1.6856585131245172,
+      "distill-omni-v3-jkpna512[:64]": 1.9749358778064459,
+      "distill-omni-v3-jkpna512[:128]": 1.9420870718683307,
+      "distill-omni-v3-jkpna512[:256]": 2.6933604794288564,
+      "distill-omni-v3-jkpna512[:512]": 2.938669241106831
+    }
+  },
+  "tab_rel_mean": {
+    "Polaris/TDC (28)": {
+      "rdkit2d": 1.1702277702659154,
+      "baby-512": 0.4274999873439719,
+      "baby-256": -0.6232820806026018,
+      "baby-64": -2.9949472662929786,
+      "distill-p1-mrl512[:64]": -2.4546808289137823,
+      "distill-p1-mrl512[:128]": -1.1832397263560088,
+      "distill-p1-mrl512[:256]": -2.96361406992948,
+      "distill-p1-mrl512[:512]": -2.47699120326016,
+      "distill-monroe-mrl512[:64]": 4.648314446476637,
+      "distill-monroe-mrl512[:128]": 4.098213225477569,
+      "distill-monroe-mrl512[:256]": 3.8186345673702364,
+      "distill-monroe-mrl512[:512]": 4.207282134845366,
+      "distill-omni-mrl512[:64]": 4.206271763053837,
+      "distill-omni-mrl512[:128]": 4.8817231504903855,
+      "distill-omni-mrl512[:256]": 5.283454170347433,
+      "distill-omni-mrl512[:512]": 5.083695940924143,
+      "distill-1t-chemeleon-jkpna512[:64]": -1.3288779048050736,
+      "distill-1t-chemeleon-jkpna512[:128]": 0.448812800728247,
+      "distill-1t-chemeleon-jkpna512[:256]": -0.30858005499316726,
+      "distill-1t-chemeleon-jkpna512[:512]": -1.1328074954570584,
+      "distill-1t-monroe-jkpna512[:64]": 4.836085313517998,
+      "distill-1t-monroe-jkpna512[:128]": 4.93799127283348,
+      "distill-1t-monroe-jkpna512[:256]": 3.524698652170684,
+      "distill-1t-monroe-jkpna512[:512]": 3.898704875407048,
+      "distill-omni-v3-jkpna512[:64]": 5.367877006420338,
+      "distill-omni-v3-jkpna512[:128]": 5.316580704118287,
+      "distill-omni-v3-jkpna512[:256]": 5.9876498059233025,
+      "distill-omni-v3-jkpna512[:512]": 6.05562649733667
+    },
+    "MoleculeACE (30)": {
+      "rdkit2d": -1.8621362621412376,
+      "baby-512": -0.8435968549272396,
+      "baby-256": -1.310058683606285,
+      "baby-64": -2.7261010366233482,
+      "distill-p1-mrl512[:64]": -2.442043297967385,
+      "distill-p1-mrl512[:128]": -1.6948039261417611,
+      "distill-p1-mrl512[:256]": -1.799633985766836,
+      "distill-p1-mrl512[:512]": -1.744507239714935,
+      "distill-monroe-mrl512[:64]": 0.7108425720826277,
+      "distill-monroe-mrl512[:128]": 1.1355703043419012,
+      "distill-monroe-mrl512[:256]": 1.521086240280917,
+      "distill-monroe-mrl512[:512]": 1.5983896314954555,
+      "distill-omni-mrl512[:64]": 0.6143136440833371,
+      "distill-omni-mrl512[:128]": 1.4829572428954465,
+      "distill-omni-mrl512[:256]": 1.6386801875535077,
+      "distill-omni-mrl512[:512]": 2.007035582646238,
+      "distill-1t-chemeleon-jkpna512[:64]": -2.1491017666346237,
+      "distill-1t-chemeleon-jkpna512[:128]": -1.2862148965372449,
+      "distill-1t-chemeleon-jkpna512[:256]": -1.0399535219220881,
+      "distill-1t-chemeleon-jkpna512[:512]": -1.0906359139546304,
+      "distill-1t-monroe-jkpna512[:64]": -0.4456856534073856,
+      "distill-1t-monroe-jkpna512[:128]": -0.27948760801223044,
+      "distill-1t-monroe-jkpna512[:256]": -0.30784082202753577,
+      "distill-1t-monroe-jkpna512[:512]": -0.050695258588566834,
+      "distill-omni-v3-jkpna512[:64]": 0.766545877050214,
+      "distill-omni-v3-jkpna512[:128]": 1.1498103638867003,
+      "distill-omni-v3-jkpna512[:256]": 1.2718083606060318,
+      "distill-omni-v3-jkpna512[:512]": 1.3880873390703699
+    },
+    "CheMeleon-58": {
+      "rdkit2d": -0.3982363844274395,
+      "baby-512": -0.2299638965894133,
+      "baby-256": -0.9785113580182999,
+      "baby-64": -2.8558888716362727,
+      "distill-p1-mrl512[:64]": -2.4481441749759902,
+      "distill-p1-mrl512[:128]": -1.447841898658984,
+      "distill-p1-mrl512[:256]": -2.3615554057074233,
+      "distill-p1-mrl512[:512]": -2.0981201876333198,
+      "distill-monroe-mrl512[:64]": 2.61169106316939,
+      "distill-monroe-mrl512[:128]": 2.5658117145453283,
+      "distill-monroe-mrl512[:256]": 2.630247501634382,
+      "distill-monroe-mrl512[:512]": 2.8578549779402396,
+      "distill-omni-mrl512[:64]": 2.348362391172544,
+      "distill-omni-mrl512[:128]": 3.1237407844930036,
+      "distill-omni-mrl512[:256]": 3.398226248212644,
+      "distill-omni-mrl512[:512]": 3.4923198935390194,
+      "distill-1t-chemeleon-jkpna512[:64]": -1.7531316264410473,
+      "distill-1t-chemeleon-jkpna512[:128]": -0.4486153185470074,
+      "distill-1t-chemeleon-jkpna512[:256]": -0.6868766758184711,
+      "distill-1t-chemeleon-jkpna512[:512]": -1.110994608473044,
+      "distill-1t-monroe-jkpna512[:64]": 2.104134813384179,
+      "distill-1t-monroe-jkpna512[:128]": 2.239295299982251,
+      "distill-1t-monroe-jkpna512[:256]": 1.5423506482750535,
+      "distill-1t-monroe-jkpna512[:512]": 1.8559117026506957,
+      "distill-omni-v3-jkpna512[:64]": 2.987878146401308,
+      "distill-omni-v3-jkpna512[:128]": 3.1613546660674667,
+      "distill-omni-v3-jkpna512[:256]": 3.548421472138507,
+      "distill-omni-v3-jkpna512[:512]": 3.6413821051299626
+    },
+    "OpenADMET (17)": {
+      "rdkit2d": 0.3139193960387895,
+      "baby-512": -2.344892676180982,
+      "baby-256": -2.3274150970838243,
+      "baby-64": -5.2118611843948495,
+      "distill-p1-mrl512[:64]": -3.0141112332916014,
+      "distill-p1-mrl512[:128]": -1.1164735952189735,
+      "distill-p1-mrl512[:256]": -1.829474331243443,
+      "distill-p1-mrl512[:512]": -3.3210414405489055,
+      "distill-monroe-mrl512[:64]": 3.4449858257274046,
+      "distill-monroe-mrl512[:128]": 5.54764820413515,
+      "distill-monroe-mrl512[:256]": 5.616527915338639,
+      "distill-monroe-mrl512[:512]": 5.3118947636113845,
+      "distill-omni-mrl512[:64]": 2.0711524353030137,
+      "distill-omni-mrl512[:128]": 3.6749454009415876,
+      "distill-omni-mrl512[:256]": 4.164350957032747,
+      "distill-omni-mrl512[:512]": 3.9306413714380426,
+      "distill-1t-chemeleon-jkpna512[:64]": -2.3435498183633032,
+      "distill-1t-chemeleon-jkpna512[:128]": -1.3813475946384686,
+      "distill-1t-chemeleon-jkpna512[:256]": 0.4916478433164555,
+      "distill-1t-chemeleon-jkpna512[:512]": -0.41337512113025643,
+      "distill-1t-monroe-jkpna512[:64]": 3.730070254182991,
+      "distill-1t-monroe-jkpna512[:128]": 5.554955116171115,
+      "distill-1t-monroe-jkpna512[:256]": 5.368255402723175,
+      "distill-1t-monroe-jkpna512[:512]": 5.679912473801416,
+      "distill-omni-v3-jkpna512[:64]": 3.1530751311437006,
+      "distill-omni-v3-jkpna512[:128]": 4.590448746212448,
+      "distill-omni-v3-jkpna512[:256]": 6.761112618155495,
+      "distill-omni-v3-jkpna512[:512]": 8.306956607259384
+    },
+    "ALL (75)": {
+      "rdkit2d": -0.23681440752176092,
+      "baby-512": -0.7093477532968356,
+      "baby-256": -1.2842628722064855,
+      "baby-64": -3.389909262528217,
+      "distill-p1-mrl512[:64]": -2.576430041527529,
+      "distill-p1-mrl512[:128]": -1.3727317498792486,
+      "distill-p1-mrl512[:256]": -2.2409503621622546,
+      "distill-p1-mrl512[:512]": -2.3753156716275186,
+      "distill-monroe-mrl512[:64]": 2.800571209349207,
+      "distill-monroe-mrl512[:128]": 3.241694652185688,
+      "distill-monroe-mrl512[:256]": 3.3071377287406802,
+      "distill-monroe-mrl512[:512]": 3.4141039960256996,
+      "distill-omni-mrl512[:64]": 2.2855281345087834,
+      "distill-omni-mrl512[:128]": 3.2486804975546826,
+      "distill-omni-mrl512[:256]": 3.5718811822118686,
+      "distill-omni-mrl512[:512]": 3.5916727618627986,
+      "distill-1t-chemeleon-jkpna512[:64]": -1.8869597499434254,
+      "distill-1t-chemeleon-jkpna512[:128]": -0.660034634461072,
+      "distill-1t-chemeleon-jkpna512[:256]": -0.4197444514812211,
+      "distill-1t-chemeleon-jkpna512[:512]": -0.9528675246753454,
+      "distill-1t-monroe-jkpna512[:64]": 2.472680179965243,
+      "distill-1t-monroe-jkpna512[:128]": 2.9908448583183933,
+      "distill-1t-monroe-jkpna512[:256]": 2.409555725949961,
+      "distill-1t-monroe-jkpna512[:512]": 2.722685210778193,
+      "distill-omni-v3-jkpna512[:64]": 3.025322796276251,
+      "distill-omni-v3-jkpna512[:128]": 3.4852826575669953,
+      "distill-omni-v3-jkpna512[:256]": 4.276631465235691,
+      "distill-omni-v3-jkpna512[:512]": 4.698912325612631
+    }
+  },
+  "tab_jkpna_vs_mean": {
+    "Polaris/TDC (28)": {
+      "64": [
+        6,
+        20,
+        2
+      ],
+      "128": [
+        3,
+        22,
+        3
+      ],
+      "256": [
+        2,
+        24,
+        2
+      ],
+      "512": [
+        3,
+        25,
+        0
+      ]
+    },
+    "MoleculeACE (30)": {
+      "64": [
+        2,
+        26,
+        2
+      ],
+      "128": [
+        2,
+        26,
+        2
+      ],
+      "256": [
+        1,
+        28,
+        1
+      ],
+      "512": [
+        2,
+        28,
+        0
+      ]
+    },
+    "CheMeleon-58": {
+      "64": [
+        8,
+        46,
+        4
+      ],
+      "128": [
+        5,
+        48,
+        5
+      ],
+      "256": [
+        3,
+        52,
+        3
+      ],
+      "512": [
+        5,
+        53,
+        0
+      ]
+    },
+    "OpenADMET (17)": {
+      "64": [
+        7,
+        5,
+        5
+      ],
+      "128": [
+        9,
+        5,
+        3
+      ],
+      "256": [
+        11,
+        5,
+        1
+      ],
+      "512": [
+        9,
+        7,
+        1
+      ]
+    },
+    "ALL (75)": {
+      "64": [
+        15,
+        51,
+        9
+      ],
+      "128": [
+        14,
+        53,
+        8
+      ],
+      "256": [
+        14,
+        57,
+        4
+      ],
+      "512": [
+        14,
+        60,
+        1
+      ]
+    }
+  }
+}
