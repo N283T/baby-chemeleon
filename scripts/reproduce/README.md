@@ -1,26 +1,25 @@
 # Paper Reproduction Scripts
 
-This directory contains the curated Paper #1 experiment and figure-generation scripts from
-*"Designing compact representations for data-efficient molecular property prediction with tabular foundation models"*.
+Curated experiment and figure-generation scripts accompanying:
+*"Rethinking molecular representations for tabular foundation models: compactness, chemical knowledge and predictive utility"*.
 
 | Paper Section / Figure | Script | Description |
 |---|---|---|
-| Section 2.1 / Fig. 2b–d, Fig. S1a–b | `exp_rev_s1_collinearity_generalization.py`, `exp_rev_s1_part2_axis345.py` | Constant-$I(X;Y)$ collinearity interventions across molecular encoders, linear combinations, non-chemical regression/classification, and $N \times \rho$ scaling |
-| Section 2.1 / Fig. 2b–c, Fig. 4a | `exp_followup_sdm_tfms.py` | Cross-architecture evaluation on `TabFM`, `KumoTabular-Large`, and `Causilo 1.5` |
-| Section 2.1 / Fig. 2a, Fig. 3a, Fig. S1c | `exp_followup_rofe.py` | 3-seed Haar-rotated PCA (`RoFE`) control on ExpansionRx, external 11 tasks, and `CycPeptMPDB` |
-| Section 2.2 / Fig. 3a–b, Table S7 | `exp_rev_a3_geometry_audit.py` | Cross-encoder geometry and teacher-reconstruction analysis (`RankMe`, standardized mean $|r_{ij}|$, $\text{PR}_{\text{corr}}$, size $R^2$, teacher reconstruction) |
-| Section 2.3 / Fig. 4, Table 1, Tables S13–S16 | `exp_rev_s2_a1_external_and_mrl_cv.py` | Locked external 11-task validation (`ASAP-Polaris-OpenADMET` 2025 + external TDC) and train-only `Auto-MRL` |
-| Section 2.4 / Fig. 5b, Table 2, Tables S10–S11 | `exp_rev_a2_capacity_crowding.py` | Controlled 100k $3 \times 2$ width-scaling aqueous `ChEMBL3D` (`AIMNet2-CPCM`) experiment (`256 / 512 / 1024d`) |
-| Figs. 2–5 & Figs. S1–S3 | `make_figures.py`, `make_esi_figures.py` | Standalone figure generation directly from the bundled `results/` JSON files (`outputs/figures/`) |
-| Offline 4-Teacher Distillation | `src/baby_chemeleon/distill.py` | Multi-teacher Matryoshka + relational cosine + covariance regularization loss (Equation 2) |
+| Fig. 1–5 (main figures) | `make_figures.py` (`make_p1_chemsci_fig{1..5}.py`, `p1_chemsci_svg.py`) | Generates all five manuscript figures directly from `results/` into `outputs/figures/` |
+| Figs. S1–S3 (ESI) | `make_esi_figures.py` | Generates all three ESI figures from `results/` into `outputs/figures/` |
+| Unified 86-task audit & cluster bootstrap | `exp_p1_chemsci_audit.py`, `exp_p1_chemsci_reaggregate_grouped86.py` | Split provenance, overlap checks, and 5,000-resample Murcko-scaffold cluster bootstrap |
+| Section 2.2 / Fig. 2c, Tables S8–S9 | `exp_p1_chemsci_matched_teachers.py` | 17-arm matched 4-teacher controls (`4T-190k-RoFE`, `4T-MLP-AE`, `4T-concat`, compute/coverage) |
+| Section 2.3 / Fig. 3c–d, Table S13 | `exp_p1_chemsci_size_controls.py` | 19-arm `CycPeptMPDB` Caco-2 and PAMPA size-control transfer study |
+| Section 2.4 / Fig. 4a–b, Tables S1–S6 | `exp_p1_chemsci_geometry_intervention.py`, `exp_rev_s1_collinearity_generalization.py`, `exp_followup_sdm_tfms.py` | Redundant column append, fixed-$d$ invertible shear/controls, and ZCA whitening across five TFM families |
+| Section 2.4 / Fig. 4c–d, Table 1, Table S15 | `exp_p1_chemsci_qm_width_replicate.py` | 3-seed 100k aqueous `ChEMBL3D` (`AIMNet2-CPCM`) width-scaling replication |
+| Section 2.5 / Fig. 5c–d, Tables S17–S19 | `exp_p1_chemsci_label_efficiency.py` | External-11 nested learning curves, normalized AULC, and 4-predictor low-$N$ comparisons |
+| Offline 4-teacher distillation | `src/baby_chemeleon/distill.py` | Multi-teacher Matryoshka + relational cosine + normalized correlation penalty |
 
-### Instant Figure Reproduction (CPU, ~2 seconds)
+## Quick Figure Reproduction (CPU)
 
 ```bash
 python scripts/reproduce/make_figures.py
 python scripts/reproduce/make_esi_figures.py
 ```
 
-All 15 source JSON files (including complete 86-task 95% confidence intervals in `results/exp_rev_s2_a1_external_mrl/esi_full_86tasks_ci.json`) are included in `results/`.
-
-> **Note:** Pretraining and full benchmark runs expect public datasets (`Polaris/TDC`, `MoleculeACE`, `OpenADMET`, `ASAP-Polaris-OpenADMET`, `CycPeptMPDB`, `Biogen ADME`, `ChEMBL3D`) and optional TFM packages (`pip install "baby-chemeleon[tfm,distill]"`). Inference with pretrained checkpoints only requires the base package (`pip install baby-chemeleon`).
+All 34 verified JSON artifacts (including `results/exp_p1_chemsci/audit/unified_86tasks_grouped_boot5000.json`) are bundled in `results/`. Note that `results/exp_p1_chemsci/geometry/stage1_results.json` omits the raw per-molecule prediction array (`conditions`) for repository size while preserving all summary, append, ZCA, and Holm-contrast fields verbatim.

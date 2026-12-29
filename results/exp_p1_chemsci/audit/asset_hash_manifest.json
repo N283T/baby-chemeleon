@@ -1,0 +1,264 @@
+{
+  "audit_host": {
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.13.11",
+    "timestamp_utc": "2026-12-27T23:45:44Z"
+  },
+  "n_lightweight_present": 43,
+  "n_lightweight_missing": 0,
+  "lightweight_missing": [],
+  "lightweight_files": {
+    "docs/paper/manuscript.tex": {
+      "size_bytes": 53449,
+      "sha256": "5a51cc3fd8a2d94a2b696914bdf16e6e2c971fa9eed003d7faa43d54a54dcbf3"
+    },
+    "docs/paper/esi.tex": {
+      "size_bytes": 57324,
+      "sha256": "5c643b544584110165f0a0aea2ade4280401b298f509b980c3e992b374d58a41"
+    },
+    "docs/paper/cover_letter_chemsci.tex": {
+      "size_bytes": 5957,
+      "sha256": "78e3aff8d26994697f38f62e1b52f0de95909477a6c1fa9ce962a175c49d3be9"
+    },
+    "docs/paper/cover_letter_chemsci.md": {
+      "size_bytes": 5402,
+      "sha256": "34fb4d71f373c09a632ef8b31157b9bed6e5d35ed3368140f5fd3b7c128186be"
+    },
+    "docs/paper/references.bib": {
+      "size_bytes": 41813,
+      "sha256": "f643aec7f3f0a09c4f10bf044060d36bef3756df58f0d3320d997fa6b5d5d57d"
+    },
+    "scripts/exp_rev_s2_a1_external_and_mrl_cv.py": {
+      "size_bytes": 26768,
+      "sha256": "82674e763ca8e11bc9948bbcb203021bc9e1b8bff626fc6d5465d629c7c7a76f"
+    },
+    "scripts/exp_followup_rofe.py": {
+      "size_bytes": 17030,
+      "sha256": "d43423216cb96366d787435f7f0bab3b804b24ae19dad96918dc072d9037506d"
+    },
+    "scripts/exp_followup_sdm_tfms.py": {
+      "size_bytes": 24858,
+      "sha256": "ed1b1d437e60385a2bd43b6db6ba3262ac790d74e80415d5aa7d8a71a4a11c11"
+    },
+    "scripts/eval_chemeleon_parity.py": {
+      "size_bytes": 25296,
+      "sha256": "a458531a54a1fde0874da0ee5402fffe1545f2d34771d87e6bb77d8eb5f99b50"
+    },
+    "scripts/exp_step3_ecfp4_hybrid_75tasks.py": {
+      "size_bytes": 11355,
+      "sha256": "e4ba06cdb45ce15180d505743e5e7cba0359c9ce96575e09b04407656165a933"
+    },
+    "scripts/exp_rev_s1_collinearity_generalization.py": {
+      "size_bytes": 28514,
+      "sha256": "59743817c1889c9aa4ba23593f72068b9014a952dc097827c71db2596551bc33"
+    },
+    "scripts/exp_rev_s1_part2_axis345.py": {
+      "size_bytes": 16444,
+      "sha256": "3ad1ace65e95820472a924122f6e1a41ac13361086b9c5be47d0f14a9d52b1d8"
+    },
+    "scripts/exp_rev_a2_capacity_crowding.py": {
+      "size_bytes": 19361,
+      "sha256": "befe724716b528be65ec672bf41f62c2f9a46ebcf7c8aaa295f4ed789cefd589"
+    },
+    "scripts/exp_rev_a3_geometry_audit.py": {
+      "size_bytes": 23900,
+      "sha256": "e844e964aae32705505b495876bb36b84b36b3c62890131403e963591520883a"
+    },
+    "scripts/eval_readout_frontier.py": {
+      "size_bytes": 16650,
+      "sha256": "349b7b36174c63ffda67500c252bfbd48b87a510f3ab4bddc5d5d3895225edaa"
+    },
+    "scripts/exp_chembl3d_qm_water_audit.py": {
+      "size_bytes": 26742,
+      "sha256": "7c2669e789db14caf5bf35feb050d1e2f9c155257c9109c287afb4a891ec49a5"
+    },
+    "scripts/exp_step4_physics_audit.py": {
+      "size_bytes": 14785,
+      "sha256": "f86159db5782790ba2d1fa36b48772467bf083c2010ef2e0fc8d3e962624a6ec"
+    },
+    "runs/exp_rev_s2_a1_external_mrl/s2_preds.json": {
+      "size_bytes": 307743,
+      "sha256": "bf3698351ea90bfd57684482c3bc2997b51ac06a522a967c36ac26d960c7ff31"
+    },
+    "runs/exp_rev_s2_a1_external_mrl/s2_results.json": {
+      "size_bytes": 8355,
+      "sha256": "b3921deb5bc0589550b522303b60101cdbcb08772140a7f573f27709f9740bbe"
+    },
+    "runs/exp_rev_s2_a1_external_mrl/esi_full_86tasks_ci.json": {
+      "size_bytes": 66713,
+      "sha256": "7a0ea21f1641a1ff95f61444f69d659b89f038372fd5cb8efcff36ead4f7a84a"
+    },
+    "runs/exp_rev_s2_a1_external_mrl/results.json": {
+      "size_bytes": 51026,
+      "sha256": "e73b86499edaf8ad5be4b0198dcbeffae7c041bf2511aee53c24b087ae244ff6"
+    },
+    "runs/exp_step3_ecfp4_hybrid_75tasks/summary.json": {
+      "size_bytes": 5238,
+      "sha256": "421ab845a32f1c4edb41dbbdd04454e60a4a6f936c36d3f70b69c159fbc01d13"
+    },
+    "runs/exp_step3_ecfp4_hybrid_75tasks/symmetric_comparison_summary.json": {
+      "size_bytes": 5256,
+      "sha256": "4f05f5502d5546bcff3cde787132c46bc46677b0072dfe410eaf9f0c3932c033"
+    },
+    "runs/exp_step3_ecfp4_hybrid_75tasks/preds_symmetric_75.json": {
+      "size_bytes": 1639870,
+      "sha256": "62c3d79666fe2950a1d6f55c7d989e360cef19fa5ac451fdd212613d30a7f38e"
+    },
+    "runs/eval_chemeleon_parity/step1_statistical_summary.json": {
+      "size_bytes": 226288,
+      "sha256": "1d27c83da159f2bc6c7f3a2963d73e4c586a89ac89250c9afa9d5b77af65c130"
+    },
+    "runs/eval_chemeleon_parity/step2_jkpna512_statistical_summary.json": {
+      "size_bytes": 20844,
+      "sha256": "7e38b48532339fffcb9454a7feafbd39e6a910a65c1d6adc4cb0e95f020ca58c"
+    },
+    "runs/eval_chemeleon_parity/full_2x2_statistical_summary.json": {
+      "size_bytes": 37977,
+      "sha256": "1c17b6b23ced2a7dc03db820f9842a96bb08739c559db4323c1c2be35a356655"
+    },
+    "runs/eval_chemeleon_parity/tabpfn_results.json": {
+      "size_bytes": 693197,
+      "sha256": "5ddfa27c9fdfd7b6e979ddc871db89a5666e4cd203a61b4750ab25fc31234e51"
+    },
+    "runs/exp_followup_rofe/results.json": {
+      "size_bytes": 13774,
+      "sha256": "4724d0fbb9f15a2a0c49efe352dd590190904cd971f851bf8eec4e31de24e3d6"
+    },
+    "runs/exp_followup_sdm_tfms/results.json": {
+      "size_bytes": 22619,
+      "sha256": "ea396969429813401b18930b177743becec53aa57ffec965d94619b4a5524922"
+    },
+    "runs/exp_rev_s1_collinearity_gen/results.json": {
+      "size_bytes": 47143,
+      "sha256": "7363519794cb30b9d2ed21b3f401d9058b4a070fb8b90f26a75eca185d13d963"
+    },
+    "runs/exp_rev_a2_capacity_crowding/results.json": {
+      "size_bytes": 7983,
+      "sha256": "505b5594d1bc2b9fa353f01a5099f88c65e51dc2c7d1510ec68e7c151c33da2c"
+    },
+    "runs/exp_rev_a3_geometry/results.json": {
+      "size_bytes": 32231,
+      "sha256": "99c80b14494bd3b2bb729106b1049fa916efcebdc95f9b002f9574faa62f0de8"
+    },
+    "runs/eval_readout_frontier/results.json": {
+      "size_bytes": 9285,
+      "sha256": "48a7ea0ba589def37de7aaecb2733113523a52c006e3ece601b5d9a325fb71c0"
+    },
+    "runs/exp_chembl3d_qm_water_audit/results.json": {
+      "size_bytes": 17884,
+      "sha256": "2276318bfd532a2aecce942c19d5b9f8e11a5d9bdb3d010e2dd1eb7bd35d0fb2"
+    },
+    "runs/eval_r1_collinearity/results.json": {
+      "size_bytes": 15115,
+      "sha256": "95ee500a4d7a9ee79e1ec6e13d4111366bebe8a713ae8cb63ff21aac06c14e37"
+    },
+    "runs/eval_biogen_adme/results.json": {
+      "size_bytes": 348422,
+      "sha256": "edc9fcf3ea235cd97c72e9aa791f23b2c4ce91161ba6ce97374700611ede5eee"
+    },
+    "runs/distill-omni-v3-jkpna512/eval_all_suites.json": {
+      "size_bytes": 2222,
+      "sha256": "01b7c413eec04decfcb148485c411e6c16214ec347c0a89460ec30d6efe9c62f"
+    },
+    "runs/distill-omni-v3-jkpna512/summary.json": {
+      "size_bytes": 368,
+      "sha256": "4cdd1f0215f0d8cc05669e0799241258f34fe8c6aab0a77fc4268554875a3857"
+    },
+    "runs/distill-omni-v3-jkpna512-s42/eval_all_suites.json": {
+      "size_bytes": 1313,
+      "sha256": "177cfb79bb25b745d6208f63375123b3ad19fdbfa99ce0b276ab74b2e85564bc"
+    },
+    "runs/distill-omni-v3-jkpna512-s42/summary.json": {
+      "size_bytes": 375,
+      "sha256": "abf07f88ffad72cfafa8c26ff3f634df2778aaa5d9846af0d6386c75752e35ed"
+    },
+    "runs/distill-omni-v3-jkpna512-s2026/eval_all_suites.json": {
+      "size_bytes": 1316,
+      "sha256": "0635b4c846fd77d5cc4a45e21961c51bfa2f08626654f73c23afd77787d98b22"
+    },
+    "runs/distill-omni-v3-jkpna512-s2026/summary.json": {
+      "size_bytes": 376,
+      "sha256": "c9b6ee07e3db7d4146b8463b6fdc31a53bb53e17ebabcd8fd0bd35dfdbc48320"
+    }
+  },
+  "heavy_assets_status": {
+    "data/distill_200k/smiles.txt": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 9313512,
+      "sha256": "239f5b9c5e27c8f71477c8f4e2eb939f2bd1f5febb9034a77c40de8bae6573b9"
+    },
+    "data/distill_200k/teacher_chemeleon2048.npy": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 819200128
+    },
+    "data/distill_200k/teacher_minimol512.npy": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 204800128
+    },
+    "data/distill_200k/teacher_monroe720.npy": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 288000128
+    },
+    "data/distill_200k/teacher_mordred1592.npy": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 636800128
+    },
+    "data/benchmarks/chemeleon_mp.pt": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 34859448,
+      "sha256": "c376624d3407204e780a0ed13a9ac097cc9bb1c13ef89cdbc633c1715c183651"
+    },
+    "data/benchmarks/external_untouched_s2": {
+      "present": true,
+      "is_dir": true
+    },
+    "data/benchmarks/non_admet/cycpeptmpdb.csv": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 15842300,
+      "sha256": "16d09a19e1a7251f165fdaf89992a878028268a032ca0279269bf6aecf58c2cb"
+    },
+    "runs/distill-omni-v3-jkpna512/export/mp.pt": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 7696285,
+      "sha256": "46b8a949ba5338347e29c541bc1ca445f70e9ca1bbd57d059d58c716316bd1ed"
+    },
+    "runs/distill-omni-v3-jkpna512-s42/export/mp.pt": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 7696285,
+      "sha256": "09cf5a4cd6d7b8b74a8e117022e2e903c918248b6d6a331afa666869828f028e"
+    },
+    "runs/distill-omni-v3-jkpna512-s2026/export/mp.pt": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 7696285,
+      "sha256": "ac6e6610c22d66b18352dfe8b7834fdca96aa0eebab23587a75f6ed3c7a5b5bf"
+    },
+    "runs/distill-1t-chemeleon-jkpna512/export/mp.pt": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 7696285,
+      "sha256": "9af988078399a0809f9070ae249534e9e2cea62f55979a63778cfd4e2fd26c6a"
+    },
+    "runs/distill-1t-monroe-jkpna512/export/mp.pt": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 7696285,
+      "sha256": "0b8452f905b53757a93c7f716cddc76a3700f693a2ea7ed1c139fd3c45ce3315"
+    },
+    "runs/bench.duckdb": {
+      "present": true,
+      "is_dir": false,
+      "size_bytes": 16003072,
+      "sha256": "a20595855c95d420cb49cc4cecca501d34346fbe11946163eb93f4ed0b426228"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "n_discrepancies": 12,
+  "by_severity": {
+    "HIGH": 6,
+    "MEDIUM": 5,
+    "LOW": 1
+  },
+  "items": [
+    {
+      "id": "P0-01",
+      "severity": "HIGH",
+      "category": "numerical_contradiction",
+      "location": "manuscript.tex §2.2 (line 77) vs ESI Table S8 & eval_all_suites.json",
+      "manuscript_claim": "3-seed reproducibility confirms CV < 0.7%",
+      "verified_reality": "Across 3 independent seeds (1701, 42, 2026; ddof=1), 9/17 metrics exceed 0.7% CV, including ExpansionRx RAE = 0.6502 +/- 0.0074 (CV = 1.14%), Biogen MAE (1.05%), CYP TDI PR-AUC (1.41%), and CycPeptMPDB PAMPA R2 (2.52%). Only 8/17 metrics (RankMe 0.08%, ExpRx Spearman 0.08%, MACE Cliff RMSE 0.18%, MACE RMSE 0.19%, CYP Inh MAE 0.31%, PXR MAE 0.49%, Caco-2 R2 0.54%, Biogen Spearman 0.60%) are < 0.7%.",
+      "required_action": "Replace blanket 'CV < 0.7%' with exact per-metric CV range (e.g. '0.1–1.4% across ADMET endpoints, 1.14% on ExpansionRx RAE, 2.52% on bRo5 PAMPA R2')."
+    },
+    {
+      "id": "P0-02",
+      "severity": "HIGH",
+      "category": "code_split_bug_risk",
+      "location": "scripts/exp_rev_s2_a1_external_and_mrl_cv.py::_murcko_split_80_20",
+      "manuscript_claim": "deterministic 80/20 Murcko-scaffold splits for the 4 external TDC classification tasks",
+      "verified_reality": "`_murcko_split_80_20` contains a row-level class-imbalance fallback (`tr_idx.remove(i); te_idx.append(i)`) that moves individual molecules rather than whole scaffold groups if test has <2 classes, and maps empty acyclic scaffolds to raw SMILES. Must be checked live on WSL2 against the 4 TDC datasets (`HIA_Hou`, `Skin_Reaction`, `Carcinogens_Lagunin`, `ClinTox`).",
+      "required_action": "Run live check on WSL2; if fallback fired on any TDC task, evaluate all models on whole-group `murcko_split_80_20_grouped` alongside legacy split table."
+    },
+    {
+      "id": "P0-03",
+      "severity": "HIGH",
+      "category": "statistical_methodology",
+      "location": "scripts/exp_step3_ecfp4_hybrid_75tasks.py::_paired_bootstrap & manuscript/ESI tables",
+      "manuscript_claim": "Paired molecule-level bootstrap (alpha = 0.05) across 86 tasks; Hyb-128 vs CheM+RD/FP = 28/46/1 (Table 1, Table S13) vs 27/46/2 (Table S14).",
+      "verified_reality": "(1) Legacy `_paired_bootstrap` sets `diffs[b] = 0.0` on single-class AUROC/PR-AUC draws, biasing percentile CIs. (2) Resample counts vary across tables (1,000 in `esi_full_86tasks_ci.json` -> 27/46/2 vs 2,000 in `symmetric_comparison_summary.json` -> 28/46/1). (3) Only molecule-level bootstrap is reported; scaffold/chemical-series cluster bootstrap, Holm family control, BH-FDR q=0.05, and nonzero p-value floor `2/(B+1)` are missing.",
+      "required_action": "Standardize on `B=5,000` paired bootstrap (molecule + scaffold cluster sensitivity, explicit dropped-draw counts, floor `2/(B_valid+1)`, pre-specified Holm + BH-FDR q=0.05) and synchronize Table 1 / S13 / S14."
+    },
+    {
+      "id": "P0-04",
+      "severity": "MEDIUM",
+      "category": "numerical_setting_drift",
+      "location": "manuscript.tex, esi.tex, Fig. 2a, Fig. 4c, Tables S5, S7, S8",
+      "manuscript_claim": "Baby-Omni [:512] ExpansionRx MA-RAE appears as 0.6502, 0.6509, 0.6518, 0.6536, 0.6537, 0.6539, and 0.6541 across sections.",
+      "verified_reality": "Values arise from distinct evaluation runs/configs: 0.6502 (3-seed mean in `eval_all_suites`), 0.6518 (seed 1701 `eval_all_suites`), 0.6509 (`exp_rev_a3_geometry`), 0.6537 (`exp_followup_rofe`), 0.6539 (`exp_rev_s2_a1` / `tabpfn_results.json`), 0.6536/0.6541 (residual-calibration run). Differences (~0.003 RAE) reflect TabPFN evaluator/scaler/seed settings.",
+      "required_action": "Lock one canonical primary evaluation protocol (explicitly declaring seed, scaler, clip, and n_estimators) for main tables/figures and document run-specific differences in ESI provenance table."
+    },
+    {
+      "id": "P0-05",
+      "severity": "MEDIUM",
+      "category": "numerical_setting_drift",
+      "location": "ESI Table S7 vs Table S8 (`RankMe`) and manuscript §2.2 vs `eval_all_suites.json` (`bRo5/Ro5 norm ratio`)",
+      "manuscript_claim": "Baby-Omni RankMe = 253.3 (Table S7) vs 312.9 (Table S8); bRo5/Ro5 norm ratio = 1.33 (manuscript §2.2) vs 1.05 (`eval_all_suites.json`).",
+      "verified_reality": "Table S7 (`exp_rev_a3_geometry`) computes RankMe (253.3) and bRo5/Ro5 ratio (1.334) on ExpansionRx (Ro5) vs CycPeptMPDB Caco-2 (bRo5), whereas Table S8 (`eval_all_suites.json`) computes RankMe (312.9) on PubChem 10k val and bRo5/Ro5 ratio (1.05) on a different Ro5 reference pool.",
+      "required_action": "State the exact molecular evaluation pool alongside every reported RankMe and bRo5/Ro5 norm ratio."
+    },
+    {
+      "id": "P0-06",
+      "severity": "HIGH",
+      "category": "statistical_artifact",
+      "location": "ESI Table S7 & Fig. 3b (`r2_linear_heavy` for CheMeleon-2048)",
+      "manuscript_claim": "CheMeleon-2048 `R^2(N_heavy) < 0†`; 11-encoder Spearman correlation `rho = +0.69` between size retention and ExpansionRx accuracy.",
+      "verified_reality": "In `exp_rev_a3_geometry_audit.py`, `CheMeleon-2048` (d=2048 > N_fold~1198) had unguarded `StandardScaler` + `RidgeCV(alphas=1e-2..1e4)`, causing numerical blow-up `r2_linear_heavy = -647.5006`. Removing CheMeleon-2048 changes 10-encoder Spearman vs ExpansionRx from -0.6909 to -0.8303 and vs Caco-2 from 0.7545 to 0.6727.",
+      "required_action": "Fix `StandardScaler` variance floor + extended Ridge alpha grid on WSL2 (or report the n=10 sensitivity alongside), and never interpret n=11 observational Spearman as causal."
+    },
+    {
+      "id": "P0-07",
+      "severity": "MEDIUM",
+      "category": "confounder_and_counterexample",
+      "location": "manuscript §2.1–2.2, ESI Table S5, Table S6, Table S7",
+      "manuscript_claim": "RoFE-512 vs Baby-Omni[:512] on External-11; low pairwise correlation and covariance regularization drive accuracy.",
+      "verified_reality": "(1) On 8/11 External-11 tasks, `N_train <= 512` (down to 212 on Carcinogens), so train-fit `PCA-512`/`RoFE-512` silently truncates to `k = N_train - 1 < 512` (resolved by 190k-unlabeled-fit PCA/RoFE in P2 #14). (2) Counterexamples exist in primary JSONs: CheMeleon-2048 has LOWER mean `|r|` (0.0902) than Baby-Omni (0.1403); 50k `w_cov=0` (0.6560) matches/edges full loss (0.6564); `1T_CheMeleon_JKPNA512` achieves Caco-2 R2=0.5759 vs `Baby-Omni` 0.5763; `eval_r1_collinearity` shows 64d PCA (0.6670) slightly beats raw (0.6741). (3) 'RoFE remains bounded by single-teacher limits' is an empirical observation on CheMeleon-only RoFE, NOT a mathematical impossibility theorem.",
+      "required_action": "Disclose all counterexamples candidly; test 4-teacher matched-d PCA/RoFE/AE in P2 (#14) and size-only/Mean+size controls in P4-A (#16)."
+    },
+    {
+      "id": "P0-08",
+      "severity": "MEDIUM",
+      "category": "compute_accounting",
+      "location": "manuscript §2.2, §2.3, §4.2 & Cover Letter (`~14 min`, `14,242 mol/s`, `>500x`, `4.7x`)",
+      "manuscript_claim": "~14 min training on one RTX 5080; 14,242 mol/s; >500x faster than 3D Monroe; 4.7x faster TFM runtime on L4.",
+      "verified_reality": "Verified student-only distillation wall times: 845.8s (14.1m, s1701), 824.0s (13.7m, s42), 851.2s (14.2m, s2026); throughput: 14,242 / 14,749 / 14,642 mol/s. Crucially, ~14 min EXCLUDES one-time offline teacher extraction across 200k molecules, ETKDGv3+MMFF94s 3D conformer generation for Monroe, and upstream teacher pretraining.",
+      "required_action": "Explicitly label ~14 min as 'student-only offline distillation (excluding one-time teacher feature extraction and upstream teacher pretraining)' and provide a unified compute/VRAM table in P2 (#14)."
+    },
+    {
+      "id": "P0-09",
+      "severity": "HIGH",
+      "category": "claim_gap_title_evidence",
+      "location": "Title, Abstract, Introduction (`data-efficient molecular property prediction`)",
+      "manuscript_claim": "Designing compact representations for data-efficient molecular property prediction with tabular foundation models.",
+      "verified_reality": "Existing N x rho experiment (`Fig. 2d`) only measures how the synthetic collinearity penalty scales with N, NOT whether Baby-Omni reaches target accuracy with fewer experimental labels than CheMeleon-2048 or matched 4T baselines.",
+      "required_action": "Directly measure fixed-test label-efficiency learning curves (N=32..1024, full) in P3 (#15); weaken 'data-efficient' in title/abstract if low-N gains are absent or narrow."
+    },
+    {
+      "id": "P0-10",
+      "severity": "HIGH",
+      "category": "causal_identification",
+      "location": "manuscript §2.1 & Fig. 2 (`TFM collinearity sensitivity`)",
+      "manuscript_claim": "Controlled interventions show imperfect correlation impairs TFMs at constant I(X;Y).",
+      "verified_reality": "Existing d=64 -> 256 append intervention increases feature width 4x simultaneously with injecting correlated columns, and applies [-10, 10] clipping after construction. Also, `rho` is the Gaussian mixing parameter, distinct from realized empirical pairwise correlation `r`.",
+      "required_action": "Execute fixed-d invertible geometric intervention (`A_s = I + sU`), oracle `A_s^{-1}` undo, orthogonal/scale/spectrum controls, and train-only decorrelation rescue in P1 (#13); report realized empirical `|r|` separately from `rho`."
+    },
+    {
+      "id": "P0-11",
+      "severity": "MEDIUM",
+      "category": "single_seed_limitation",
+      "location": "manuscript §2.4, Table 2, Fig. 5b, ESI Tables S10–S11 (`ChEMBL3D width-scaling`)",
+      "manuscript_claim": "Controlled 100k width-scaling experiment (256d/512d/1024d) reverses ADMET degradation at 512d/1024d.",
+      "verified_reality": "All 6 width-scaling arms used a single training seed (1701); reported paired bootstrap p-values (`p < 5e-4`) quantify test-set molecule resampling variability ONLY, not training-seed reproducibility. Furthermore, the 100k corpus masks 3/4 teachers on the 50k ChEMBL3D half, which is a different regime from the 240k production recipe.",
+      "required_action": "Replicate 256d and 1024d with 2 additional seeds (42, 2026) in P4-B (#16) if GPU budget allows, OR keep single-seed result transparently downgraded to an observational hypothesis."
+    },
+    {
+      "id": "P0-12",
+      "severity": "LOW",
+      "category": "terminology_and_literature_scope",
+      "location": "manuscript §1, §2.1, §2.2, §4.3",
+      "manuscript_claim": "(1) External-11 described as 'excluded from model selection'; (2) CycPeptMPDB transfer; (3) TSA citation for column collinearity.",
+      "verified_reality": "(1) External-11 was excluded from initial design, but is now ALREADY OBSERVED; all subsequent evaluations on External-11 are retrospective locked evaluations (not new blind tests). (2) CycPeptMPDB downstream TFM uses labeled cyclic-peptide train folds (never call 'zero-shot property prediction'). (3) Prabakaran et al. (TSA) analyzes row/context softmax attention, not direct proof of column collinearity; Hu & Ghelichi addresses noise immunity; Monroe pioneered embedding decorrelation for TabPFN; RoFE introduced Haar-rotated PCA.",
+      "required_action": "Enforce exact terminology across manuscript, ESI, and cover letter; cite Monroe/RoFE/Hu & Ghelichi/TSA with precise distinction from our contribution."
+    }
+  ]
+}
