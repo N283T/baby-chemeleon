@@ -1,0 +1,680 @@
+{
+  "combined_86_from_esi_json": {
+    "n_tasks": 86,
+    "omni512_vs_chem": {
+      "W": 30,
+      "D": 56,
+      "L": 0,
+      "median_pct": 2.96,
+      "mean_pct": 4.86,
+      "iqr_pct": [
+        0.58,
+        9.67
+      ]
+    },
+    "auto_mrl_vs_chem": {
+      "W": 32,
+      "D": 53,
+      "L": 1
+    },
+    "hyb128_vs_chemhyb_1000boot_esi": {
+      "W": 32,
+      "D": 52,
+      "L": 2
+    }
+  },
+  "three_seed_runtime_and_throughput": {
+    "1701": {
+      "wall_s": 845.82,
+      "wall_min": 14.1,
+      "mol_per_s": 14242.0,
+      "rankme_full": 312.9,
+      "bro5_ro5_norm_ratio": 1.05,
+      "n_total_params": 1923072
+    },
+    "42": {
+      "wall_s": 823.97,
+      "wall_min": 13.73,
+      "mol_per_s": 14749.0,
+      "rankme_full": 313.3,
+      "bro5_ro5_norm_ratio": 1.05,
+      "n_total_params": 1923072
+    },
+    "2026": {
+      "wall_s": 851.23,
+      "wall_min": 14.19,
+      "mol_per_s": 14642.0,
+      "rankme_full": 312.8,
+      "bro5_ro5_norm_ratio": 1.06,
+      "n_total_params": 1923072
+    }
+  },
+  "three_seed_reproducibility_cv": {
+    "biogen_mae": {
+      "values_1701_42_2026": [
+        0.3459,
+        0.3396,
+        0.3458
+      ],
+      "mean": 0.3438,
+      "sd_ddof1": 0.0036,
+      "cv_pct": 1.05,
+      "below_0_7_pct": false
+    },
+    "biogen_sp": {
+      "values_1701_42_2026": [
+        0.7582,
+        0.7625,
+        0.7534
+      ],
+      "mean": 0.758,
+      "sd_ddof1": 0.0046,
+      "cv_pct": 0.6,
+      "below_0_7_pct": true
+    },
+    "cycpept_caco2_r2": {
+      "values_1701_42_2026": [
+        0.5686,
+        0.5626,
+        0.5644
+      ],
+      "mean": 0.5652,
+      "sd_ddof1": 0.0031,
+      "cv_pct": 0.54,
+      "below_0_7_pct": true
+    },
+    "cycpept_caco2_sp": {
+      "values_1701_42_2026": [
+        0.6819,
+        0.6689,
+        0.6739
+      ],
+      "mean": 0.6749,
+      "sd_ddof1": 0.0066,
+      "cv_pct": 0.97,
+      "below_0_7_pct": false
+    },
+    "cycpept_pampa_r2": {
+      "values_1701_42_2026": [
+        0.4829,
+        0.4901,
+        0.5071
+      ],
+      "mean": 0.4934,
+      "sd_ddof1": 0.0124,
+      "cv_pct": 2.52,
+      "below_0_7_pct": false
+    },
+    "cycpept_pampa_sp": {
+      "values_1701_42_2026": [
+        0.6782,
+        0.6853,
+        0.6964
+      ],
+      "mean": 0.6866,
+      "sd_ddof1": 0.0092,
+      "cv_pct": 1.34,
+      "below_0_7_pct": false
+    },
+    "cyp_inh_mae": {
+      "values_1701_42_2026": [
+        0.9173,
+        0.9131,
+        0.9118
+      ],
+      "mean": 0.9141,
+      "sd_ddof1": 0.0029,
+      "cv_pct": 0.31,
+      "below_0_7_pct": true
+    },
+    "cyp_inh_sp": {
+      "values_1701_42_2026": [
+        0.686,
+        0.697,
+        0.6891
+      ],
+      "mean": 0.6907,
+      "sd_ddof1": 0.0057,
+      "cv_pct": 0.82,
+      "below_0_7_pct": false
+    },
+    "cyp_tdi_prauc": {
+      "values_1701_42_2026": [
+        0.3857,
+        0.3939,
+        0.3835
+      ],
+      "mean": 0.3877,
+      "sd_ddof1": 0.0055,
+      "cv_pct": 1.41,
+      "below_0_7_pct": false
+    },
+    "cyp_tdi_rocauc": {
+      "values_1701_42_2026": [
+        0.7054,
+        0.7197,
+        0.7076
+      ],
+      "mean": 0.7109,
+      "sd_ddof1": 0.0077,
+      "cv_pct": 1.08,
+      "below_0_7_pct": false
+    },
+    "exp_rae": {
+      "values_1701_42_2026": [
+        0.6518,
+        0.6566,
+        0.6421
+      ],
+      "mean": 0.6502,
+      "sd_ddof1": 0.0074,
+      "cv_pct": 1.14,
+      "below_0_7_pct": false
+    },
+    "exp_sp": {
+      "values_1701_42_2026": [
+        0.7049,
+        0.7046,
+        0.7038
+      ],
+      "mean": 0.7044,
+      "sd_ddof1": 0.0006,
+      "cv_pct": 0.08,
+      "below_0_7_pct": true
+    },
+    "mace_cliff_rmse": {
+      "values_1701_42_2026": [
+        0.7285,
+        0.7285,
+        0.7308
+      ],
+      "mean": 0.7293,
+      "sd_ddof1": 0.0013,
+      "cv_pct": 0.18,
+      "below_0_7_pct": true
+    },
+    "mace_rmse": {
+      "values_1701_42_2026": [
+        0.6194,
+        0.6171,
+        0.6186
+      ],
+      "mean": 0.6184,
+      "sd_ddof1": 0.0012,
+      "cv_pct": 0.19,
+      "below_0_7_pct": true
+    },
+    "pxr_mae": {
+      "values_1701_42_2026": [
+        0.4589,
+        0.4547,
+        0.4555
+      ],
+      "mean": 0.4564,
+      "sd_ddof1": 0.0022,
+      "cv_pct": 0.49,
+      "below_0_7_pct": true
+    },
+    "pxr_sp": {
+      "values_1701_42_2026": [
+        0.504,
+        0.5112,
+        0.5103
+      ],
+      "mean": 0.5085,
+      "sd_ddof1": 0.0039,
+      "cv_pct": 0.77,
+      "below_0_7_pct": false
+    },
+    "rankme": {
+      "values_1701_42_2026": [
+        312.9,
+        313.3,
+        312.8
+      ],
+      "mean": 313.0,
+      "sd_ddof1": 0.2646,
+      "cv_pct": 0.08,
+      "below_0_7_pct": true
+    }
+  },
+  "three_seed_metrics_with_cv_ge_0_7pct": [
+    {
+      "metric": "biogen_mae",
+      "mean": 0.3438,
+      "sd": 0.0036,
+      "cv_pct": 1.05
+    },
+    {
+      "metric": "cycpept_caco2_sp",
+      "mean": 0.6749,
+      "sd": 0.0066,
+      "cv_pct": 0.97
+    },
+    {
+      "metric": "cycpept_pampa_r2",
+      "mean": 0.4934,
+      "sd": 0.0124,
+      "cv_pct": 2.52
+    },
+    {
+      "metric": "cycpept_pampa_sp",
+      "mean": 0.6866,
+      "sd": 0.0092,
+      "cv_pct": 1.34
+    },
+    {
+      "metric": "cyp_inh_sp",
+      "mean": 0.6907,
+      "sd": 0.0057,
+      "cv_pct": 0.82
+    },
+    {
+      "metric": "cyp_tdi_prauc",
+      "mean": 0.3877,
+      "sd": 0.0055,
+      "cv_pct": 1.41
+    },
+    {
+      "metric": "cyp_tdi_rocauc",
+      "mean": 0.7109,
+      "sd": 0.0077,
+      "cv_pct": 1.08
+    },
+    {
+      "metric": "exp_rae",
+      "mean": 0.6502,
+      "sd": 0.0074,
+      "cv_pct": 1.14
+    },
+    {
+      "metric": "pxr_sp",
+      "mean": 0.5085,
+      "sd": 0.0039,
+      "cv_pct": 0.77
+    }
+  ],
+  "expansionrx_ma_rae_across_sources": {
+    "eval_all_suites_3seed_mean": 0.6502,
+    "eval_all_suites_s1701": 0.6518,
+    "exp_rev_a3_geometry_full": 0.6509,
+    "exp_followup_rofe": 0.6537,
+    "exp_rev_s2_a1_summary": 0.6539,
+    "exp_rev_s2_a1_auto_mrl": 0.6489,
+    "exp_followup_sdm_kumo_omni512": 0.644
+  },
+  "hyb128_wdl_comparison": {
+    "symmetric_summary_2000boot_core75": {
+      "W": 28,
+      "D": 46,
+      "L": 1,
+      "med_pct": 2.11,
+      "mean_pct": 3.06
+    },
+    "esi_json_1000boot_core75": {
+      "n": 75,
+      "wdl": "27/46/2",
+      "median_pct": 2.11,
+      "iqr_lo": 0.65,
+      "iqr_hi": 5.58,
+      "mean_pct": 3.06
+    },
+    "borderline_tasks": [
+      {
+        "slug": "polaris28__polaris__pkis2-ret-wt-reg-v2",
+        "suite": "polaris28",
+        "pct": -6.56,
+        "ci_lo": -13.67,
+        "ci_hi": -0.06,
+        "sig_1000boot": "L"
+      },
+      {
+        "slug": "polaris28__tdcommons__bioavailability-ma",
+        "suite": "polaris28",
+        "pct": 5.98,
+        "ci_lo": 0.09,
+        "ci_hi": 12.62,
+        "sig_1000boot": "W"
+      },
+      {
+        "slug": "polaris28__tdcommons__pgp-broccatelli",
+        "suite": "polaris28",
+        "pct": 0.5,
+        "ci_lo": -0.24,
+        "ci_hi": 1.3,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "polaris28__tdcommons__herg",
+        "suite": "polaris28",
+        "pct": 4.8,
+        "ci_lo": -0.13,
+        "ci_hi": 11.04,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "polaris28__tdcommons__bbb-martins",
+        "suite": "polaris28",
+        "pct": 0.87,
+        "ci_lo": -0.48,
+        "ci_hi": 2.5,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "polaris28__tdcommons__ames",
+        "suite": "polaris28",
+        "pct": 0.4,
+        "ci_lo": -0.25,
+        "ci_hi": 1.01,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "moleculeace__mace_CHEMBL231_Ki",
+        "suite": "moleculeace",
+        "pct": 4.56,
+        "ci_lo": -0.21,
+        "ci_hi": 9.76,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "moleculeace__mace_CHEMBL233_Ki",
+        "suite": "moleculeace",
+        "pct": 1.62,
+        "ci_lo": -0.92,
+        "ci_hi": 4.18,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "moleculeace__mace_CHEMBL236_Ki",
+        "suite": "moleculeace",
+        "pct": 1.42,
+        "ci_lo": -0.98,
+        "ci_hi": 3.93,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "moleculeace__mace_CHEMBL237_Ki",
+        "suite": "moleculeace",
+        "pct": 3.07,
+        "ci_lo": 0.16,
+        "ci_hi": 6.47,
+        "sig_1000boot": "W"
+      },
+      {
+        "slug": "moleculeace__mace_CHEMBL244_Ki",
+        "suite": "moleculeace",
+        "pct": 1.94,
+        "ci_lo": -0.87,
+        "ci_hi": 4.62,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "openadmet-expansionrx__exp_mlm",
+        "suite": "openadmet-expansionrx",
+        "pct": 2.26,
+        "ci_lo": 0.21,
+        "ci_hi": 4.19,
+        "sig_1000boot": "W"
+      },
+      {
+        "slug": "openadmet-expansionrx__exp_mppb",
+        "suite": "openadmet-expansionrx",
+        "pct": 3.31,
+        "ci_lo": 0.15,
+        "ci_hi": 6.49,
+        "sig_1000boot": "W"
+      },
+      {
+        "slug": "openadmet-expansionrx__exp_mbpb",
+        "suite": "openadmet-expansionrx",
+        "pct": -21.23,
+        "ci_lo": -28.08,
+        "ci_hi": -14.75,
+        "sig_1000boot": "L"
+      },
+      {
+        "slug": "openadmet-pxr__pxr_emax",
+        "suite": "openadmet-pxr",
+        "pct": -1.14,
+        "ci_lo": -3.13,
+        "ci_hi": 0.8,
+        "sig_1000boot": "D"
+      },
+      {
+        "slug": "openadmet-cyp-inh__cyp2d6_inh",
+        "suite": "openadmet-cyp-inh",
+        "pct": 0.94,
+        "ci_lo": 0.37,
+        "ci_hi": 1.52,
+        "sig_1000boot": "W"
+      }
+    ]
+  },
+  "external11_train_pca512_truncation_audit": [
+    {
+      "name": "ASAP_LogD",
+      "n_train": 352,
+      "n_test": 126,
+      "effective_train_pca512_dim": 351,
+      "truncated_below_512": true
+    },
+    {
+      "name": "ASAP_KSOL",
+      "n_train": 365,
+      "n_test": 112,
+      "effective_train_pca512_dim": 364,
+      "truncated_below_512": true
+    },
+    {
+      "name": "ASAP_HLM",
+      "n_train": 301,
+      "n_test": 106,
+      "effective_train_pca512_dim": 300,
+      "truncated_below_512": true
+    },
+    {
+      "name": "ASAP_MLM",
+      "n_train": 303,
+      "n_test": 122,
+      "effective_train_pca512_dim": 302,
+      "truncated_below_512": true
+    },
+    {
+      "name": "ASAP_MDR1-MDCKII",
+      "n_train": 425,
+      "n_test": 126,
+      "effective_train_pca512_dim": 424,
+      "truncated_below_512": true
+    },
+    {
+      "name": "ASAP_MERS_Mpro",
+      "n_train": 901,
+      "n_test": 297,
+      "effective_train_pca512_dim": 512,
+      "truncated_below_512": false
+    },
+    {
+      "name": "ASAP_SARS2_Mpro",
+      "n_train": 842,
+      "n_test": 263,
+      "effective_train_pca512_dim": 512,
+      "truncated_below_512": false
+    },
+    {
+      "name": "TDC_HIA_Hou",
+      "n_train": 462,
+      "n_test": 116,
+      "effective_train_pca512_dim": 461,
+      "truncated_below_512": true
+    },
+    {
+      "name": "TDC_Skin_Reaction",
+      "n_train": 323,
+      "n_test": 81,
+      "effective_train_pca512_dim": 322,
+      "truncated_below_512": true
+    },
+    {
+      "name": "TDC_Carcinogens_Lagunin",
+      "n_train": 212,
+      "n_test": 68,
+      "effective_train_pca512_dim": 211,
+      "truncated_below_512": true
+    },
+    {
+      "name": "TDC_ClinTox",
+      "n_train": 1182,
+      "n_test": 296,
+      "effective_train_pca512_dim": 512,
+      "truncated_below_512": false
+    }
+  ],
+  "a3_geometry_sensitivity": {
+    "n_full_encoders": 11,
+    "chemeleon_r2_linear_heavy_outlier": -647.5006,
+    "chemeleon_mean_abs_r_counterexample": 0.0902,
+    "omni_mean_abs_r": 0.1403,
+    "spearman_vs_exprx_all11": {
+      "r2_linear_heavy": -0.6909,
+      "mean_abs_r": 0.6091,
+      "rankme": -0.6182,
+      "rankme_frac": 0.3818,
+      "recon_monroe": -0.8364,
+      "recon_4t": -0.7909
+    },
+    "spearman_vs_exprx_no_chemeleon_n10": {
+      "r2_linear_heavy": -0.8303,
+      "mean_abs_r": 0.7091,
+      "rankme": -0.7333,
+      "rankme_frac": 0.3939,
+      "recon_monroe": -0.9152,
+      "recon_4t": -0.8788
+    },
+    "spearman_vs_caco2_all11": {
+      "r2_linear_heavy": 0.7545,
+      "recon_4t": 0.7909
+    },
+    "spearman_vs_caco2_no_chemeleon_n10": {
+      "r2_linear_heavy": 0.6727,
+      "recon_4t": 0.7697
+    },
+    "1t_chemeleon_jkpna_caco2_r2": 0.5759,
+    "omni_v3_jkpna_caco2_r2": 0.5763,
+    "4t_mean_relu_caco2_r2": 0.534
+  },
+  "a2_capacity_crowding_audit": {
+    "n_training_seeds": 1,
+    "seed": 1701,
+    "delta_256_full": 0.0372,
+    "delta_512_full": -0.0058,
+    "delta_1024_full": -0.0162,
+    "delta_1024_prefix256": -0.0114,
+    "interaction_256_minus_1024_full": 0.0534,
+    "interaction_256_minus_1024_prefix256": 0.0486,
+    "caveat": "Single training seed (1701); bootstrap CIs in existing ESI Table S11 capture test-molecule resampling variance only, NOT training-seed variance."
+  },
+  "whitening_counterexamples_from_eval_r1": {
+    "openadmet-expansionrx": {
+      "jkpna[:64]_raw_clip": 0.6741,
+      "jkpna[:64]_pca_clip": 0.667,
+      "jkpna[:64]_zca_1e-2_clip": 0.6894,
+      "jkpna[:64]_zca_1e-4_clip": 0.69,
+      "jkpna[:64]_zca_1e-4_unclipped": 0.6899,
+      "jkpna[:256]_raw_clip": 0.658,
+      "jkpna[:256]_pca_clip": 0.6939,
+      "jkpna[:256]_zca_1e-2_clip": 0.7871,
+      "jkpna[:256]_zca_1e-4_clip": 1.0063,
+      "jkpna[:256]_zca_1e-4_unclipped": 1.0347
+    },
+    "openadmet-pxr": {
+      "jkpna[:64]_raw_clip": 0.4644,
+      "jkpna[:64]_pca_clip": 0.4619,
+      "jkpna[:64]_zca_1e-2_clip": 0.4629,
+      "jkpna[:64]_zca_1e-4_clip": 0.4629,
+      "jkpna[:64]_zca_1e-4_unclipped": 0.4629,
+      "jkpna[:256]_raw_clip": 0.4686,
+      "jkpna[:256]_pca_clip": 0.4621,
+      "jkpna[:256]_zca_1e-2_clip": 0.4712,
+      "jkpna[:256]_zca_1e-4_clip": 0.4709,
+      "jkpna[:256]_zca_1e-4_unclipped": 0.4709
+    },
+    "openadmet-cyp-inh": {
+      "jkpna[:64]_raw_clip": 0.9283,
+      "jkpna[:64]_pca_clip": 0.9207,
+      "jkpna[:64]_zca_1e-2_clip": 0.9349,
+      "jkpna[:64]_zca_1e-4_clip": 0.9349,
+      "jkpna[:64]_zca_1e-4_unclipped": 0.9349,
+      "jkpna[:256]_raw_clip": 0.9177,
+      "jkpna[:256]_pca_clip": 0.9052,
+      "jkpna[:256]_zca_1e-2_clip": 0.9462,
+      "jkpna[:256]_zca_1e-4_clip": 0.9491,
+      "jkpna[:256]_zca_1e-4_unclipped": 0.9491
+    },
+    "openadmet-cyp-tdi": {
+      "jkpna[:64]_raw_clip": 0.349,
+      "jkpna[:64]_pca_clip": 0.3423,
+      "jkpna[:64]_zca_1e-2_clip": 0.347,
+      "jkpna[:64]_zca_1e-4_clip": 0.347,
+      "jkpna[:64]_zca_1e-4_unclipped": 0.347,
+      "jkpna[:256]_raw_clip": 0.379,
+      "jkpna[:256]_pca_clip": 0.3817,
+      "jkpna[:256]_zca_1e-2_clip": 0.3766,
+      "jkpna[:256]_zca_1e-4_clip": 0.3792,
+      "jkpna[:256]_zca_1e-4_unclipped": 0.3792
+    }
+  },
+  "rofe_single_seed_vs_ensemble_ext11": {
+    "Omni_512_vs_RoFE_512_s1": {
+      "W": 3,
+      "D": 7,
+      "L": 1,
+      "median_pct": 0.99,
+      "mean_pct": 2.44
+    },
+    "Omni_512_vs_RoFE_512_ens3": {
+      "W": 3,
+      "D": 7,
+      "L": 1,
+      "median_pct": 1.13,
+      "mean_pct": 3.41
+    }
+  },
+  "s1_collinearity_omni64_tabpfn_summary": {
+    "tabpfn35-full": {
+      "baseline": 0.6738,
+      "rho_0.0": 0.6776,
+      "rho_0.8": 0.7324,
+      "rho_0.999": 0.6867,
+      "d_0.0": 0.0038,
+      "d_0.8": 0.0586,
+      "d_0.999": 0.0129
+    },
+    "tabicl2": {
+      "baseline": 0.6637,
+      "rho_0.0": 0.6784,
+      "rho_0.8": 0.7595,
+      "rho_0.999": 0.6765,
+      "d_0.0": 0.0147,
+      "d_0.8": 0.0958,
+      "d_0.999": 0.0128
+    },
+    "lgbm": {
+      "baseline": 0.7696,
+      "rho_0.0": 0.8069,
+      "rho_0.8": 0.7968,
+      "rho_0.999": 0.7688,
+      "d_0.0": 0.0373,
+      "d_0.8": 0.0272,
+      "d_0.999": -0.0008
+    },
+    "linear": {
+      "baseline": 0.8363,
+      "rho_0.0": 0.8711,
+      "rho_0.8": 0.8557,
+      "rho_0.999": 0.8343,
+      "d_0.0": 0.0348,
+      "d_0.8": 0.0194,
+      "d_0.999": -0.002
+    }
+  }
+}

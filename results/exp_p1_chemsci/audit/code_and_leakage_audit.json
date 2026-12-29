@@ -1,0 +1,84 @@
+{
+  "murcko_split_80_20_inspection": {
+    "script": "scripts/exp_rev_s2_a1_external_and_mrl_cv.py",
+    "has_row_level_fallback": true,
+    "acyclic_fallback_policy": "maps empty Murcko scaffold to raw SMILES string (`groups[sc if sc else s]`)",
+    "risk": "If fallback triggers on imbalanced binary TDC tasks, individual rows are moved from train to test, potentially splitting a Murcko scaffold group across train and test.",
+    "remediation": "Use `murcko_split_80_20_grouped` (whole-group swaps) and run live audit on the 4 TDC datasets on WSL2; report both legacy and grouped splits if fallback fired.",
+    "live_tdc_audit": {
+      "TDC_HIA_Hou": {
+        "legacy_fallback_triggered": false,
+        "legacy_n_moved_rows": 0,
+        "legacy_n_split_scaffolds": 0,
+        "legacy_n_acyclic": 19,
+        "grouped_fallback_triggered": false,
+        "grouped_n_moved_groups": 0,
+        "grouped_n_split_scaffolds": 0,
+        "grouped_feasible": true
+      },
+      "TDC_Skin_Reaction": {
+        "legacy_fallback_triggered": false,
+        "legacy_n_moved_rows": 0,
+        "legacy_n_split_scaffolds": 0,
+        "legacy_n_acyclic": 121,
+        "grouped_fallback_triggered": false,
+        "grouped_n_moved_groups": 0,
+        "grouped_n_split_scaffolds": 0,
+        "grouped_feasible": true
+      },
+      "TDC_Carcinogens_Lagunin": {
+        "legacy_fallback_triggered": true,
+        "legacy_n_moved_rows": 12,
+        "legacy_n_split_scaffolds": 1,
+        "legacy_n_acyclic": 19,
+        "grouped_fallback_triggered": true,
+        "grouped_n_moved_groups": 1,
+        "grouped_n_split_scaffolds": 0,
+        "grouped_feasible": true
+      },
+      "TDC_ClinTox": {
+        "legacy_fallback_triggered": false,
+        "legacy_n_moved_rows": 0,
+        "legacy_n_split_scaffolds": 0,
+        "legacy_n_acyclic": 129,
+        "grouped_fallback_triggered": false,
+        "grouped_n_moved_groups": 0,
+        "grouped_n_split_scaffolds": 0,
+        "grouped_feasible": true
+      }
+    }
+  },
+  "paired_bootstrap_inspection": {
+    "script": "scripts/exp_step3_ecfp4_hybrid_75tasks.py",
+    "zero_fills_invalid_classification_draws": true,
+    "risk": "Setting `diffs[b] = 0.0` on single-class AUROC/PR-AUC draws artificially shrinks bootstrap variance and biases percentile CIs toward zero.",
+    "resample_unit": "molecule-level only (ignores shared chemical series / Murcko scaffold clusters)",
+    "p_value_floor_issue": "Percentile CI check only or raw `p=0.0` possible without `2/(B+1)` floor.",
+    "remediation": "Use `paired_bootstrap_exact` (`B=5000`, explicit `n_dropped_boot`, Phipson-Smyth floor `2/(B_valid+1)`, paired scaffold cluster bootstrap alongside molecule bootstrap)."
+  },
+  "preprocessing_leakage_inspection": {
+    "auto_mrl_inner_cv_train_only": true,
+    "rofe_pca_train_only": true,
+    "rofe_small_n_width_truncation": true,
+    "rofe_small_n_note": "On External-11 tasks with N_train <= 512 (ASAP_LogD=352, KSOL=365, HLM=301, MLM=303, MDR1=425, TDC_HIA=462, Skin=323, Carcinogens=212), train-fit PCA-512/RoFE-512 actually truncates to effective width k = N_train - 1 < 512! Pretraining 190k-fit PCA/RoFE-512 in P2 (#14) resolves this effective-width confound.",
+    "ecfp_svd_train_only": true,
+    "s1_lincomb_train_only_std": true,
+    "s1_clip_caveat": "MI invariance I([Z, X_add]; Y) = I(Z; Y) holds at construction prior to [-10, 10] clipping and internal TFM preprocessing."
+  },
+  "geometry_a3_ridge_artifact": {
+    "script": "scripts/exp_rev_a3_geometry_audit.py",
+    "alpha_grid": "np.logspace(-2, 4, 13)",
+    "issue": "On CheMeleon-2048 (d=2048 > N_fold~1198) with StandardScaler on near-constant features (no variance floor on sc.scale_), RidgeCV produces r2_linear_heavy = -647.5006, which distorts the 11-encoder Spearman rank correlation for r2_linear_heavy."
+  },
+  "teacher_pretraining_overlap_scope": {
+    "student_200k_overlap_documented": {
+      "ExpansionRx_ik14": "0.00%",
+      "PXR_ik14": "0.00%",
+      "CycPeptMPDB_ik14": "0.00%",
+      "CYP_ik14": "0.80%",
+      "MoleculeACE_ik14": "0.92%",
+      "External11_exact_smiles": "25/4121 (0.61%)"
+    },
+    "caveat": "Zero-leakage applies to the 200k unlabeled PubChem student distillation corpus where audited; upstream pretraining corpora of frozen teachers (CheMeleon 1M PubChem, MiniMol 1.5M/bioassays, Monroe 3D corpus) have unknown exact overlap with downstream bioassays and must not be claimed zero-leak."
+  }
+}

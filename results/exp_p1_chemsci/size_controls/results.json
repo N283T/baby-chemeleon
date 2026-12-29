@@ -1,0 +1,6510 @@
+{
+  "terminology_note": "Downstream TabPFN trains on labeled cyclic-peptide folds; NOT zero-shot property prediction.",
+  "n_boot": 5000,
+  "checkpoint_status": {
+    "CheMeleon-2048": {
+      "path": "data/benchmarks/chemeleon_mp.pt",
+      "present": true
+    },
+    "Baby-Omni_512": {
+      "path": "runs/distill-omni-v3-jkpna512/export/mp.pt",
+      "present": true
+    },
+    "Baby-Omni_512_s42": {
+      "path": "runs/distill-omni-v3-jkpna512-s42/export/mp.pt",
+      "present": true
+    },
+    "Baby-Omni_512_s2026": {
+      "path": "runs/distill-omni-v3-jkpna512-s2026/export/mp.pt",
+      "present": true
+    },
+    "1T-CheMeleon_JKPNA512": {
+      "path": "runs/distill-1t-chemeleon-jkpna512/export/mp.pt",
+      "present": true
+    },
+    "4T-Mean-ReLU_512": {
+      "path": "runs/distill-omni-mrl512/export/mp.pt",
+      "present": true
+    },
+    "Baby-Omni-Sum": {
+      "path": "runs/distill-omni-v3-sum1024/export/mp.pt",
+      "present": true
+    }
+  },
+  "student_corpus_macrocycle_audit": {
+    "n_molecules": 200000,
+    "n_invalid_smiles": 0,
+    "macrocycle_ring_definition": "max_sssr_ring_size >= 12",
+    "n_macrocycles": 953,
+    "macrocycle_frac_pct": 0.4765,
+    "n_heavy_quantiles_q05_q50_q95_max": [
+      11.0,
+      22.0,
+      36.0,
+      99.0
+    ],
+    "mw_quantiles_q05_q50_q95_max": [
+      164.35,
+      312.39,
+      525.64,
+      2049.12
+    ],
+    "n_mw_gt_500": 12805,
+    "n_mw_gt_1000": 167
+  },
+  "endpoints": {
+    "Caco2": {
+      "n_molecules": 634,
+      "n_scaffolds": 258,
+      "endpoint_macrocycle_audit": {
+        "n_molecules": 634,
+        "n_invalid_smiles": 0,
+        "macrocycle_ring_definition": "max_sssr_ring_size >= 12",
+        "n_macrocycles": 634,
+        "macrocycle_frac_pct": 100.0,
+        "n_heavy_quantiles_q05_q50_q95_max": [
+          32.0,
+          97.0,
+          106.0,
+          120.0
+        ],
+        "mw_quantiles_q05_q50_q95_max": [
+          444.58,
+          1371.77,
+          1496.94,
+          1664.16
+        ],
+        "n_mw_gt_500": 552,
+        "n_mw_gt_1000": 401
+      },
+      "size_retention_probes_5fold_oof": {
+        "RDKit2D": {
+          "effective_dim_per_fold": [
+            217,
+            217,
+            217,
+            217,
+            217
+          ],
+          "oof_r2_n_heavy": 1.0,
+          "oof_rmse_n_heavy": 0.04298,
+          "oof_r2_mw": 1.0,
+          "oof_rmse_mw": 0.49424,
+          "r_norm_n_heavy": 0.10208,
+          "mean_l2_norm": 2.8484073570839445e+22
+        },
+        "CheMeleon-2048": {
+          "effective_dim_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "oof_r2_n_heavy": 0.90486,
+          "oof_rmse_n_heavy": 8.52021,
+          "oof_r2_mw": 0.90477,
+          "oof_rmse_mw": 120.25016,
+          "r_norm_n_heavy": -0.28594,
+          "mean_l2_norm": 2.64222
+        },
+        "Baby-Omni_512": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.99702,
+          "oof_rmse_n_heavy": 1.50739,
+          "oof_r2_mw": 0.99707,
+          "oof_rmse_mw": 21.08391,
+          "r_norm_n_heavy": 0.91921,
+          "mean_l2_norm": 16.41324
+        },
+        "Baby-Omni_512_s42": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.99819,
+          "oof_rmse_n_heavy": 1.17515,
+          "oof_r2_mw": 0.99819,
+          "oof_rmse_mw": 16.59398,
+          "r_norm_n_heavy": 0.92372,
+          "mean_l2_norm": 16.41646
+        },
+        "Baby-Omni_512_s2026": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.99662,
+          "oof_rmse_n_heavy": 1.60545,
+          "oof_r2_mw": 0.99661,
+          "oof_rmse_mw": 22.67789,
+          "r_norm_n_heavy": 0.92811,
+          "mean_l2_norm": 16.70639
+        },
+        "1T-CheMeleon_JKPNA512": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.99628,
+          "oof_rmse_n_heavy": 1.68474,
+          "oof_r2_mw": 0.997,
+          "oof_rmse_mw": 21.3362,
+          "r_norm_n_heavy": 0.78035,
+          "mean_l2_norm": 12.26198
+        },
+        "4T-Mean-ReLU_512": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.87433,
+          "oof_rmse_n_heavy": 9.792,
+          "oof_r2_mw": 0.8738,
+          "oof_rmse_mw": 138.43305,
+          "r_norm_n_heavy": 0.14731,
+          "mean_l2_norm": 69.30084
+        },
+        "Baby-Omni-Sum": {
+          "effective_dim_per_fold": [
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "oof_r2_n_heavy": 0.9982,
+          "oof_rmse_n_heavy": 1.17136,
+          "oof_r2_mw": 0.99784,
+          "oof_rmse_mw": 18.09969,
+          "r_norm_n_heavy": 0.98181,
+          "mean_l2_norm": 59.38546
+        },
+        "CheM-RoFE-512_s101": {
+          "effective_dim_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "oof_r2_n_heavy": 0.88839,
+          "oof_rmse_n_heavy": 9.22824,
+          "oof_r2_mw": 0.88976,
+          "oof_rmse_mw": 129.38084,
+          "r_norm_n_heavy": -0.28594,
+          "mean_l2_norm": 2.64222
+        },
+        "CheM-RoFE-512_s202": {
+          "effective_dim_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "oof_r2_n_heavy": 0.88799,
+          "oof_rmse_n_heavy": 9.24477,
+          "oof_r2_mw": 0.88921,
+          "oof_rmse_mw": 129.70577,
+          "r_norm_n_heavy": -0.28594,
+          "mean_l2_norm": 2.64222
+        },
+        "CheM-RoFE-512_s303": {
+          "effective_dim_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "oof_r2_n_heavy": 0.89222,
+          "oof_rmse_n_heavy": 9.06833,
+          "oof_r2_mw": 0.89408,
+          "oof_rmse_mw": 126.8257,
+          "r_norm_n_heavy": -0.28594,
+          "mean_l2_norm": 2.64222
+        }
+      },
+      "arm_metrics": {
+        "size_only": {
+          "r2": 0.33978,
+          "rmse": 0.57663,
+          "mae": 0.42317,
+          "effective_input_dims_per_fold": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.73648,
+                "mae": 0.59866
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.65305,
+                "mae": 0.50491
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.39556,
+                "mae": 0.25854
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.44877,
+                "mae": 0.32742
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "RDKit2D": {
+          "r2": 0.56192,
+          "rmse": 0.46971,
+          "mae": 0.32887,
+          "effective_input_dims_per_fold": [
+            217,
+            217,
+            217,
+            217,
+            217
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.68008,
+                "mae": 0.5531
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.5117,
+                "mae": 0.36736
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.26932,
+                "mae": 0.18886
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.2681,
+                "mae": 0.19327
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048": {
+          "r2": 0.49215,
+          "rmse": 0.50574,
+          "mae": 0.35968,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.6876,
+                "mae": 0.56867
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.55657,
+                "mae": 0.40314
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29588,
+                "mae": 0.20614
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.37665,
+                "mae": 0.24889
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048+size": {
+          "r2": 0.49728,
+          "rmse": 0.50317,
+          "mae": 0.35936,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.69025,
+                "mae": 0.56932
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.54835,
+                "mae": 0.40453
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29638,
+                "mae": 0.20709
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.36771,
+                "mae": 0.24501
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048+nuisance2": {
+          "r2": 0.49443,
+          "rmse": 0.5046,
+          "mae": 0.36032,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.69215,
+                "mae": 0.5709
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.54975,
+                "mae": 0.40593
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29601,
+                "mae": 0.20684
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.36994,
+                "mae": 0.24608
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048+zero2": {
+          "r2": 0.49414,
+          "rmse": 0.50474,
+          "mae": 0.36003,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.69538,
+                "mae": 0.57389
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.55043,
+                "mae": 0.40523
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29538,
+                "mae": 0.20634
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.36392,
+                "mae": 0.24286
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048_size_resid_diag": {
+          "r2": 0.52484,
+          "rmse": 0.48918,
+          "mae": 0.34613,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.66639,
+                "mae": 0.54006
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.539,
+                "mae": 0.39266
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.2945,
+                "mae": 0.2042
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.35472,
+                "mae": 0.23783
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "4T-Mean-ReLU_512": {
+          "r2": 0.53726,
+          "rmse": 0.48275,
+          "mae": 0.34322,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.68809,
+                "mae": 0.5755
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.53531,
+                "mae": 0.39047
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27276,
+                "mae": 0.1907
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.29308,
+                "mae": 0.20391
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "4T-Mean-ReLU_512+size": {
+          "r2": 0.53953,
+          "rmse": 0.48157,
+          "mae": 0.34122,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.68758,
+                "mae": 0.57371
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.53402,
+                "mae": 0.38604
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27191,
+                "mae": 0.1904
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.28954,
+                "mae": 0.20204
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "4T-Mean-ReLU_512+nuisance2": {
+          "r2": 0.53345,
+          "rmse": 0.48474,
+          "mae": 0.34461,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.6933,
+                "mae": 0.58044
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.53526,
+                "mae": 0.38873
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.2719,
+                "mae": 0.19138
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.2934,
+                "mae": 0.20472
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "4T-Mean-ReLU_512+zero2": {
+          "r2": 0.53726,
+          "rmse": 0.48275,
+          "mae": 0.34322,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.68809,
+                "mae": 0.5755
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.53531,
+                "mae": 0.39047
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27276,
+                "mae": 0.1907
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.29308,
+                "mae": 0.20391
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "4T-Mean-ReLU_512_size_resid_diag": {
+          "r2": 0.55976,
+          "rmse": 0.47087,
+          "mae": 0.3333,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.66622,
+                "mae": 0.54933
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.52441,
+                "mae": 0.38159
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27391,
+                "mae": 0.19145
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.2877,
+                "mae": 0.20022
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "Baby-Omni_512": {
+          "r2": 0.57235,
+          "rmse": 0.46409,
+          "mae": 0.32927,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.65846,
+                "mae": 0.53408
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.51548,
+                "mae": 0.37642
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.2789,
+                "mae": 0.1964
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.27274,
+                "mae": 0.20052
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512+size": {
+          "r2": 0.57327,
+          "rmse": 0.46359,
+          "mae": 0.32908,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.66031,
+                "mae": 0.53581
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.50743,
+                "mae": 0.3707
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.28122,
+                "mae": 0.19662
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.27465,
+                "mae": 0.20233
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512_size_resid_diag": {
+          "r2": 0.50239,
+          "rmse": 0.50061,
+          "mae": 0.35445,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.73822,
+                "mae": 0.61375
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.52973,
+                "mae": 0.38276
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.28197,
+                "mae": 0.19755
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.27778,
+                "mae": 0.20595
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "Baby-Omni_512_s42": {
+          "r2": 0.56601,
+          "rmse": 0.46751,
+          "mae": 0.33189,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.6679,
+                "mae": 0.54318
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.5117,
+                "mae": 0.37525
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27903,
+                "mae": 0.19585
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.27633,
+                "mae": 0.20232
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512_s42+size": {
+          "r2": 0.57248,
+          "rmse": 0.46402,
+          "mae": 0.33043,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.66236,
+                "mae": 0.53923
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.5044,
+                "mae": 0.37064
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.28033,
+                "mae": 0.19591
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.27754,
+                "mae": 0.20459
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512_s2026": {
+          "r2": 0.56474,
+          "rmse": 0.4682,
+          "mae": 0.33257,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.66585,
+                "mae": 0.54375
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.51613,
+                "mae": 0.37517
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27878,
+                "mae": 0.19674
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.27956,
+                "mae": 0.20353
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512_s2026+size": {
+          "r2": 0.57101,
+          "rmse": 0.46481,
+          "mae": 0.32938,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.65751,
+                "mae": 0.53516
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.51896,
+                "mae": 0.37623
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.2772,
+                "mae": 0.19527
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.27615,
+                "mae": 0.20098
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "1T-CheMeleon_JKPNA512": {
+          "r2": 0.57791,
+          "rmse": 0.46106,
+          "mae": 0.3324,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.65248,
+                "mae": 0.54338
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.49815,
+                "mae": 0.36773
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27738,
+                "mae": 0.19608
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.29478,
+                "mae": 0.20986
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "1T-CheMeleon_JKPNA512+size": {
+          "r2": 0.58535,
+          "rmse": 0.45698,
+          "mae": 0.32946,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.64116,
+                "mae": 0.53123
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.50359,
+                "mae": 0.37271
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27919,
+                "mae": 0.19813
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.28773,
+                "mae": 0.20556
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "1T-CheMeleon_JKPNA512_size_resid_diag": {
+          "r2": 0.50286,
+          "rmse": 0.50037,
+          "mae": 0.35822,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.72453,
+                "mae": 0.61314
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.54092,
+                "mae": 0.39396
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.2795,
+                "mae": 0.19557
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.29843,
+                "mae": 0.2138
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "Baby-Omni-Sum": {
+          "r2": 0.58226,
+          "rmse": 0.45868,
+          "mae": 0.32624,
+          "effective_input_dims_per_fold": [
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.63452,
+                "mae": 0.5188
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.52539,
+                "mae": 0.37802
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27526,
+                "mae": 0.19353
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.28581,
+                "mae": 0.20653
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni-Sum+size": {
+          "r2": 0.58933,
+          "rmse": 0.45478,
+          "mae": 0.32349,
+          "effective_input_dims_per_fold": [
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.62685,
+                "mae": 0.5135
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.52376,
+                "mae": 0.37511
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.27545,
+                "mae": 0.19286
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.28218,
+                "mae": 0.20462
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101": {
+          "r2": 0.5124,
+          "rmse": 0.49555,
+          "mae": 0.35375,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.68273,
+                "mae": 0.56004
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.51845,
+                "mae": 0.39043
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29285,
+                "mae": 0.20481
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.38044,
+                "mae": 0.24694
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101+size": {
+          "r2": 0.5214,
+          "rmse": 0.49095,
+          "mae": 0.35052,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.68592,
+                "mae": 0.56647
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.51881,
+                "mae": 0.38869
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29117,
+                "mae": 0.20344
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.35149,
+                "mae": 0.23057
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101+nuisance2": {
+          "r2": 0.50499,
+          "rmse": 0.4993,
+          "mae": 0.35733,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.69567,
+                "mae": 0.57357
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.5269,
+                "mae": 0.39787
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29352,
+                "mae": 0.20363
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.36422,
+                "mae": 0.24141
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101+zero2": {
+          "r2": 0.5124,
+          "rmse": 0.49555,
+          "mae": 0.35375,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.68273,
+                "mae": 0.56004
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.51845,
+                "mae": 0.39043
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29285,
+                "mae": 0.20481
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.38044,
+                "mae": 0.24694
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101_size_resid_diag": {
+          "r2": 0.49441,
+          "rmse": 0.50461,
+          "mae": 0.36239,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.7314,
+                "mae": 0.62093
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.51097,
+                "mae": 0.37947
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.28335,
+                "mae": 0.20079
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.3434,
+                "mae": 0.22815
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "CheM-RoFE-512_s202": {
+          "r2": 0.51413,
+          "rmse": 0.49467,
+          "mae": 0.35344,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.69856,
+                "mae": 0.57671
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.50335,
+                "mae": 0.38358
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.29372,
+                "mae": 0.20157
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.36093,
+                "mae": 0.23674
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s202+size": {
+          "r2": 0.5329,
+          "rmse": 0.48502,
+          "mae": 0.3439,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.6843,
+                "mae": 0.56211
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.50225,
+                "mae": 0.37435
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.28584,
+                "mae": 0.19818
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.34694,
+                "mae": 0.22648
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s303": {
+          "r2": 0.54133,
+          "rmse": 0.48062,
+          "mae": 0.34412,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.6682,
+                "mae": 0.54894
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.51328,
+                "mae": 0.38424
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.28589,
+                "mae": 0.19995
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.34378,
+                "mae": 0.23161
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s303+size": {
+          "r2": 0.54902,
+          "rmse": 0.47658,
+          "mae": 0.34098,
+          "effective_input_dims_per_fold": [
+            506,
+            506,
+            506,
+            506,
+            507
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              734.15,
+              1368.25,
+              1435.57
+            ],
+            "test_within_train_mw_support_frac": 0.99685,
+            "n_test_outside_train_mw_support": 2,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 176,
+                "rmse": 0.65997,
+                "mae": 0.54229
+              },
+              "Q2": {
+                "n_test": 134,
+                "rmse": 0.50748,
+                "mae": 0.37733
+              },
+              "Q3": {
+                "n_test": 157,
+                "rmse": 0.28832,
+                "mae": 0.2007
+              },
+              "Q4_high_MW": {
+                "n_test": 167,
+                "rmse": 0.34415,
+                "mae": 0.23155
+              }
+            }
+          },
+          "diagnostic_only": false
+        }
+      },
+      "multi_seed_summaries": {
+        "Baby-Omni_512_3seed": {
+          "members": [
+            "Baby-Omni_512",
+            "Baby-Omni_512_s42",
+            "Baby-Omni_512_s2026"
+          ],
+          "n_seeds": 3,
+          "r2_per_seed": [
+            0.57235,
+            0.56601,
+            0.56474
+          ],
+          "r2_mean": 0.5677,
+          "r2_sd_ddof1": 0.00408,
+          "rmse_per_seed": [
+            0.46409,
+            0.46751,
+            0.4682
+          ],
+          "rmse_mean": 0.4666,
+          "rmse_sd_ddof1": 0.0022
+        },
+        "Baby-Omni_512+size_3seed": {
+          "members": [
+            "Baby-Omni_512+size",
+            "Baby-Omni_512_s42+size",
+            "Baby-Omni_512_s2026+size"
+          ],
+          "n_seeds": 3,
+          "r2_per_seed": [
+            0.57327,
+            0.57248,
+            0.57101
+          ],
+          "r2_mean": 0.57225,
+          "r2_sd_ddof1": 0.00115,
+          "rmse_per_seed": [
+            0.46359,
+            0.46402,
+            0.46481
+          ],
+          "rmse_mean": 0.46414,
+          "rmse_sd_ddof1": 0.00062
+        },
+        "CheM-RoFE-512_3seed": {
+          "members": [
+            "CheM-RoFE-512_s101",
+            "CheM-RoFE-512_s202",
+            "CheM-RoFE-512_s303"
+          ],
+          "n_seeds": 3,
+          "r2_per_seed": [
+            0.5124,
+            0.51413,
+            0.54133
+          ],
+          "r2_mean": 0.52262,
+          "r2_sd_ddof1": 0.01623,
+          "rmse_per_seed": [
+            0.49555,
+            0.49467,
+            0.48062
+          ],
+          "rmse_mean": 0.49028,
+          "rmse_sd_ddof1": 0.00838
+        },
+        "CheM-RoFE-512+size_3seed": {
+          "members": [
+            "CheM-RoFE-512_s101+size",
+            "CheM-RoFE-512_s202+size",
+            "CheM-RoFE-512_s303+size"
+          ],
+          "n_seeds": 3,
+          "r2_per_seed": [
+            0.5214,
+            0.5329,
+            0.54902
+          ],
+          "r2_mean": 0.53444,
+          "r2_sd_ddof1": 0.01387,
+          "rmse_per_seed": [
+            0.49095,
+            0.48502,
+            0.47658
+          ],
+          "rmse_mean": 0.48418,
+          "rmse_sd_ddof1": 0.00722
+        }
+      },
+      "paired_cluster_contrasts_rmse": {
+        "Baby-Omni_512 vs CheMeleon-2048": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.505737,
+          "ref_abs_denominator": 0.505737,
+          "delta_abs": 0.041648,
+          "delta_abs_ci95": [
+            0.020317,
+            0.063985
+          ],
+          "delta_rel_pct": 8.235,
+          "delta_rel_pct_ci95": [
+            3.8578,
+            13.7313
+          ],
+          "delta_rel_pct_lb90": 4.4835,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.0024,
+          "holm_sig_alpha05": true
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.503175,
+          "score_b": 0.505737,
+          "ref_abs_denominator": 0.505737,
+          "delta_abs": 0.002562,
+          "delta_abs_ci95": [
+            -0.004893,
+            0.009356
+          ],
+          "delta_rel_pct": 0.5066,
+          "delta_rel_pct_ci95": [
+            -0.9863,
+            1.9187
+          ],
+          "delta_rel_pct_lb90": -0.7406,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.441112,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "Baby-Omni_512 vs CheMeleon-2048+size": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.503175,
+          "ref_abs_denominator": 0.503175,
+          "delta_abs": 0.039085,
+          "delta_abs_ci95": [
+            0.018251,
+            0.060506
+          ],
+          "delta_rel_pct": 7.7678,
+          "delta_rel_pct_ci95": [
+            3.6183,
+            12.9499
+          ],
+          "delta_rel_pct_lb90": 4.1576,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.0024,
+          "holm_sig_alpha05": true
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.481568,
+          "score_b": 0.48275,
+          "ref_abs_denominator": 0.48275,
+          "delta_abs": 0.001182,
+          "delta_abs_ci95": [
+            -0.002232,
+            0.003754
+          ],
+          "delta_rel_pct": 0.2449,
+          "delta_rel_pct_ci95": [
+            -0.4899,
+            0.8033
+          ],
+          "delta_rel_pct_lb90": -0.3431,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.445911,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs 4T-Mean-ReLU_512+size": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.481568,
+          "ref_abs_denominator": 0.481568,
+          "delta_abs": 0.017479,
+          "delta_abs_ci95": [
+            0.003272,
+            0.034322
+          ],
+          "delta_rel_pct": 3.6296,
+          "delta_rel_pct_ci95": [
+            0.6633,
+            7.4703
+          ],
+          "delta_rel_pct_lb90": 1.0878,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.007998,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "CheM-RoFE-512_s101+size vs CheM-RoFE-512_s101": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.490952,
+          "score_b": 0.495549,
+          "ref_abs_denominator": 0.495549,
+          "delta_abs": 0.004597,
+          "delta_abs_ci95": [
+            -0.00511,
+            0.014373
+          ],
+          "delta_rel_pct": 0.9276,
+          "delta_rel_pct_ci95": [
+            -1.0174,
+            3.1129
+          ],
+          "delta_rel_pct_lb90": -0.6852,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.339132,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs CheM-RoFE-512_s101": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.495549,
+          "ref_abs_denominator": 0.495549,
+          "delta_abs": 0.03146,
+          "delta_abs_ci95": [
+            0.012168,
+            0.052871
+          ],
+          "delta_rel_pct": 6.3485,
+          "delta_rel_pct_ci95": [
+            2.3679,
+            11.5114
+          ],
+          "delta_rel_pct_lb90": 2.8927,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0008,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs CheM-RoFE-512_s101+size": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.490952,
+          "ref_abs_denominator": 0.490952,
+          "delta_abs": 0.026863,
+          "delta_abs_ci95": [
+            0.00868,
+            0.045312
+          ],
+          "delta_rel_pct": 5.4717,
+          "delta_rel_pct_ci95": [
+            1.7731,
+            9.7118
+          ],
+          "delta_rel_pct_lb90": 2.3575,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.003599,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs 1T-CheMeleon_JKPNA512": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.461058,
+          "ref_abs_denominator": 0.461058,
+          "delta_abs": -0.003031,
+          "delta_abs_ci95": [
+            -0.019408,
+            0.020417
+          ],
+          "delta_rel_pct": -0.6574,
+          "delta_rel_pct_ci95": [
+            -4.0223,
+            4.6954
+          ],
+          "delta_rel_pct_lb90": -3.5978,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.729454,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs Baby-Omni-Sum": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.458679,
+          "ref_abs_denominator": 0.458679,
+          "delta_abs": -0.00541,
+          "delta_abs_ci95": [
+            -0.018402,
+            0.006531
+          ],
+          "delta_rel_pct": -1.1795,
+          "delta_rel_pct_ci95": [
+            -3.8035,
+            1.4938
+          ],
+          "delta_rel_pct_lb90": -3.4208,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.439112,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs size_only": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.576633,
+          "ref_abs_denominator": 0.576633,
+          "delta_abs": 0.112544,
+          "delta_abs_ci95": [
+            0.058356,
+            0.176969
+          ],
+          "delta_rel_pct": 19.5174,
+          "delta_rel_pct_ci95": [
+            10.2905,
+            29.9859
+          ],
+          "delta_rel_pct_lb90": 11.8036,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.0024,
+          "holm_sig_alpha05": true
+        },
+        "Baby-Omni_512 vs RDKit2D": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.464089,
+          "score_b": 0.469712,
+          "ref_abs_denominator": 0.469712,
+          "delta_abs": 0.005623,
+          "delta_abs_ci95": [
+            -0.013051,
+            0.022863
+          ],
+          "delta_rel_pct": 1.197,
+          "delta_rel_pct_ci95": [
+            -3.0083,
+            4.576
+          ],
+          "delta_rel_pct_lb90": -2.2957,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.566287,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "Baby-Omni_512+size vs Baby-Omni_512": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.463586,
+          "score_b": 0.464089,
+          "ref_abs_denominator": 0.464089,
+          "delta_abs": 0.000503,
+          "delta_abs_ci95": [
+            -0.003816,
+            0.005104
+          ],
+          "delta_rel_pct": 0.1083,
+          "delta_rel_pct_ci95": [
+            -0.7914,
+            1.1408
+          ],
+          "delta_rel_pct_lb90": -0.6516,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.814237,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048+nuisance2": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.503175,
+          "score_b": 0.504596,
+          "ref_abs_denominator": 0.504596,
+          "delta_abs": 0.001421,
+          "delta_abs_ci95": [
+            0.000741,
+            0.002134
+          ],
+          "delta_rel_pct": 0.2817,
+          "delta_rel_pct_ci95": [
+            0.1485,
+            0.4383
+          ],
+          "delta_rel_pct_lb90": 0.1657,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048+zero2": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.503175,
+          "score_b": 0.504742,
+          "ref_abs_denominator": 0.504742,
+          "delta_abs": 0.001567,
+          "delta_abs_ci95": [
+            -0.002209,
+            0.005074
+          ],
+          "delta_rel_pct": 0.3105,
+          "delta_rel_pct_ci95": [
+            -0.4569,
+            0.9688
+          ],
+          "delta_rel_pct_lb90": -0.3237,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.386323,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512+nuisance2": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.481568,
+          "score_b": 0.484737,
+          "ref_abs_denominator": 0.484737,
+          "delta_abs": 0.003168,
+          "delta_abs_ci95": [
+            -1.8e-05,
+            0.005725
+          ],
+          "delta_rel_pct": 0.6536,
+          "delta_rel_pct_ci95": [
+            -0.0039,
+            1.1667
+          ],
+          "delta_rel_pct_lb90": 0.1287,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.05199,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512+zero2": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.481568,
+          "score_b": 0.48275,
+          "ref_abs_denominator": 0.48275,
+          "delta_abs": 0.001182,
+          "delta_abs_ci95": [
+            -0.002344,
+            0.00379
+          ],
+          "delta_rel_pct": 0.2449,
+          "delta_rel_pct_ci95": [
+            -0.5091,
+            0.7914
+          ],
+          "delta_rel_pct_lb90": -0.3566,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.457508,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        }
+      },
+      "paired_cluster_contrasts_r2": {
+        "Baby-Omni_512 vs CheMeleon-2048": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.492146,
+          "ref_abs_denominator": 0.492146,
+          "delta_abs": 0.0802,
+          "delta_abs_ci95": [
+            0.03784,
+            0.133651
+          ],
+          "delta_rel_pct": 16.2959,
+          "delta_rel_pct_ci95": [
+            6.9714,
+            35.7864
+          ],
+          "delta_rel_pct_lb90": 8.2056,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.0024,
+          "holm_sig_alpha05": true
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497278,
+          "score_b": 0.492146,
+          "ref_abs_denominator": 0.492146,
+          "delta_abs": 0.005133,
+          "delta_abs_ci95": [
+            -0.011797,
+            0.018814
+          ],
+          "delta_rel_pct": 1.0429,
+          "delta_rel_pct_ci95": [
+            -2.9429,
+            4.0872
+          ],
+          "delta_rel_pct_lb90": -1.9186,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.478304,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "Baby-Omni_512 vs CheMeleon-2048+size": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.497278,
+          "ref_abs_denominator": 0.497278,
+          "delta_abs": 0.075067,
+          "delta_abs_ci95": [
+            0.031866,
+            0.12949
+          ],
+          "delta_rel_pct": 15.0956,
+          "delta_rel_pct_ci95": [
+            5.9405,
+            34.752
+          ],
+          "delta_rel_pct_lb90": 7.0623,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.0024,
+          "holm_sig_alpha05": true
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.539525,
+          "score_b": 0.537262,
+          "ref_abs_denominator": 0.537262,
+          "delta_abs": 0.002264,
+          "delta_abs_ci95": [
+            -0.004565,
+            0.007626
+          ],
+          "delta_rel_pct": 0.4213,
+          "delta_rel_pct_ci95": [
+            -0.8636,
+            1.6296
+          ],
+          "delta_rel_pct_lb90": -0.5906,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.435913,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs 4T-Mean-ReLU_512+size": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.539525,
+          "ref_abs_denominator": 0.539525,
+          "delta_abs": 0.03282,
+          "delta_abs_ci95": [
+            0.005768,
+            0.06918
+          ],
+          "delta_rel_pct": 6.0832,
+          "delta_rel_pct_ci95": [
+            0.9753,
+            15.5493
+          ],
+          "delta_rel_pct_lb90": 1.5887,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.009198,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "CheM-RoFE-512_s101+size vs CheM-RoFE-512_s101": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.521404,
+          "score_b": 0.5124,
+          "ref_abs_denominator": 0.5124,
+          "delta_abs": 0.009004,
+          "delta_abs_ci95": [
+            -0.010861,
+            0.028115
+          ],
+          "delta_rel_pct": 1.7572,
+          "delta_rel_pct_ci95": [
+            -2.4368,
+            5.7155
+          ],
+          "delta_rel_pct_lb90": -1.5974,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.335533,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs CheM-RoFE-512_s101": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.5124,
+          "ref_abs_denominator": 0.5124,
+          "delta_abs": 0.059946,
+          "delta_abs_ci95": [
+            0.022534,
+            0.111366
+          ],
+          "delta_rel_pct": 11.699,
+          "delta_rel_pct_ci95": [
+            4.0758,
+            27.3636
+          ],
+          "delta_rel_pct_lb90": 5.0709,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0008,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs CheM-RoFE-512_s101+size": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.521404,
+          "ref_abs_denominator": 0.521404,
+          "delta_abs": 0.050941,
+          "delta_abs_ci95": [
+            0.015986,
+            0.098143
+          ],
+          "delta_rel_pct": 9.7701,
+          "delta_rel_pct_ci95": [
+            2.8225,
+            24.637
+          ],
+          "delta_rel_pct_lb90": 3.6664,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.003599,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs 1T-CheMeleon_JKPNA512": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.577913,
+          "ref_abs_denominator": 0.577913,
+          "delta_abs": -0.005568,
+          "delta_abs_ci95": [
+            -0.039919,
+            0.033592
+          ],
+          "delta_rel_pct": -0.9635,
+          "delta_rel_pct_ci95": [
+            -8.2241,
+            5.7331
+          ],
+          "delta_rel_pct_lb90": -6.672,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.717057,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          }
+        },
+        "Baby-Omni_512 vs Baby-Omni-Sum": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.582258,
+          "ref_abs_denominator": 0.582258,
+          "delta_abs": -0.009913,
+          "delta_abs_ci95": [
+            -0.030272,
+            0.013316
+          ],
+          "delta_rel_pct": -1.7024,
+          "delta_rel_pct_ci95": [
+            -5.2844,
+            2.5179
+          ],
+          "delta_rel_pct_lb90": -4.7282,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.436713,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs size_only": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.339779,
+          "ref_abs_denominator": 0.339779,
+          "delta_abs": 0.232567,
+          "delta_abs_ci95": [
+            0.104793,
+            0.436717
+          ],
+          "delta_rel_pct": 68.4466,
+          "delta_rel_pct_ci95": [
+            21.0419,
+            533.0509
+          ],
+          "delta_rel_pct_lb90": 25.4461,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.0024,
+          "holm_sig_alpha05": true
+        },
+        "Baby-Omni_512 vs RDKit2D": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.572346,
+          "score_b": 0.561921,
+          "ref_abs_denominator": 0.561921,
+          "delta_abs": 0.010425,
+          "delta_abs_ci95": [
+            -0.020813,
+            0.050275
+          ],
+          "delta_rel_pct": 1.8552,
+          "delta_rel_pct_ci95": [
+            -3.2511,
+            12.3923
+          ],
+          "delta_rel_pct_lb90": -2.6114,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.555089,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "Baby-Omni_512+size vs Baby-Omni_512": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.573271,
+          "score_b": 0.572346,
+          "ref_abs_denominator": 0.572346,
+          "delta_abs": 0.000926,
+          "delta_abs_ci95": [
+            -0.006863,
+            0.009927
+          ],
+          "delta_rel_pct": 0.1618,
+          "delta_rel_pct_ci95": [
+            -1.2743,
+            1.8988
+          ],
+          "delta_rel_pct_lb90": -1.027,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.834233,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048+nuisance2": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497278,
+          "score_b": 0.494435,
+          "ref_abs_denominator": 0.494435,
+          "delta_abs": 0.002844,
+          "delta_abs_ci95": [
+            0.001501,
+            0.004624
+          ],
+          "delta_rel_pct": 0.5752,
+          "delta_rel_pct_ci95": [
+            0.2912,
+            1.2138
+          ],
+          "delta_rel_pct_lb90": 0.3302,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048+zero2": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497278,
+          "score_b": 0.494142,
+          "ref_abs_denominator": 0.494142,
+          "delta_abs": 0.003136,
+          "delta_abs_ci95": [
+            -0.004882,
+            0.009677
+          ],
+          "delta_rel_pct": 0.6347,
+          "delta_rel_pct_ci95": [
+            -1.1418,
+            2.2198
+          ],
+          "delta_rel_pct_lb90": -0.7476,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.385523,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512+nuisance2": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.539525,
+          "score_b": 0.533446,
+          "ref_abs_denominator": 0.533446,
+          "delta_abs": 0.006079,
+          "delta_abs_ci95": [
+            -0.000287,
+            0.011591
+          ],
+          "delta_rel_pct": 1.1396,
+          "delta_rel_pct_ci95": [
+            -0.0519,
+            2.5937
+          ],
+          "delta_rel_pct_lb90": 0.1768,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.061588,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512+zero2": {
+          "unit": "cluster",
+          "n_samples": 634,
+          "n_clusters": 258,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.539525,
+          "score_b": 0.537262,
+          "ref_abs_denominator": 0.537262,
+          "delta_abs": 0.002264,
+          "delta_abs_ci95": [
+            -0.004402,
+            0.007709
+          ],
+          "delta_rel_pct": 0.4213,
+          "delta_rel_pct_ci95": [
+            -0.8504,
+            1.6976
+          ],
+          "delta_rel_pct_lb90": -0.5886,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.439112,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        }
+      }
+    },
+    "PAMPA": {
+      "n_molecules": 6701,
+      "n_scaffolds": 1060,
+      "endpoint_macrocycle_audit": {
+        "n_molecules": 6701,
+        "n_invalid_smiles": 0,
+        "macrocycle_ring_definition": "max_sssr_ring_size >= 12",
+        "n_macrocycles": 6701,
+        "macrocycle_frac_pct": 100.0,
+        "n_heavy_quantiles_q05_q50_q95_max": [
+          48.0,
+          60.0,
+          99.0,
+          127.0
+        ],
+        "mw_quantiles_q05_q50_q95_max": [
+          668.88,
+          828.07,
+          1376.71,
+          1777.74
+        ],
+        "n_mw_gt_500": 6603,
+        "n_mw_gt_1000": 2317
+      },
+      "size_retention_probes_5fold_oof": {
+        "RDKit2D": {
+          "effective_dim_per_fold": [
+            217,
+            217,
+            217,
+            217,
+            217
+          ],
+          "oof_r2_n_heavy": 0.99999,
+          "oof_rmse_n_heavy": 0.04408,
+          "oof_r2_mw": 0.99996,
+          "oof_rmse_mw": 1.39703,
+          "r_norm_n_heavy": 0.15796,
+          "mean_l2_norm": 6.77179254175536e+22
+        },
+        "CheMeleon-2048": {
+          "effective_dim_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "oof_r2_n_heavy": 0.74258,
+          "oof_rmse_n_heavy": 7.77173,
+          "oof_r2_mw": 0.74684,
+          "oof_rmse_mw": 108.91822,
+          "r_norm_n_heavy": 0.31355,
+          "mean_l2_norm": 2.69399
+        },
+        "Baby-Omni_512": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.99417,
+          "oof_rmse_n_heavy": 1.16965,
+          "oof_r2_mw": 0.99393,
+          "oof_rmse_mw": 16.86594,
+          "r_norm_n_heavy": 0.84405,
+          "mean_l2_norm": 15.29141
+        },
+        "Baby-Omni_512_s42": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.99548,
+          "oof_rmse_n_heavy": 1.02991,
+          "oof_r2_mw": 0.99548,
+          "oof_rmse_mw": 14.55055,
+          "r_norm_n_heavy": 0.83659,
+          "mean_l2_norm": 15.31985
+        },
+        "Baby-Omni_512_s2026": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.9959,
+          "oof_rmse_n_heavy": 0.98133,
+          "oof_r2_mw": 0.99591,
+          "oof_rmse_mw": 13.8405,
+          "r_norm_n_heavy": 0.84419,
+          "mean_l2_norm": 15.46826
+        },
+        "1T-CheMeleon_JKPNA512": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.99438,
+          "oof_rmse_n_heavy": 1.14807,
+          "oof_r2_mw": 0.9943,
+          "oof_rmse_mw": 16.3424,
+          "r_norm_n_heavy": 0.74372,
+          "mean_l2_norm": 11.75319
+        },
+        "4T-Mean-ReLU_512": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.69696,
+          "oof_rmse_n_heavy": 8.43235,
+          "oof_r2_mw": 0.70264,
+          "oof_rmse_mw": 118.04287,
+          "r_norm_n_heavy": 0.14078,
+          "mean_l2_norm": 75.30489
+        },
+        "Baby-Omni-Sum": {
+          "effective_dim_per_fold": [
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "oof_r2_n_heavy": 0.99976,
+          "oof_rmse_n_heavy": 0.23953,
+          "oof_r2_mw": 0.99953,
+          "oof_rmse_mw": 4.71032,
+          "r_norm_n_heavy": 0.94389,
+          "mean_l2_norm": 49.92529
+        },
+        "CheM-RoFE-512_s101": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.71126,
+          "oof_rmse_n_heavy": 8.23097,
+          "oof_r2_mw": 0.71562,
+          "oof_rmse_mw": 115.43768,
+          "r_norm_n_heavy": 0.31355,
+          "mean_l2_norm": 2.69399
+        },
+        "CheM-RoFE-512_s202": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.70501,
+          "oof_rmse_n_heavy": 8.31955,
+          "oof_r2_mw": 0.70944,
+          "oof_rmse_mw": 116.68521,
+          "r_norm_n_heavy": 0.31355,
+          "mean_l2_norm": 2.69399
+        },
+        "CheM-RoFE-512_s303": {
+          "effective_dim_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "oof_r2_n_heavy": 0.71739,
+          "oof_rmse_n_heavy": 8.1431,
+          "oof_r2_mw": 0.72142,
+          "oof_rmse_mw": 114.25512,
+          "r_norm_n_heavy": 0.31355,
+          "mean_l2_norm": 2.69399
+        }
+      },
+      "arm_metrics": {
+        "size_only": {
+          "r2": 0.11551,
+          "rmse": 0.7286,
+          "mae": 0.54571,
+          "effective_input_dims_per_fold": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.73736,
+                "mae": 0.56075
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.67914,
+                "mae": 0.53918
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.79227,
+                "mae": 0.61094
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.7302,
+                "mae": 0.51009
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "RDKit2D": {
+          "r2": 0.50749,
+          "rmse": 0.5437,
+          "mae": 0.36888,
+          "effective_input_dims_per_fold": [
+            217,
+            217,
+            217,
+            217,
+            217
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54105,
+                "mae": 0.38313
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.42176,
+                "mae": 0.30897
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.46851,
+                "mae": 0.33045
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.65429,
+                "mae": 0.42501
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048": {
+          "r2": 0.49631,
+          "rmse": 0.54983,
+          "mae": 0.3732,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54009,
+                "mae": 0.39027
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41223,
+                "mae": 0.30073
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45665,
+                "mae": 0.31882
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.6785,
+                "mae": 0.44488
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048+size": {
+          "r2": 0.50543,
+          "rmse": 0.54483,
+          "mae": 0.37089,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53984,
+                "mae": 0.39093
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41093,
+                "mae": 0.29957
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45348,
+                "mae": 0.31718
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.66815,
+                "mae": 0.43922
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048+nuisance2": {
+          "r2": 0.49905,
+          "rmse": 0.54833,
+          "mae": 0.37381,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54197,
+                "mae": 0.39344
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41232,
+                "mae": 0.30068
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45512,
+                "mae": 0.31824
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.67423,
+                "mae": 0.44474
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048+zero2": {
+          "r2": 0.49611,
+          "rmse": 0.54994,
+          "mae": 0.37436,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54413,
+                "mae": 0.39511
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.40974,
+                "mae": 0.29916
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44462,
+                "mae": 0.31258
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.68137,
+                "mae": 0.44905
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheMeleon-2048_size_resid_diag": {
+          "r2": 0.49362,
+          "rmse": 0.5513,
+          "mae": 0.37108,
+          "effective_input_dims_per_fold": [
+            2048,
+            2048,
+            2048,
+            2048,
+            2048
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.52705,
+                "mae": 0.38264
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41711,
+                "mae": 0.30316
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44539,
+                "mae": 0.31258
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.69028,
+                "mae": 0.44491
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "4T-Mean-ReLU_512": {
+          "r2": 0.489,
+          "rmse": 0.5538,
+          "mae": 0.37199,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54865,
+                "mae": 0.39309
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41794,
+                "mae": 0.30207
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44959,
+                "mae": 0.31109
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.6826,
+                "mae": 0.44175
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "4T-Mean-ReLU_512+size": {
+          "r2": 0.48852,
+          "rmse": 0.55406,
+          "mae": 0.36967,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53572,
+                "mae": 0.38263
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.40962,
+                "mae": 0.29746
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44132,
+                "mae": 0.30604
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.69695,
+                "mae": 0.44834
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "4T-Mean-ReLU_512+nuisance2": {
+          "r2": 0.48238,
+          "rmse": 0.55738,
+          "mae": 0.37407,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54211,
+                "mae": 0.38932
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41032,
+                "mae": 0.29902
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44282,
+                "mae": 0.30718
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.70055,
+                "mae": 0.45491
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "4T-Mean-ReLU_512+zero2": {
+          "r2": 0.489,
+          "rmse": 0.5538,
+          "mae": 0.37199,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54865,
+                "mae": 0.39309
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41794,
+                "mae": 0.30207
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44959,
+                "mae": 0.31109
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.6826,
+                "mae": 0.44175
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "4T-Mean-ReLU_512_size_resid_diag": {
+          "r2": 0.46131,
+          "rmse": 0.56861,
+          "mae": 0.37841,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54539,
+                "mae": 0.38736
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.4268,
+                "mae": 0.30943
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45349,
+                "mae": 0.31504
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.71439,
+                "mae": 0.4572
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "Baby-Omni_512": {
+          "r2": 0.49775,
+          "rmse": 0.54904,
+          "mae": 0.37002,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.52586,
+                "mae": 0.37772
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41055,
+                "mae": 0.3001
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44376,
+                "mae": 0.30838
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.68923,
+                "mae": 0.44965
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512+size": {
+          "r2": 0.48598,
+          "rmse": 0.55544,
+          "mae": 0.37353,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.5247,
+                "mae": 0.37885
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41537,
+                "mae": 0.30278
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44622,
+                "mae": 0.30956
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.70196,
+                "mae": 0.4566
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512_size_resid_diag": {
+          "r2": 0.48135,
+          "rmse": 0.55794,
+          "mae": 0.37411,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53133,
+                "mae": 0.38211
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.4124,
+                "mae": 0.29949
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44262,
+                "mae": 0.30744
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.70677,
+                "mae": 0.45965
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "Baby-Omni_512_s42": {
+          "r2": 0.47946,
+          "rmse": 0.55895,
+          "mae": 0.37639,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.52418,
+                "mae": 0.37241
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41368,
+                "mae": 0.30204
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44622,
+                "mae": 0.313
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.71129,
+                "mae": 0.4687
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512_s42+size": {
+          "r2": 0.49163,
+          "rmse": 0.55238,
+          "mae": 0.37124,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.52329,
+                "mae": 0.37224
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41299,
+                "mae": 0.30234
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45085,
+                "mae": 0.31278
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.69522,
+                "mae": 0.45333
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512_s2026": {
+          "r2": 0.49924,
+          "rmse": 0.54823,
+          "mae": 0.36805,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.52716,
+                "mae": 0.37837
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.40444,
+                "mae": 0.29762
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45225,
+                "mae": 0.31459
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.68695,
+                "mae": 0.44244
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni_512_s2026+size": {
+          "r2": 0.50035,
+          "rmse": 0.54762,
+          "mae": 0.36821,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.52967,
+                "mae": 0.38079
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.40181,
+                "mae": 0.29403
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45491,
+                "mae": 0.31471
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.68455,
+                "mae": 0.44404
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "1T-CheMeleon_JKPNA512": {
+          "r2": 0.48128,
+          "rmse": 0.55797,
+          "mae": 0.37555,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53304,
+                "mae": 0.37785
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41781,
+                "mae": 0.30334
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.47341,
+                "mae": 0.3237
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.69401,
+                "mae": 0.45633
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "1T-CheMeleon_JKPNA512+size": {
+          "r2": 0.49474,
+          "rmse": 0.55068,
+          "mae": 0.37169,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53007,
+                "mae": 0.37288
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41567,
+                "mae": 0.30259
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.47666,
+                "mae": 0.3252
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.6781,
+                "mae": 0.44825
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "1T-CheMeleon_JKPNA512_size_resid_diag": {
+          "r2": 0.4522,
+          "rmse": 0.5734,
+          "mae": 0.38818,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54363,
+                "mae": 0.38752
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.42073,
+                "mae": 0.30582
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.465,
+                "mae": 0.31958
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.72614,
+                "mae": 0.48701
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "Baby-Omni-Sum": {
+          "r2": 0.49871,
+          "rmse": 0.54852,
+          "mae": 0.36927,
+          "effective_input_dims_per_fold": [
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53418,
+                "mae": 0.38262
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.42565,
+                "mae": 0.31172
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.46119,
+                "mae": 0.32213
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.67048,
+                "mae": 0.42815
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "Baby-Omni-Sum+size": {
+          "r2": 0.48242,
+          "rmse": 0.55736,
+          "mae": 0.37427,
+          "effective_input_dims_per_fold": [
+            1024,
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54386,
+                "mae": 0.38811
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.4298,
+                "mae": 0.31422
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.46711,
+                "mae": 0.3236
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.68255,
+                "mae": 0.43647
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101": {
+          "r2": 0.47991,
+          "rmse": 0.55871,
+          "mae": 0.37545,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.55164,
+                "mae": 0.39567
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.4088,
+                "mae": 0.29814
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44347,
+                "mae": 0.3129
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.69894,
+                "mae": 0.45257
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101+size": {
+          "r2": 0.48437,
+          "rmse": 0.55631,
+          "mae": 0.37013,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53609,
+                "mae": 0.3836
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41292,
+                "mae": 0.30071
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44675,
+                "mae": 0.31123
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.6989,
+                "mae": 0.44397
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101+nuisance2": {
+          "r2": 0.47778,
+          "rmse": 0.55985,
+          "mae": 0.3773,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.55157,
+                "mae": 0.39725
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41326,
+                "mae": 0.30213
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44633,
+                "mae": 0.31242
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.69874,
+                "mae": 0.45398
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101+zero2": {
+          "r2": 0.47991,
+          "rmse": 0.55871,
+          "mae": 0.37545,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.55164,
+                "mae": 0.39567
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.4088,
+                "mae": 0.29814
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44347,
+                "mae": 0.3129
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.69894,
+                "mae": 0.45257
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s101_size_resid_diag": {
+          "r2": 0.45761,
+          "rmse": 0.57056,
+          "mae": 0.37803,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53992,
+                "mae": 0.384
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.42286,
+                "mae": 0.30515
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45403,
+                "mae": 0.31693
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.72366,
+                "mae": 0.46102
+              }
+            }
+          },
+          "diagnostic_only": true
+        },
+        "CheM-RoFE-512_s202": {
+          "r2": 0.46836,
+          "rmse": 0.56488,
+          "mae": 0.37893,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.55724,
+                "mae": 0.3969
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.40975,
+                "mae": 0.29915
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.44999,
+                "mae": 0.31269
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.70814,
+                "mae": 0.46138
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s202+size": {
+          "r2": 0.4775,
+          "rmse": 0.56,
+          "mae": 0.37181,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.53605,
+                "mae": 0.38316
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.40369,
+                "mae": 0.29445
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45449,
+                "mae": 0.31608
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.70968,
+                "mae": 0.45213
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s303": {
+          "r2": 0.46667,
+          "rmse": 0.56578,
+          "mae": 0.37824,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.55697,
+                "mae": 0.39922
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.40866,
+                "mae": 0.29765
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.4424,
+                "mae": 0.30827
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.71313,
+                "mae": 0.46092
+              }
+            }
+          },
+          "diagnostic_only": false
+        },
+        "CheM-RoFE-512_s303+size": {
+          "r2": 0.46448,
+          "rmse": 0.56694,
+          "mae": 0.37502,
+          "effective_input_dims_per_fold": [
+            512,
+            512,
+            512,
+            512,
+            512
+          ],
+          "mw_stratified": {
+            "mean_train_mw_quartiles": [
+              759.97,
+              838.28,
+              996.56
+            ],
+            "test_within_train_mw_support_frac": 0.99925,
+            "n_test_outside_train_mw_support": 5,
+            "bins": {
+              "Q1_low_MW": {
+                "n_test": 1596,
+                "rmse": 0.54517,
+                "mae": 0.39051
+              },
+              "Q2": {
+                "n_test": 1817,
+                "rmse": 0.41236,
+                "mae": 0.29818
+              },
+              "Q3": {
+                "n_test": 1041,
+                "rmse": 0.45063,
+                "mae": 0.31358
+              },
+              "Q4_high_MW": {
+                "n_test": 2247,
+                "rmse": 0.71823,
+                "mae": 0.45461
+              }
+            }
+          },
+          "diagnostic_only": false
+        }
+      },
+      "multi_seed_summaries": {
+        "Baby-Omni_512_3seed": {
+          "members": [
+            "Baby-Omni_512",
+            "Baby-Omni_512_s42",
+            "Baby-Omni_512_s2026"
+          ],
+          "n_seeds": 3,
+          "r2_per_seed": [
+            0.49775,
+            0.47946,
+            0.49924
+          ],
+          "r2_mean": 0.49215,
+          "r2_sd_ddof1": 0.01102,
+          "rmse_per_seed": [
+            0.54904,
+            0.55895,
+            0.54823
+          ],
+          "rmse_mean": 0.55207,
+          "rmse_sd_ddof1": 0.00597
+        },
+        "Baby-Omni_512+size_3seed": {
+          "members": [
+            "Baby-Omni_512+size",
+            "Baby-Omni_512_s42+size",
+            "Baby-Omni_512_s2026+size"
+          ],
+          "n_seeds": 3,
+          "r2_per_seed": [
+            0.48598,
+            0.49163,
+            0.50035
+          ],
+          "r2_mean": 0.49265,
+          "r2_sd_ddof1": 0.00724,
+          "rmse_per_seed": [
+            0.55544,
+            0.55238,
+            0.54762
+          ],
+          "rmse_mean": 0.55181,
+          "rmse_sd_ddof1": 0.00394
+        },
+        "CheM-RoFE-512_3seed": {
+          "members": [
+            "CheM-RoFE-512_s101",
+            "CheM-RoFE-512_s202",
+            "CheM-RoFE-512_s303"
+          ],
+          "n_seeds": 3,
+          "r2_per_seed": [
+            0.47991,
+            0.46836,
+            0.46667
+          ],
+          "r2_mean": 0.47165,
+          "r2_sd_ddof1": 0.00721,
+          "rmse_per_seed": [
+            0.55871,
+            0.56488,
+            0.56578
+          ],
+          "rmse_mean": 0.56312,
+          "rmse_sd_ddof1": 0.00385
+        },
+        "CheM-RoFE-512+size_3seed": {
+          "members": [
+            "CheM-RoFE-512_s101+size",
+            "CheM-RoFE-512_s202+size",
+            "CheM-RoFE-512_s303+size"
+          ],
+          "n_seeds": 3,
+          "r2_per_seed": [
+            0.48437,
+            0.4775,
+            0.46448
+          ],
+          "r2_mean": 0.47545,
+          "r2_sd_ddof1": 0.0101,
+          "rmse_per_seed": [
+            0.55631,
+            0.56,
+            0.56694
+          ],
+          "rmse_mean": 0.56108,
+          "rmse_sd_ddof1": 0.0054
+        }
+      },
+      "paired_cluster_contrasts_rmse": {
+        "Baby-Omni_512 vs CheMeleon-2048": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.549832,
+          "ref_abs_denominator": 0.549832,
+          "delta_abs": 0.00079,
+          "delta_abs_ci95": [
+            -0.019412,
+            0.028566
+          ],
+          "delta_rel_pct": 0.1438,
+          "delta_rel_pct_ci95": [
+            -3.2581,
+            5.4505
+          ],
+          "delta_rel_pct_lb90": -2.8017,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.865827,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.544831,
+          "score_b": 0.549832,
+          "ref_abs_denominator": 0.549832,
+          "delta_abs": 0.005001,
+          "delta_abs_ci95": [
+            -0.00021,
+            0.009455
+          ],
+          "delta_rel_pct": 0.9096,
+          "delta_rel_pct_ci95": [
+            -0.0443,
+            1.6867
+          ],
+          "delta_rel_pct_lb90": 0.1524,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.060788,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.30394,
+          "holm_sig_alpha05": false
+        },
+        "Baby-Omni_512 vs CheMeleon-2048+size": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.544831,
+          "ref_abs_denominator": 0.544831,
+          "delta_abs": -0.004211,
+          "delta_abs_ci95": [
+            -0.025,
+            0.025572
+          ],
+          "delta_rel_pct": -0.7729,
+          "delta_rel_pct_ci95": [
+            -4.3236,
+            5.0115
+          ],
+          "delta_rel_pct_lb90": -3.8106,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.892621,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.554065,
+          "score_b": 0.553805,
+          "ref_abs_denominator": 0.553805,
+          "delta_abs": -0.00026,
+          "delta_abs_ci95": [
+            -0.009632,
+            0.012549
+          ],
+          "delta_rel_pct": -0.047,
+          "delta_rel_pct_ci95": [
+            -1.5491,
+            2.6215
+          ],
+          "delta_rel_pct_lb90": -1.3786,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.939012,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs 4T-Mean-ReLU_512+size": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.554065,
+          "ref_abs_denominator": 0.554065,
+          "delta_abs": 0.005023,
+          "delta_abs_ci95": [
+            -0.00422,
+            0.013606
+          ],
+          "delta_rel_pct": 0.9066,
+          "delta_rel_pct_ci95": [
+            -0.8874,
+            2.4895
+          ],
+          "delta_rel_pct_lb90": -0.5116,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.259948,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "CheM-RoFE-512_s101+size vs CheM-RoFE-512_s101": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.556309,
+          "score_b": 0.558708,
+          "ref_abs_denominator": 0.558708,
+          "delta_abs": 0.002399,
+          "delta_abs_ci95": [
+            -0.004474,
+            0.014819
+          ],
+          "delta_rel_pct": 0.4294,
+          "delta_rel_pct_ci95": [
+            -0.7631,
+            2.9593
+          ],
+          "delta_rel_pct_lb90": -0.5948,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.543491,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs CheM-RoFE-512_s101": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.558708,
+          "ref_abs_denominator": 0.558708,
+          "delta_abs": 0.009667,
+          "delta_abs_ci95": [
+            -0.018118,
+            0.051151
+          ],
+          "delta_rel_pct": 1.7302,
+          "delta_rel_pct_ci95": [
+            -3.0915,
+            8.8028
+          ],
+          "delta_rel_pct_lb90": -2.5416,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.520296,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs CheM-RoFE-512_s101+size": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.556309,
+          "ref_abs_denominator": 0.556309,
+          "delta_abs": 0.007268,
+          "delta_abs_ci95": [
+            -0.018089,
+            0.04595
+          ],
+          "delta_rel_pct": 1.3064,
+          "delta_rel_pct_ci95": [
+            -3.128,
+            7.8022
+          ],
+          "delta_rel_pct_lb90": -2.6282,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.620276,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs 1T-CheMeleon_JKPNA512": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.55797,
+          "ref_abs_denominator": 0.55797,
+          "delta_abs": 0.008929,
+          "delta_abs_ci95": [
+            -0.011724,
+            0.024562
+          ],
+          "delta_rel_pct": 1.6002,
+          "delta_rel_pct_ci95": [
+            -2.2132,
+            4.6834
+          ],
+          "delta_rel_pct_lb90": -1.4899,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.329934,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs Baby-Omni-Sum": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.548518,
+          "ref_abs_denominator": 0.548518,
+          "delta_abs": -0.000524,
+          "delta_abs_ci95": [
+            -0.014154,
+            0.016087
+          ],
+          "delta_rel_pct": -0.0955,
+          "delta_rel_pct_ci95": [
+            -2.3973,
+            3.3184
+          ],
+          "delta_rel_pct_lb90": -2.0894,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.989002,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs size_only": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.728605,
+          "ref_abs_denominator": 0.728605,
+          "delta_abs": 0.179563,
+          "delta_abs_ci95": [
+            0.072951,
+            0.298957
+          ],
+          "delta_rel_pct": 24.6448,
+          "delta_rel_pct_ci95": [
+            10.3738,
+            39.9617
+          ],
+          "delta_rel_pct_lb90": 12.5314,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.0024,
+          "holm_sig_alpha05": true
+        },
+        "Baby-Omni_512 vs RDKit2D": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.549042,
+          "score_b": 0.543695,
+          "ref_abs_denominator": 0.543695,
+          "delta_abs": -0.005346,
+          "delta_abs_ci95": [
+            -0.03537,
+            0.029561
+          ],
+          "delta_rel_pct": -0.9833,
+          "delta_rel_pct_ci95": [
+            -6.0791,
+            5.6878
+          ],
+          "delta_rel_pct_lb90": -5.3502,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.880624,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "Baby-Omni_512+size vs Baby-Omni_512": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.555441,
+          "score_b": 0.549042,
+          "ref_abs_denominator": 0.549042,
+          "delta_abs": -0.0064,
+          "delta_abs_ci95": [
+            -0.011676,
+            0.001463
+          ],
+          "delta_rel_pct": -1.1656,
+          "delta_rel_pct_ci95": [
+            -1.9462,
+            0.3142
+          ],
+          "delta_rel_pct_lb90": -1.8408,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.129974,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.519896,
+          "holm_sig_alpha05": false
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048+nuisance2": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.544831,
+          "score_b": 0.548335,
+          "ref_abs_denominator": 0.548335,
+          "delta_abs": 0.003504,
+          "delta_abs_ci95": [
+            0.002334,
+            0.004833
+          ],
+          "delta_rel_pct": 0.639,
+          "delta_rel_pct_ci95": [
+            0.4392,
+            0.9512
+          ],
+          "delta_rel_pct_lb90": 0.4679,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048+zero2": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.544831,
+          "score_b": 0.549937,
+          "ref_abs_denominator": 0.549937,
+          "delta_abs": 0.005106,
+          "delta_abs_ci95": [
+            9.4e-05,
+            0.009267
+          ],
+          "delta_rel_pct": 0.9285,
+          "delta_rel_pct_ci95": [
+            0.0177,
+            1.5509
+          ],
+          "delta_rel_pct_lb90": 0.1581,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.045991,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512+nuisance2": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.554065,
+          "score_b": 0.557382,
+          "ref_abs_denominator": 0.557382,
+          "delta_abs": 0.003317,
+          "delta_abs_ci95": [
+            0.00079,
+            0.007413
+          ],
+          "delta_rel_pct": 0.5951,
+          "delta_rel_pct_ci95": [
+            0.1286,
+            1.5719
+          ],
+          "delta_rel_pct_lb90": 0.1941,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.010398,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512+zero2": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "rmse",
+          "higher_is_better": false,
+          "score_a": 0.554065,
+          "score_b": 0.553805,
+          "ref_abs_denominator": 0.553805,
+          "delta_abs": -0.00026,
+          "delta_abs_ci95": [
+            -0.009458,
+            0.012945
+          ],
+          "delta_rel_pct": -0.047,
+          "delta_rel_pct_ci95": [
+            -1.5299,
+            2.6977
+          ],
+          "delta_rel_pct_lb90": -1.3341,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.932214,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        }
+      },
+      "paired_cluster_contrasts_r2": {
+        "Baby-Omni_512 vs CheMeleon-2048": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.496305,
+          "ref_abs_denominator": 0.496305,
+          "delta_abs": 0.001447,
+          "delta_abs_ci95": [
+            -0.039524,
+            0.044813
+          ],
+          "delta_rel_pct": 0.2916,
+          "delta_rel_pct_ci95": [
+            -10.614,
+            8.2772
+          ],
+          "delta_rel_pct_lb90": -8.5124,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.866227,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.505427,
+          "score_b": 0.496305,
+          "ref_abs_denominator": 0.496305,
+          "delta_abs": 0.009122,
+          "delta_abs_ci95": [
+            -0.000751,
+            0.017318
+          ],
+          "delta_rel_pct": 1.8379,
+          "delta_rel_pct_ci95": [
+            -0.1222,
+            4.5966
+          ],
+          "delta_rel_pct_lb90": 0.1543,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.068386,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.34193,
+          "holm_sig_alpha05": false
+        },
+        "Baby-Omni_512 vs CheMeleon-2048+size": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.505427,
+          "ref_abs_denominator": 0.505427,
+          "delta_abs": -0.007675,
+          "delta_abs_ci95": [
+            -0.05361,
+            0.03829
+          ],
+          "delta_rel_pct": -1.5184,
+          "delta_rel_pct_ci95": [
+            -14.2556,
+            6.8285
+          ],
+          "delta_rel_pct_lb90": -11.9379,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.855429,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.48852,
+          "score_b": 0.489,
+          "ref_abs_denominator": 0.489,
+          "delta_abs": -0.00048,
+          "delta_abs_ci95": [
+            -0.020406,
+            0.019099
+          ],
+          "delta_rel_pct": -0.0982,
+          "delta_rel_pct_ci95": [
+            -6.3156,
+            3.1412
+          ],
+          "delta_rel_pct_lb90": -4.9501,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.938612,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs 4T-Mean-ReLU_512+size": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.48852,
+          "ref_abs_denominator": 0.48852,
+          "delta_abs": 0.009233,
+          "delta_abs_ci95": [
+            -0.006596,
+            0.024436
+          ],
+          "delta_rel_pct": 1.8899,
+          "delta_rel_pct_ci95": [
+            -1.0967,
+            6.3598
+          ],
+          "delta_rel_pct_lb90": -0.6979,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.263947,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "CheM-RoFE-512_s101+size vs CheM-RoFE-512_s101": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.484368,
+          "score_b": 0.479911,
+          "ref_abs_denominator": 0.479911,
+          "delta_abs": 0.004457,
+          "delta_abs_ci95": [
+            -0.009687,
+            0.02309
+          ],
+          "delta_rel_pct": 0.9287,
+          "delta_rel_pct_ci95": [
+            -2.6534,
+            3.9584
+          ],
+          "delta_rel_pct_lb90": -2.0125,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.560288,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs CheM-RoFE-512_s101": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.479911,
+          "ref_abs_denominator": 0.479911,
+          "delta_abs": 0.017842,
+          "delta_abs_ci95": [
+            -0.039094,
+            0.084972
+          ],
+          "delta_rel_pct": 3.7177,
+          "delta_rel_pct_ci95": [
+            -10.2153,
+            18.7355
+          ],
+          "delta_rel_pct_lb90": -7.2094,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.531494,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          }
+        },
+        "Baby-Omni_512 vs CheM-RoFE-512_s101+size": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.484368,
+          "ref_abs_denominator": 0.484368,
+          "delta_abs": 0.013385,
+          "delta_abs_ci95": [
+            -0.036809,
+            0.07636
+          ],
+          "delta_rel_pct": 2.7633,
+          "delta_rel_pct_ci95": [
+            -9.2433,
+            16.643
+          ],
+          "delta_rel_pct_lb90": -6.8089,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.642671,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          }
+        },
+        "Baby-Omni_512 vs 1T-CheMeleon_JKPNA512": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.481284,
+          "ref_abs_denominator": 0.481284,
+          "delta_abs": 0.016468,
+          "delta_abs_ci95": [
+            -0.017991,
+            0.045181
+          ],
+          "delta_rel_pct": 3.4218,
+          "delta_rel_pct_ci95": [
+            -3.4614,
+            12.5598
+          ],
+          "delta_rel_pct_lb90": -2.3679,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.321936,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "Baby-Omni_512 vs Baby-Omni-Sum": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.49871,
+          "ref_abs_denominator": 0.49871,
+          "delta_abs": -0.000958,
+          "delta_abs_ci95": [
+            -0.028778,
+            0.027986
+          ],
+          "delta_rel_pct": -0.1921,
+          "delta_rel_pct_ci95": [
+            -7.8421,
+            5.1213
+          ],
+          "delta_rel_pct_lb90": -6.0876,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.9978,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          }
+        },
+        "Baby-Omni_512 vs size_only": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.115514,
+          "ref_abs_denominator": 0.115514,
+          "delta_abs": 0.382239,
+          "delta_abs_ci95": [
+            0.171783,
+            0.595837
+          ],
+          "delta_rel_pct": 330.9038,
+          "delta_rel_pct_ci95": [
+            102.992,
+            3700.7174
+          ],
+          "delta_rel_pct_lb90": 126.8169,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0008,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          },
+          "holm_p_primary_family": 0.0048,
+          "holm_sig_alpha05": true
+        },
+        "Baby-Omni_512 vs RDKit2D": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.497753,
+          "score_b": 0.507486,
+          "ref_abs_denominator": 0.507486,
+          "delta_abs": -0.009734,
+          "delta_abs_ci95": [
+            -0.070159,
+            0.050152
+          ],
+          "delta_rel_pct": -1.918,
+          "delta_rel_pct_ci95": [
+            -17.4192,
+            9.4889
+          ],
+          "delta_rel_pct_lb90": -14.2152,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.856629,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          },
+          "holm_p_primary_family": 1.0,
+          "holm_sig_alpha05": false
+        },
+        "Baby-Omni_512+size vs Baby-Omni_512": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.485976,
+          "score_b": 0.497753,
+          "ref_abs_denominator": 0.497753,
+          "delta_abs": -0.011777,
+          "delta_abs_ci95": [
+            -0.02459,
+            0.002429
+          ],
+          "delta_rel_pct": -2.366,
+          "delta_rel_pct_ci95": [
+            -7.6014,
+            0.3612
+          ],
+          "delta_rel_pct_lb90": -6.358,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.116777,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            }
+          },
+          "holm_p_primary_family": 0.467108,
+          "holm_sig_alpha05": false
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048+nuisance2": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.505427,
+          "score_b": 0.499045,
+          "ref_abs_denominator": 0.499045,
+          "delta_abs": 0.006382,
+          "delta_abs_ci95": [
+            0.003947,
+            0.008723
+          ],
+          "delta_rel_pct": 1.2788,
+          "delta_rel_pct_ci95": [
+            0.6671,
+            2.3616
+          ],
+          "delta_rel_pct_lb90": 0.7275,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.0004,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "CheMeleon-2048+size vs CheMeleon-2048+zero2": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.505427,
+          "score_b": 0.496113,
+          "ref_abs_denominator": 0.496113,
+          "delta_abs": 0.009314,
+          "delta_abs_ci95": [
+            0.000121,
+            0.018507
+          ],
+          "delta_rel_pct": 1.8774,
+          "delta_rel_pct_ci95": [
+            0.0232,
+            5.2028
+          ],
+          "delta_rel_pct_lb90": 0.1834,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.047191,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512+nuisance2": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.48852,
+          "score_b": 0.482377,
+          "ref_abs_denominator": 0.482377,
+          "delta_abs": 0.006143,
+          "delta_abs_ci95": [
+            0.001633,
+            0.011249
+          ],
+          "delta_rel_pct": 1.2734,
+          "delta_rel_pct_ci95": [
+            0.3797,
+            2.258
+          ],
+          "delta_rel_pct_lb90": 0.5392,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.012797,
+          "p_floor": 0.0004,
+          "status_alpha05": "W",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": true,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        },
+        "4T-Mean-ReLU_512+size vs 4T-Mean-ReLU_512+zero2": {
+          "unit": "cluster",
+          "n_samples": 6701,
+          "n_clusters": 1060,
+          "small_cluster_warning": false,
+          "metric": "r2",
+          "higher_is_better": true,
+          "score_a": 0.48852,
+          "score_b": 0.489,
+          "ref_abs_denominator": 0.489,
+          "delta_abs": -0.00048,
+          "delta_abs_ci95": [
+            -0.020002,
+            0.019379
+          ],
+          "delta_rel_pct": -0.0982,
+          "delta_rel_pct_ci95": [
+            -6.0279,
+            3.1781
+          ],
+          "delta_rel_pct_lb90": -4.8893,
+          "n_boot_requested": 5000,
+          "n_valid_boot": 5000,
+          "n_dropped_boot": 0,
+          "valid_frac": 1.0,
+          "p_two_sided": 0.925815,
+          "p_floor": 0.0004,
+          "status_alpha05": "D",
+          "ni_results": {
+            "ni_1pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_2pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": false
+            },
+            "ni_5pct": {
+              "pass_two_sided_95lb_alpha025": false,
+              "pass_one_sided_90lb_alpha05": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "elapsed_s": 2660.96
+}
