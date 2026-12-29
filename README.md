@@ -5,7 +5,7 @@
 <h3 align="center">Rethinking molecular representations for tabular foundation models: compactness, chemical knowledge and predictive utility</h3>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.25489435"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25489435.svg" alt="DOI: 10.5281/zenodo.25489435" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25489434"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25489434.svg" alt="DOI: 10.5281/zenodo.25489434" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F766E.svg" alt="License: MIT" /></a>
   <a href="https://github.com/N283T/baby-chemeleon/releases"><img src="https://img.shields.io/badge/Weights-v1.0.0%20(CC--BY--4.0)-1D4ED8.svg" alt="Weights: v1.0.0" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-334155.svg" alt="Python 3.11+" />
@@ -65,7 +65,7 @@ baby-chemeleon encode molecules.csv --smiles-col smiles --model baby-omni --dim 
 
 ## Pretrained Models (`v1.0.0`)
 
-Checkpoints are hosted on [GitHub Releases (`v1.0.0`)](https://github.com/N283T/baby-chemeleon/releases/tag/v1.0.0) and archived on [Zenodo (`10.5281/zenodo.25489435`)](https://doi.org/10.5281/zenodo.25489435) (including 3 seeds of `Baby-Omni` and the 200k PubChem distillation SMILES).
+Checkpoints are hosted on [GitHub Releases (`v1.0.0`)](https://github.com/N283T/baby-chemeleon/releases/tag/v1.0.0) and archived on [Zenodo (`10.5281/zenodo.25489434`)](https://doi.org/10.5281/zenodo.25489434) (including 3 seeds of `Baby-Omni` and the 200k PubChem distillation SMILES).
 
 | Model | Architecture | Params | Dims | Size |
 |---|---|---:|---|---:|
@@ -91,7 +91,7 @@ See [`scripts/reproduce/README.md`](scripts/reproduce/README.md) for the complet
   title  = {Rethinking molecular representations for tabular foundation models: compactness, chemical knowledge and predictive utility},
   author = {Nagae, Tsubasa and Tomii, Kentaro},
   year   = {2026},
-  doi    = {10.5281/zenodo.25489435},
+  doi    = {10.5281/zenodo.25489434},
   url    = {https://github.com/N283T/baby-chemeleon}
 }
 ```
